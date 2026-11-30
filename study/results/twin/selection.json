@@ -1,0 +1,12 @@
+{
+  "primary": "adaptive_20",
+  "margins": {
+    "wide_20": 0.005,
+    "wide_36": 0.001,
+    "deep_20": 0.0,
+    "deep_36": 0.0005,
+    "adaptive_20": 0.0002,
+    "adaptive_36": 0.002
+  },
+  "constant": "on_cost"
+}

@@ -1,0 +1,25 @@
+fit 16
+fit 32
+fit 48
+fit 64
+fit 80
+fit 96
+fit 112
+fit 128
+development 16
+development 32
+development 48
+development 64
+development adaptive_20 {'mean': np.float64(16.757822745262725), 'contrasts': {'no_query': {'delta': np.float64(-0.0019628930423712756), 'upper': np.float64(0.0010089935319358362), 'improved_checkpoints': 2, 'checkpoint_deltas': array([ 0.00096156, -0.00424473, -0.00260551])}, 'teacher': {'delta': np.float64(-0.00114936909669619), 'upper': np.float64(0.0010680921003850292), 'improved_checkpoints': 3, 'checkpoint_deltas': array([-9.07640490e-05, -2.89311506e-04, -3.06803173e-03])}, 'on_cost': {'delta': np.float64(-0.0009802413132562748), 'upper': np.float64(0.001639177032883773), 'improved_checkpoints': 2, 'checkpoint_deltas': array([-0.00214255,  0.00139105, -0.00218922])}}, 'counts': array([77, 38, 77]), 'versus_preselected': np.float64(-0.0009802413132562748), 'pass_simultaneous': False}
+calibration 16
+calibration 32
+calibration 48
+calibration 64
+calibration adaptive_20 {'mean': np.float64(16.74128099197216), 'contrasts': {'no_query': {'delta': np.float64(-0.0009462049240877753), 'upper': np.float64(0.0018185520200650986), 'improved_checkpoints': 2, 'checkpoint_deltas': array([ 0.00202687, -0.00118474, -0.00368075])}, 'teacher': {'delta': np.float64(-0.0006311139634570251), 'upper': np.float64(0.0016332206682433056), 'improved_checkpoints': 2, 'checkpoint_deltas': array([ 0.00175132, -0.00215963, -0.00148504])}, 'on_cost': {'delta': np.float64(-0.0021850175129969804), 'upper': np.float64(0.0010124028384634976), 'improved_checkpoints': 3, 'checkpoint_deltas': array([-0.00097456, -0.00403031, -0.00155019])}}, 'counts': array([67, 39, 86]), 'versus_preselected': np.float64(-0.0021850175129969804), 'pass_simultaneous': False}
+confirmation 16
+confirmation 32
+confirmation 48
+confirmation 64
+confirmation 80
+confirmation 96
+confirmation adaptive_20 {'mean': np.float64(16.733622161499753), 'contrasts': {'no_query': {'delta': np.float64(-0.0008406966686302919), 'upper': np.float64(0.002259364024098357), 'improved_checkpoints': 2, 'checkpoint_deltas': array([ 0.00158036, -0.00269361, -0.00140883])}, 'teacher': {'delta': np.float64(0.0007240055323425433), 'upper': np.float64(0.0032299353326565292), 'improved_checkpoints': 0, 'checkpoint_deltas': array([0.00077075, 0.00052005, 0.00088122])}, 'on_cost': {'delta': np.float64(0.0011101801591055227), 'upper': np.float64(0.0036404167566334174), 'improved_checkpoints': 0, 'checkpoint_deltas': array([0.00112953, 0.00092853, 0.00127247])}}, 'counts': array([104,  43, 141]), 'versus_preselected': np.float64(0.0011101801591055227), 'pass_simultaneous': False}

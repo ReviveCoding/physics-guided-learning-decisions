@@ -1,0 +1,141 @@
+{
+  "preplan": {
+    "0": {
+      "simple": {
+        "adjacent_reachable": 98,
+        "unchanged_roots": 1532,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 97,
+        "versus_full_m": 0.0234375
+      },
+      "learned": {
+        "adjacent_reachable": 98,
+        "unchanged_roots": 1525,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 91,
+        "versus_full_m": 0.078125
+      },
+      "ordinary": {
+        "adjacent_reachable": 98,
+        "unchanged_roots": 1536,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 101,
+        "versus_full_m": -0.0078125
+      },
+      "boundary": {
+        "adjacent_reachable": 98,
+        "unchanged_roots": 1520,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 92,
+        "versus_full_m": 0.00390625
+      },
+      "full": {
+        "adjacent_reachable": 98,
+        "unchanged_roots": 1525,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 94,
+        "versus_full_m": 0.0
+      }
+    },
+    "1": {
+      "simple": {
+        "adjacent_reachable": 67,
+        "unchanged_roots": 1533,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 72,
+        "versus_full_m": 0.02734375
+      },
+      "learned": {
+        "adjacent_reachable": 67,
+        "unchanged_roots": 1536,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 74,
+        "versus_full_m": 0.0078125
+      },
+      "ordinary": {
+        "adjacent_reachable": 67,
+        "unchanged_roots": 1536,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 74,
+        "versus_full_m": 0.0078125
+      },
+      "boundary": {
+        "adjacent_reachable": 67,
+        "unchanged_roots": 1519,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 64,
+        "versus_full_m": 0.01953125
+      },
+      "full": {
+        "adjacent_reachable": 67,
+        "unchanged_roots": 1531,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 72,
+        "versus_full_m": 0.0
+      }
+    },
+    "2": {
+      "simple": {
+        "adjacent_reachable": 90,
+        "unchanged_roots": 1522,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 82,
+        "versus_full_m": 0.15234375
+      },
+      "learned": {
+        "adjacent_reachable": 90,
+        "unchanged_roots": 1534,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 94,
+        "versus_full_m": 0.0625
+      },
+      "ordinary": {
+        "adjacent_reachable": 90,
+        "unchanged_roots": 1536,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 95,
+        "versus_full_m": 0.046875
+      },
+      "boundary": {
+        "adjacent_reachable": 90,
+        "unchanged_roots": 1509,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 82,
+        "versus_full_m": 0.03125
+      },
+      "full": {
+        "adjacent_reachable": 90,
+        "unchanged_roots": 1526,
+        "unchanged_gain": 0.0,
+        "uncaptured_on_unchanged": 92,
+        "versus_full_m": 0.0
+      }
+    }
+  },
+  "preplan_pass": false,
+  "native_commands": {
+    "output": [
+      0.0017916988076205377,
+      0.6157419603588676,
+      2.8187506113101346,
+      3.6438007926899845
+    ],
+    "hybrid": [
+      0.0017916988076205377,
+      0.6157419603588676,
+      2.6274327094989975,
+      3.6438007926899845
+    ],
+    "learned": [
+      0.0017916988076205377,
+      0.6157419603588676,
+      2.6274327094989975,
+      3.658885145441178
+    ]
+  },
+  "twin_symmetric_optimism": {
+    "development": 0.00409645565568327,
+    "calibration": 0.00342871856311594,
+    "confirmation": 0.0030449461469441927
+  }
+}

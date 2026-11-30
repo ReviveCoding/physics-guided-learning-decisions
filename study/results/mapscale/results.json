@@ -1,0 +1,831 @@
+{
+  "short": [
+    0,
+    56,
+    39
+  ],
+  "development": {
+    "raw": {
+      "id8": 0.4186798626765199,
+      "conditions": {
+        "legacy_clean": 0.4186798626765199,
+        "legacy_noise": 0.4186798626765199,
+        "normal_clean_high": 0.4186798626765199,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.4186798626765199,
+        "normal_noise_low": 0.4186798626765199,
+        "periodic_id_clean_high": 0.4186798626765199,
+        "periodic_id_clean_low": 0.4186798626765199,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "full19": [
+          -0.006084306563297303,
+          -0.011264585471813186
+        ],
+        "union": [
+          -0.007110137394758281,
+          -0.011522584792604514
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "repair": {
+      "id8": 0.2198528175286318,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9271943495585373,
+        "normal_clean_high": 0.47596696121922943,
+        "normal_clean_low": 0.1067581532452064,
+        "normal_noise_high": 0.38779240773628226,
+        "normal_noise_low": 0.23525030258767005,
+        "periodic_id_clean_high": 0.173710050370214,
+        "periodic_id_clean_low": 0.17251875025079444,
+        "periodic_id_noise_high": 0.20318339723675968,
+        "periodic_id_noise_low": 0.003642517582898256
+      },
+      "contrasts": {
+        "raw": [
+          -0.19882704514788813,
+          -0.22004174449358752
+        ],
+        "full19": [
+          -0.2049113517111854,
+          -0.22681216431267312
+        ],
+        "union": [
+          -0.2059371825426464,
+          -0.22751051232804748
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": false
+    },
+    "full19": {
+      "id8": 0.4247641692398172,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9271943495585373,
+        "normal_clean_high": 0.4694431492736938,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.4165910285857245,
+        "normal_noise_low": 0.4186798626765199,
+        "periodic_id_clean_high": 0.4186798626765199,
+        "periodic_id_clean_low": 0.4186798626765199,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.006084306563297303,
+          0.0010854970723386847
+        ],
+        "full19": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          -0.001025830831460978,
+          -0.0035322714456537613
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": false
+    },
+    "union": {
+      "id8": 0.4257900000712782,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9271943495585373,
+        "normal_clean_high": 0.47971151959295943,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.4220209927392753,
+        "normal_noise_low": 0.4164972224377682,
+        "periodic_id_clean_high": 0.41862993612307714,
+        "periodic_id_clean_low": 0.41342074164758585,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.007110137394758281,
+          0.002408400665995061
+        ],
+        "full19": [
+          0.001025830831460978,
+          -0.0014802930667988934
+        ],
+        "union": [
+          0.0,
+          0.0
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": false
+    },
+    "v15": {
+      "id8": 0.42595266200202203,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9258817160295134,
+        "normal_clean_high": 0.47596696121922943,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.4195751587378274,
+        "normal_noise_low": 0.4186798626765199,
+        "periodic_id_clean_high": 0.4186798626765199,
+        "periodic_id_clean_low": 0.4186798626765199,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.007272799325502122,
+          0.003304842713648226
+        ],
+        "full19": [
+          0.0011884927622048181,
+          -0.00035399778685931793
+        ],
+        "union": [
+          0.00016266193074384043,
+          -0.0020731157014444775
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "simple": {
+      "id8": 0.4247641692398172,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9271943495585373,
+        "normal_clean_high": 0.4694431492736938,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.4165910285857245,
+        "normal_noise_low": 0.4186798626765199,
+        "periodic_id_clean_high": 0.4186798626765199,
+        "periodic_id_clean_low": 0.4186798626765199,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.006084306563297303,
+          0.0010854970723386847
+        ],
+        "full19": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          -0.001025830831460978,
+          -0.0035322714456537613
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": false
+    },
+    "pair": {
+      "id8": 0.42699540849348355,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9271943495585373,
+        "normal_clean_high": 0.47672336519149167,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.42716072669725735,
+        "normal_noise_low": 0.4186798626765199,
+        "periodic_id_clean_high": 0.4186798626765199,
+        "periodic_id_clean_low": 0.4186798626765199,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.00831554581696364,
+          0.004672777687225027
+        ],
+        "full19": [
+          0.0022312392536663374,
+          0.0006172711249444027
+        ],
+        "union": [
+          0.0012054084222053595,
+          -0.0007538974133421201
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": false
+    },
+    "extra": {
+      "id8": 0.42890096592347293,
+      "conditions": {
+        "legacy_clean": 0.9982254031742789,
+        "legacy_noise": 0.9271943495585373,
+        "normal_clean_high": 0.4837410663540399,
+        "normal_clean_low": 0.4186798626765199,
+        "normal_noise_high": 0.4312050387798376,
+        "normal_noise_low": 0.4228623088713062,
+        "periodic_id_clean_high": 0.4186798626765199,
+        "periodic_id_clean_low": 0.4186798626765199,
+        "periodic_id_noise_high": 0.4186798626765199,
+        "periodic_id_noise_low": 0.4186798626765199
+      },
+      "contrasts": {
+        "raw": [
+          0.010221103246952992,
+          0.006427293467176334
+        ],
+        "full19": [
+          0.004136796683655688,
+          0.0019997957848639073
+        ],
+        "union": [
+          0.0031109658521947105,
+          0.0009708061702827482
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": true
+    }
+  },
+  "fixed_choices": {
+    "simple": [
+      -1,
+      -0.0
+    ],
+    "pair": [
+      0
+    ],
+    "extra": [
+      0,
+      0.002
+    ]
+  },
+  "calibration": {
+    "raw": {
+      "id8": 0.4525941752047811,
+      "conditions": {
+        "legacy_clean": 0.4525941752047811,
+        "legacy_noise": 0.4525941752047811,
+        "normal_clean_high": 0.4525941752047811,
+        "normal_clean_low": 0.4525941752047811,
+        "normal_noise_high": 0.4525941752047811,
+        "normal_noise_low": 0.4525941752047811,
+        "periodic_id_clean_high": 0.4525941752047811,
+        "periodic_id_clean_low": 0.4525941752047811,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "full19": [
+          -0.011757511117200178,
+          -0.01631255163498227
+        ],
+        "union": [
+          -0.00784806934640653,
+          -0.013492895421443756
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "repair": {
+      "id8": 0.24173640934536267,
+      "conditions": {
+        "legacy_clean": 0.9980861894776552,
+        "legacy_noise": 0.9365472208955321,
+        "normal_clean_high": 0.5391718979405784,
+        "normal_clean_low": 0.10525391492614088,
+        "normal_noise_high": 0.4372012741990172,
+        "normal_noise_low": 0.237623962415058,
+        "periodic_id_clean_high": 0.19312943803104446,
+        "periodic_id_clean_low": 0.19559451480098888,
+        "periodic_id_noise_high": 0.221429468108288,
+        "periodic_id_noise_low": 0.004486804341785642
+      },
+      "contrasts": {
+        "raw": [
+          -0.21085776585941848,
+          -0.22766929539823205
+        ],
+        "full19": [
+          -0.22261527697661868,
+          -0.23867986277694447
+        ],
+        "union": [
+          -0.218705835205825,
+          -0.2343146764389316
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": false
+    },
+    "full19": {
+      "id8": 0.4643516863219813,
+      "conditions": {
+        "legacy_clean": 0.9905556288733877,
+        "legacy_noise": 0.9365472208955321,
+        "normal_clean_high": 0.537849045055177,
+        "normal_clean_low": 0.4525941752047811,
+        "normal_noise_high": 0.4613993942919868,
+        "normal_noise_low": 0.4525941752047811,
+        "periodic_id_clean_high": 0.4525941752047811,
+        "periodic_id_clean_low": 0.4525941752047811,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.011757511117200178,
+          0.007629415130949616
+        ],
+        "full19": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.003909441770793648,
+          0.0006612323396472555
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "union": {
+      "id8": 0.46044224455118776,
+      "conditions": {
+        "legacy_clean": 0.9936551279813762,
+        "legacy_noise": 0.9365472208955321,
+        "normal_clean_high": 0.5401743903307764,
+        "normal_clean_low": 0.45176591271363015,
+        "normal_noise_high": 0.4587157517857803,
+        "normal_noise_low": 0.44015393335958297,
+        "periodic_id_clean_high": 0.4485198769422334,
+        "periodic_id_clean_low": 0.4390197408679363,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.00784806934640653,
+          0.0017929235773440873
+        ],
+        "full19": [
+          -0.003909441770793648,
+          -0.007755077160212458
+        ],
+        "union": [
+          0.0,
+          0.0
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "v15": {
+      "id8": 0.463693846321902,
+      "conditions": {
+        "legacy_clean": 0.9980861894776552,
+        "legacy_noise": 0.9352009426399196,
+        "normal_clean_high": 0.5407635709792479,
+        "normal_clean_low": 0.4525941752047811,
+        "normal_noise_high": 0.45322214836728153,
+        "normal_noise_low": 0.4525941752047811,
+        "periodic_id_clean_high": 0.4525941752047811,
+        "periodic_id_clean_low": 0.4525941752047811,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.011099671117120869,
+          0.007452794470482243
+        ],
+        "full19": [
+          -0.0006578400000793089,
+          -0.00230995223189457
+        ],
+        "union": [
+          0.00325160177071434,
+          9.532413506794241e-05
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "simple": {
+      "id8": 0.4643516863219813,
+      "conditions": {
+        "legacy_clean": 0.9905556288733877,
+        "legacy_noise": 0.9365472208955321,
+        "normal_clean_high": 0.537849045055177,
+        "normal_clean_low": 0.4525941752047811,
+        "normal_noise_high": 0.4613993942919868,
+        "normal_noise_low": 0.4525941752047811,
+        "periodic_id_clean_high": 0.4525941752047811,
+        "periodic_id_clean_low": 0.4525941752047811,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.011757511117200178,
+          0.007629415130949616
+        ],
+        "full19": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.003909441770793648,
+          0.0006612323396472555
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "pair": {
+      "id8": 0.4652049129423863,
+      "conditions": {
+        "legacy_clean": 0.9905556288733877,
+        "legacy_noise": 0.9365472208955321,
+        "normal_clean_high": 0.5399955599422119,
+        "normal_clean_low": 0.4525941752047811,
+        "normal_noise_high": 0.46607869236819166,
+        "normal_noise_low": 0.4525941752047811,
+        "periodic_id_clean_high": 0.4525941752047811,
+        "periodic_id_clean_low": 0.4525941752047811,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.01261073773760515,
+          0.008744231830533142
+        ],
+        "full19": [
+          0.000853226620404972,
+          0.0001536304394880825
+        ],
+        "union": [
+          0.004762668391198621,
+          0.001320991561752573
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "extra": {
+      "id8": 0.46616216779146846,
+      "conditions": {
+        "legacy_clean": 0.9980861894776552,
+        "legacy_noise": 0.9365472208955321,
+        "normal_clean_high": 0.5460173988641225,
+        "normal_clean_low": 0.4525941752047811,
+        "normal_noise_high": 0.46695984078039454,
+        "normal_noise_low": 0.4533492266633252,
+        "periodic_id_clean_high": 0.4525941752047811,
+        "periodic_id_clean_low": 0.4525941752047811,
+        "periodic_id_noise_high": 0.4525941752047811,
+        "periodic_id_noise_low": 0.4525941752047811
+      },
+      "contrasts": {
+        "raw": [
+          0.013567992586687337,
+          0.009682383310418543
+        ],
+        "full19": [
+          0.0018104814694871584,
+          0.0008105637710594968
+        ],
+        "union": [
+          0.0057199232402808066,
+          0.0024288699650792376
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": true,
+      "pass": true
+    }
+  },
+  "confirmation": {
+    "raw": {
+      "id8": 0.4255002089988286,
+      "conditions": {
+        "legacy_clean": 0.4255002089988286,
+        "legacy_noise": 0.4255002089988286,
+        "normal_clean_high": 0.4255002089988286,
+        "normal_clean_low": 0.4255002089988286,
+        "normal_noise_high": 0.4255002089988286,
+        "normal_noise_low": 0.4255002089988286,
+        "periodic_id_clean_high": 0.4255002089988286,
+        "periodic_id_clean_low": 0.4255002089988286,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.4255002089988286,
+        "periodic_ood_clean_low": 0.4255002089988286,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "full19": [
+          -0.007788566705061545,
+          -0.011083402137373131
+        ],
+        "union": [
+          -0.006083080043654147,
+          -0.009694331605844597
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "repair": {
+      "id8": 0.22629795428827404,
+      "conditions": {
+        "legacy_clean": 0.9976040049087024,
+        "legacy_noise": 0.9298604409995018,
+        "normal_clean_high": 0.4868245693216487,
+        "normal_clean_low": 0.11074325763064854,
+        "normal_noise_high": 0.39751827505488,
+        "normal_noise_low": 0.24090283322877717,
+        "periodic_id_clean_high": 0.17776760417098386,
+        "periodic_id_clean_low": 0.19006591675827883,
+        "periodic_id_noise_high": 0.20350742197653976,
+        "periodic_id_noise_low": 0.0030537561644356373,
+        "periodic_ood_clean_high": 0.1788433586603849,
+        "periodic_ood_clean_low": 0.11857810241590046,
+        "periodic_ood_noise_high": 0.19650981236525591,
+        "periodic_ood_noise_low": 0.0045439976292369995
+      },
+      "contrasts": {
+        "raw": [
+          -0.1992022547105546,
+          -0.21255153172185198
+        ],
+        "full19": [
+          -0.20699082141561614,
+          -0.22111760629764546
+        ],
+        "union": [
+          -0.20528533475420874,
+          -0.21958181009175592
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": false,
+      "pass": false
+    },
+    "full19": {
+      "id8": 0.4332887757038902,
+      "conditions": {
+        "legacy_clean": 0.9878461277306542,
+        "legacy_noise": 0.9298604409995018,
+        "normal_clean_high": 0.4844136211955501,
+        "normal_clean_low": 0.4255002089988286,
+        "normal_noise_high": 0.4289638660854422,
+        "normal_noise_low": 0.4255002089988286,
+        "periodic_id_clean_high": 0.4254316733559861,
+        "periodic_id_clean_low": 0.4255002089988286,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.1788433586603849,
+        "periodic_ood_clean_low": 0.11857810241590046,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.007788566705061545,
+          0.004654910222669017
+        ],
+        "full19": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.001705486661407396,
+          -0.0002910055365222038
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": false,
+      "pass": false
+    },
+    "union": {
+      "id8": 0.4315832890424828,
+      "conditions": {
+        "legacy_clean": 0.9976040049087024,
+        "legacy_noise": 0.9298604409995018,
+        "normal_clean_high": 0.4888330871514448,
+        "normal_clean_low": 0.4237481632045089,
+        "normal_noise_high": 0.4277026763393281,
+        "normal_noise_low": 0.4206511732056913,
+        "periodic_id_clean_high": 0.4230579587643053,
+        "periodic_id_clean_low": 0.4176728356769267,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.30069722445706787,
+        "periodic_ood_clean_low": 0.16790702780648037,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.006083080043654147,
+          0.0022489420930836834
+        ],
+        "full19": [
+          -0.001705486661407396,
+          -0.003883319378782566
+        ],
+        "union": [
+          0.0,
+          0.0
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": false,
+      "pass": false
+    },
+    "v15": {
+      "id8": 0.43340197456533847,
+      "conditions": {
+        "legacy_clean": 0.9716811012791442,
+        "legacy_noise": 0.929320642229764,
+        "normal_clean_high": 0.48931154723143083,
+        "normal_clean_low": 0.4255002089988286,
+        "normal_noise_high": 0.42490299529830516,
+        "normal_noise_low": 0.4255002089988286,
+        "periodic_id_clean_high": 0.4255002089988286,
+        "periodic_id_clean_low": 0.4255002089988286,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.4255002089988286,
+        "periodic_ood_clean_low": 0.4255002089988286,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.007901765566509844,
+          0.00542159559670565
+        ],
+        "full19": [
+          0.00011319886144830053,
+          -0.0011614919273017148
+        ],
+        "union": [
+          0.0018186855228556962,
+          0.00016415931428724858
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": true,
+      "pass": false
+    },
+    "simple": {
+      "id8": 0.4332887757038902,
+      "conditions": {
+        "legacy_clean": 0.9878461277306542,
+        "legacy_noise": 0.9298604409995018,
+        "normal_clean_high": 0.4844136211955501,
+        "normal_clean_low": 0.4255002089988286,
+        "normal_noise_high": 0.4289638660854422,
+        "normal_noise_low": 0.4255002089988286,
+        "periodic_id_clean_high": 0.4254316733559861,
+        "periodic_id_clean_low": 0.4255002089988286,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.1788433586603849,
+        "periodic_ood_clean_low": 0.11857810241590046,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.007788566705061545,
+          0.004654910222669017
+        ],
+        "full19": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.001705486661407396,
+          -0.0002910055365222038
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": false,
+      "pass": false
+    },
+    "pair": {
+      "id8": 0.43470884707083923,
+      "conditions": {
+        "legacy_clean": 0.9878461277306542,
+        "legacy_noise": 0.9298604409995018,
+        "normal_clean_high": 0.4877317445128176,
+        "normal_clean_low": 0.4255002089988286,
+        "normal_noise_high": 0.4369377780609244,
+        "normal_noise_low": 0.4255002089988286,
+        "periodic_id_clean_high": 0.4255002089988286,
+        "periodic_id_clean_low": 0.4255002089988286,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.1788433586603849,
+        "periodic_ood_clean_low": 0.11857810241590046,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.009208638072010566,
+          0.0065461016402364805
+        ],
+        "full19": [
+          0.001420071366949023,
+          0.0005748933859016233
+        ],
+        "union": [
+          0.0031255580283564193,
+          0.0010877237307600454
+        ]
+      },
+      "legacy_ok": false,
+      "ood_ok": false,
+      "pass": false
+    },
+    "extra": {
+      "id8": 0.43548008211385375,
+      "conditions": {
+        "legacy_clean": 0.9976040049087024,
+        "legacy_noise": 0.9298604409995018,
+        "normal_clean_high": 0.4949037424500716,
+        "normal_clean_low": 0.42519249540098303,
+        "normal_noise_high": 0.4358342130244147,
+        "normal_noise_low": 0.42590937004004614,
+        "periodic_id_clean_high": 0.4255002089988286,
+        "periodic_id_clean_low": 0.4255002089988286,
+        "periodic_id_noise_high": 0.4255002089988286,
+        "periodic_id_noise_low": 0.4255002089988286,
+        "periodic_ood_clean_high": 0.1788433586603849,
+        "periodic_ood_clean_low": 0.11857810241590046,
+        "periodic_ood_noise_high": 0.4255002089988286,
+        "periodic_ood_noise_low": 0.4255002089988286
+      },
+      "contrasts": {
+        "raw": [
+          0.0099798731150251,
+          0.0072625293961313285
+        ],
+        "full19": [
+          0.0021913064099635567,
+          0.0013120682088645747
+        ],
+        "union": [
+          0.0038967930713709525,
+          0.0022067196933445686
+        ]
+      },
+      "legacy_ok": true,
+      "ood_ok": false,
+      "pass": false
+    }
+  },
+  "decisions": {
+    "simple": false,
+    "pair": false,
+    "extra": false
+  }
+}

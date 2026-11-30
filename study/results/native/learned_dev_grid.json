@@ -1,0 +1,50 @@
+[
+  {
+    "effect_diff_mean": -0.05747432272519066,
+    "effect_diff_upper_99": -0.009676948883854687,
+    "identity_upper_99": 0.05070048775785137,
+    "draws": 2000,
+    "threshold": 0.05880621711736035,
+    "fraction": 0.05
+  },
+  {
+    "effect_diff_mean": -0.05584143195088418,
+    "effect_diff_upper_99": -0.007669109192943406,
+    "identity_upper_99": 0.04859385717916625,
+    "draws": 2000,
+    "threshold": 0.04373359778527119,
+    "fraction": 0.1
+  },
+  {
+    "effect_diff_mean": -0.05129520168473219,
+    "effect_diff_upper_99": -0.0036803197826116687,
+    "identity_upper_99": 0.04320538100407835,
+    "draws": 2000,
+    "threshold": 0.03180767094238356,
+    "fraction": 0.2
+  },
+  {
+    "effect_diff_mean": -0.04744558347128993,
+    "effect_diff_upper_99": 0.0009007454437393453,
+    "identity_upper_99": 0.03922875853791331,
+    "draws": 2000,
+    "threshold": 0.016587348097762036,
+    "fraction": 0.35
+  },
+  {
+    "effect_diff_mean": -0.046090708529281134,
+    "effect_diff_upper_99": 0.0026496132509337814,
+    "identity_upper_99": 0.03855081917850341,
+    "draws": 2000,
+    "threshold": 0.00958429702443775,
+    "fraction": 0.5
+  },
+  {
+    "effect_diff_mean": -0.035129646626980045,
+    "effect_diff_upper_99": 0.013242829272433532,
+    "identity_upper_99": 0.03805022867140172,
+    "draws": 2000,
+    "threshold": -0.3403769673835802,
+    "fraction": 1.0
+  }
+]

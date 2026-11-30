@@ -1,0 +1,77 @@
+{
+  "primary": "natural_transition",
+  "arms": {
+    "natural_old": {
+      "g": 0.005,
+      "t": 0.5,
+      "r": 1.0,
+      "point": {
+        "response_mae_a": 2.108825601137851,
+        "response_delta_a": -0.025042554714563937,
+        "mse_delta_a2": -0.019814259446028725,
+        "max_cell_mae_delta_a": 0.03357832370825564,
+        "tail_risk_delta": -0.00125,
+        "shape_pointwise_nonincrease": true,
+        "root_harm": 0,
+        "root_avoid": 1,
+        "candidate_events": 27,
+        "baseline_events": 28,
+        "eligible": true
+      }
+    },
+    "natural_transition": {
+      "g": 0.005,
+      "t": 0,
+      "r": 0.01,
+      "point": {
+        "response_mae_a": 2.107043381526693,
+        "response_delta_a": -0.02682477432572254,
+        "mse_delta_a2": -0.02023351641021057,
+        "max_cell_mae_delta_a": 0.03467846802410461,
+        "tail_risk_delta": -0.00125,
+        "shape_pointwise_nonincrease": true,
+        "root_harm": 0,
+        "root_avoid": 1,
+        "candidate_events": 27,
+        "baseline_events": 28,
+        "eligible": true
+      }
+    },
+    "enriched_old": {
+      "g": 0,
+      "t": -0.5,
+      "r": 1.0,
+      "point": {
+        "response_mae_a": 2.109520228874542,
+        "response_delta_a": -0.024347926977873552,
+        "mse_delta_a2": -0.018490571623859,
+        "max_cell_mae_delta_a": 0.035190660540996156,
+        "tail_risk_delta": -0.00125,
+        "shape_pointwise_nonincrease": true,
+        "root_harm": 0,
+        "root_avoid": 1,
+        "candidate_events": 27,
+        "baseline_events": 28,
+        "eligible": true
+      }
+    },
+    "enriched_transition": {
+      "g": 0,
+      "t": -0.5,
+      "r": 0.05,
+      "point": {
+        "response_mae_a": 2.1096003354412423,
+        "response_delta_a": -0.024267820411173174,
+        "mse_delta_a2": -0.017857726921050424,
+        "max_cell_mae_delta_a": 0.035190660540996156,
+        "tail_risk_delta": -0.00125,
+        "shape_pointwise_nonincrease": true,
+        "root_harm": 0,
+        "root_avoid": 1,
+        "candidate_events": 27,
+        "baseline_events": 28,
+        "eligible": true
+      }
+    }
+  }
+}

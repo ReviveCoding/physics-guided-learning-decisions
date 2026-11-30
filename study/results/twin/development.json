@@ -1,0 +1,442 @@
+{
+  "points": {
+    "wide_20": {
+      "mean": 16.75867374300015,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.0011118953049482072,
+          "upper": 0.002392735587779743,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0017992604116117972,
+            -0.004941598672119102,
+            -0.00019334765433731693
+          ]
+        },
+        "teacher": {
+          "delta": -0.0002983713592731215,
+          "upper": 0.0019759951502950433,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0007469374540626794,
+            -0.0009861778614155825,
+            -0.0006558736704664614
+          ]
+        },
+        "on_cost": {
+          "delta": -0.0001292435758332063,
+          "upper": 0.0014048223789847015,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            -0.0013048520315690482,
+            0.0006941856368112842,
+            0.00022293566725814506
+          ]
+        }
+      },
+      "counts": [
+        32,
+        3,
+        157
+      ],
+      "versus_preselected": -0.0001292435758332063,
+      "pass_simultaneous": false
+    },
+    "wide_36": {
+      "mean": 16.75877170696266,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.0010139313424371206,
+          "upper": 0.0021600309716582914,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0012395043607874856,
+            -0.0031816277395008974,
+            -0.0010996706485979502
+          ]
+        },
+        "teacher": {
+          "delta": -0.00020040739676203492,
+          "upper": 0.0020166799821393472,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            0.00018718140323836785,
+            0.000773793071202622,
+            -0.0015621966647270946
+          ]
+        },
+        "on_cost": {
+          "delta": -3.127961332211974e-05,
+          "upper": 0.0020236980482454515,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -0.0018646080823933597,
+            0.0024541565694294887,
+            -0.0006833873270024882
+          ]
+        }
+      },
+      "counts": [
+        62,
+        45,
+        85
+      ],
+      "versus_preselected": -3.127961332211974e-05,
+      "pass_simultaneous": false
+    },
+    "deep_20": {
+      "mean": 16.7590269496106,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.0007586886944962087,
+          "upper": 0.0018576271935409176,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0010491022309808973,
+            -0.0012172297908424057,
+            -0.0021079385236271175
+          ]
+        },
+        "teacher": {
+          "delta": 5.4835251178877074e-05,
+          "upper": 0.0023559587360439675,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -3.2207265682204778e-06,
+            0.0027381910198611137,
+            -0.002570464539756262
+          ]
+        },
+        "on_cost": {
+          "delta": 0.00022396303461879227,
+          "upper": 0.0030852369290730176,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -0.002055010212199948,
+            0.00441855451808798,
+            -0.0016916552020316555
+          ]
+        }
+      },
+      "counts": [
+        99,
+        31,
+        62
+      ],
+      "versus_preselected": 0.00022396303461879227,
+      "pass_simultaneous": false
+    },
+    "deep_36": {
+      "mean": 16.759552956470333,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.00023268183476226242,
+          "upper": 0.0021657020390883647,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            5.285251580761097e-05,
+            -0.0014606640554893635,
+            0.0007097660353949653
+          ]
+        },
+        "teacher": {
+          "delta": 0.0005808421109128233,
+          "upper": 0.003229720444748218,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            -0.0009994704417415068,
+            0.002494756755214156,
+            0.00024724001926582084
+          ]
+        },
+        "on_cost": {
+          "delta": 0.0007499698943527385,
+          "upper": 0.0037509584391091882,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            -0.0030512599273732344,
+            0.0041751202534410226,
+            0.0011260493569904273
+          ]
+        }
+      },
+      "counts": [
+        89,
+        36,
+        67
+      ],
+      "versus_preselected": 0.0007499698943527385,
+      "pass_simultaneous": false
+    },
+    "adaptive_20": {
+      "mean": 16.757822745262725,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.0019628930423712756,
+          "upper": 0.0010089935319358362,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0009615589085629483,
+            -0.004244732317051775,
+            -0.002605505718625001
+          ]
+        },
+        "teacher": {
+          "delta": -0.00114936909669619,
+          "upper": 0.0010680921003850292,
+          "improved_checkpoints": 3,
+          "checkpoint_deltas": [
+            -9.076404898616941e-05,
+            -0.0002893115063482554,
+            -0.0030680317347541453
+          ]
+        },
+        "on_cost": {
+          "delta": -0.0009802413132562748,
+          "upper": 0.001639177032883773,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -0.002142553534617897,
+            0.0013910519918786113,
+            -0.002189222397029539
+          ]
+        }
+      },
+      "counts": [
+        77,
+        38,
+        77
+      ],
+      "versus_preselected": -0.0009802413132562748,
+      "pass_simultaneous": false
+    },
+    "adaptive_36": {
+      "mean": 16.75878721648864,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.0009984218164560317,
+          "upper": 0.0019677396631596787,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.002097068674409258,
+            -0.0029909036861262284,
+            -0.002101430437651125
+          ]
+        },
+        "teacher": {
+          "delta": -0.00018489787078094602,
+          "upper": 0.002299319464507454,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            0.0010447457168601404,
+            0.000964517124577291,
+            -0.0025639564537802695
+          ]
+        },
+        "on_cost": {
+          "delta": -1.577008734103084e-05,
+          "upper": 0.002539534172682151,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -0.0010070437687715872,
+            0.0026448806228041577,
+            -0.001685147116055663
+          ]
+        }
+      },
+      "counts": [
+        69,
+        24,
+        99
+      ],
+      "versus_preselected": -1.577008734103084e-05,
+      "pass_simultaneous": false
+    },
+    "v15": {
+      "mean": 16.758342403040945,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.001443235264151882,
+          "upper": 0.0014289052765174698,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -2.5576288514100876e-05,
+            -0.004913814241399944,
+            0.0006096847374583991
+          ]
+        },
+        "teacher": {
+          "delta": -0.0006297113184767963,
+          "upper": 0.001566867534627545,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -0.0010778992460632186,
+            -0.0009583934306964248,
+            0.00014715872132925467
+          ]
+        },
+        "on_cost": {
+          "delta": -0.00046058353503688104,
+          "upper": 0.002256856460542967,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            -0.003129688731694946,
+            0.0007219700675304419,
+            0.0010259680590538611
+          ]
+        }
+      },
+      "counts": [
+        84,
+        58,
+        50
+      ],
+      "versus_preselected": -0.00046058353503688104,
+      "pass_simultaneous": false
+    },
+    "no_query": {
+      "mean": 16.7597856383051,
+      "contrasts": {
+        "no_query": {
+          "delta": 0.0,
+          "upper": 0.0,
+          "improved_checkpoints": 0,
+          "checkpoint_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "teacher": {
+          "delta": 0.0008135239456750857,
+          "upper": 0.0040614768823076415,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            -0.0010523229575491178,
+            0.003955420810703519,
+            -0.00046252601612914446
+          ]
+        },
+        "on_cost": {
+          "delta": 0.000982651729115001,
+          "upper": 0.0050295391849810266,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            -0.0031041124431808453,
+            0.005635784308930386,
+            0.000416283321595462
+          ]
+        }
+      },
+      "counts": [
+        192,
+        0,
+        0
+      ],
+      "versus_preselected": 0.000982651729115001,
+      "pass_simultaneous": false
+    },
+    "teacher": {
+      "mean": 16.758972114359423,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.0008135239456750857,
+          "upper": 0.002407850418900338,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            0.0010523229575491178,
+            -0.003955420810703519,
+            0.00046252601612914446
+          ]
+        },
+        "teacher": {
+          "delta": 0.0,
+          "upper": 0.0,
+          "improved_checkpoints": 0,
+          "checkpoint_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "on_cost": {
+          "delta": 0.0001691277834399152,
+          "upper": 0.0023687455404700574,
+          "improved_checkpoints": 1,
+          "checkpoint_deltas": [
+            -0.0020517894856317276,
+            0.0016803634982268667,
+            0.0008788093377246065
+          ]
+        }
+      },
+      "counts": [
+        0,
+        192,
+        0
+      ],
+      "versus_preselected": 0.0001691277834399152,
+      "pass_simultaneous": false
+    },
+    "on_cost": {
+      "mean": 16.758802986575983,
+      "contrasts": {
+        "no_query": {
+          "delta": -0.000982651729115001,
+          "upper": 0.002748865775527898,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0031041124431808453,
+            -0.005635784308930386,
+            -0.000416283321595462
+          ]
+        },
+        "teacher": {
+          "delta": -0.0001691277834399152,
+          "upper": 0.0019245526099594722,
+          "improved_checkpoints": 2,
+          "checkpoint_deltas": [
+            0.0020517894856317276,
+            -0.0016803634982268667,
+            -0.0008788093377246065
+          ]
+        },
+        "on_cost": {
+          "delta": 0.0,
+          "upper": 0.0,
+          "improved_checkpoints": 0,
+          "checkpoint_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "counts": [
+        0,
+        0,
+        192
+      ],
+      "versus_preselected": 0.0,
+      "pass_simultaneous": false
+    }
+  },
+  "split_oracle_choice_agreement": 0.7083333333333334,
+  "first_half_oracle": 16.70518679261276,
+  "same_oracle_on_second": 16.799210090655222,
+  "oracle_optimism": 0.09402329804245992,
+  "primary_split_delta": [
+    -0.00023449334987564926,
+    -0.0017259892766368818
+  ],
+  "primary_minus_v15": {
+    "delta": -0.0005196577782193937,
+    "upper": 0.001042291253786398,
+    "improved_checkpoints": 1,
+    "checkpoint_deltas": [
+      0.0009871351970770492,
+      0.0006690819243481694,
+      -0.0032151904560834
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "g": 0,
+    "t": -0.5,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.1093279649230574,
+      "response_delta_a": -0.024540190929357723,
+      "mse_delta_a2": -0.02403976181669863,
+      "max_cell_mae_delta_a": 0.03740581689513245,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0,
+    "t": 0,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.109477898083147,
+      "response_delta_a": -0.02439025776926829,
+      "mse_delta_a2": -0.01929747684411476,
+      "max_cell_mae_delta_a": 0.03732506180804428,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0,
+    "t": 0.5,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.109165689718143,
+      "response_delta_a": -0.024702466134271784,
+      "mse_delta_a2": -0.020250422199711755,
+      "max_cell_mae_delta_a": 0.035800072851097396,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0.005,
+    "t": -0.5,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.1089878763427654,
+      "response_delta_a": -0.024880279509649876,
+      "mse_delta_a2": -0.0235580834951042,
+      "max_cell_mae_delta_a": 0.035184067752290694,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0.005,
+    "t": 0,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.109137809502855,
+      "response_delta_a": -0.024730346349560443,
+      "mse_delta_a2": -0.01886131409043173,
+      "max_cell_mae_delta_a": 0.03510331266520252,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0.005,
+    "t": 0.5,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.108825601137851,
+      "response_delta_a": -0.025042554714563937,
+      "mse_delta_a2": -0.019814259446028725,
+      "max_cell_mae_delta_a": 0.03357832370825564,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0.02,
+    "t": -0.5,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.1109079229202106,
+      "response_delta_a": -0.02296023293220426,
+      "mse_delta_a2": -0.01871045329347701,
+      "max_cell_mae_delta_a": 0.03056716208607675,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0.02,
+    "t": 0,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.111363122332971,
+      "response_delta_a": -0.022505033519444228,
+      "mse_delta_a2": -0.014411046648456771,
+      "max_cell_mae_delta_a": 0.03048640699898858,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  },
+  {
+    "g": 0.02,
+    "t": 0.5,
+    "r": 1.0,
+    "point": {
+      "response_mae_a": 2.110098333475875,
+      "response_delta_a": -0.023769822376540392,
+      "mse_delta_a2": -0.016275784860037484,
+      "max_cell_mae_delta_a": 0.02932143785294914,
+      "tail_risk_delta": -0.00125,
+      "shape_pointwise_nonincrease": true,
+      "root_harm": 0,
+      "root_avoid": 1,
+      "candidate_events": 27,
+      "baseline_events": 28,
+      "eligible": true
+    }
+  }
+]

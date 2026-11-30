@@ -1,0 +1,15 @@
+<baseline>/project_methods_v12/physical_causal/run.py:81: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  r=linprog(np.zeros(4),A_ub=ext.BOX_A,b_ub=rhs,bounds=[(None,None)]*4,method='highs',options={'threads':1})
+natural {'benefit_mse': 0.024185567550649902, 'margin_mse': 7.716018821811167, 'harm_histories': 12, 'near_tail_histories': 216, 'pool_roots': 2400, 'used_roots': 2400, 'avoid_histories': 2, 'pool_harm': 12, 'pool_avoid': 2}
+<baseline>/project_methods_v12/physical_causal/run.py:81: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  r=linprog(np.zeros(4),A_ub=ext.BOX_A,b_ub=rhs,bounds=[(None,None)]*4,method='highs',options={'threads':1})
+enriched {'benefit_mse': 0.02906271915393155, 'margin_mse': 8.753173930916665, 'harm_histories': 30, 'near_tail_histories': 366, 'pool_roots': 6400, 'used_roots': 2400, 'avoid_histories': 9, 'pool_harm': 30, 'pool_avoid': 9}
+<baseline>/project_methods_v12/physical_causal/run.py:81: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  r=linprog(np.zeros(4),A_ub=ext.BOX_A,b_ub=rhs,bounds=[(None,None)]*4,method='highs',options={'threads':1})
+development natural_transition {'response_mae_a': 2.107043381526693, 'response_delta_a': -0.02682477432572254, 'mse_delta_a2': -0.02023351641021057, 'max_cell_mae_delta_a': 0.03467846802410461, 'tail_risk_delta': -0.00125, 'shape_pointwise_nonincrease': True, 'root_harm': 0, 'root_avoid': 1, 'candidate_events': 27, 'baseline_events': 28, 'eligible': True}
+<baseline>/project_methods_v12/physical_causal/run.py:81: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  r=linprog(np.zeros(4),A_ub=ext.BOX_A,b_ub=rhs,bounds=[(None,None)]*4,method='highs',options={'threads':1})
+calibration natural_transition {'response_mae_a': 2.0285416745657985, 'response_delta_a': -0.04368930011984349, 'mse_delta_a2': -0.015102373131561585, 'max_cell_mae_delta_a': 0.030631604810303723, 'tail_risk_delta': 0.0005, 'shape_pointwise_nonincrease': True, 'root_harm': 2, 'root_avoid': 1, 'candidate_events': 70, 'baseline_events': 69, 'eligible': False}
+<baseline>/project_methods_v12/physical_causal/run.py:81: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  r=linprog(np.zeros(4),A_ub=ext.BOX_A,b_ub=rhs,bounds=[(None,None)]*4,method='highs',options={'threads':1})
+confirmation natural_transition {'response_mae_a': 2.005790216392261, 'response_delta_a': -0.043312246936599276, 'mse_delta_a2': -0.018185867993417485, 'max_cell_mae_delta_a': 0.029307815468819623, 'tail_risk_delta': -0.000375, 'shape_pointwise_nonincrease': True, 'root_harm': 1, 'root_avoid': 4, 'candidate_events': 284, 'baseline_events': 287, 'eligible': True}

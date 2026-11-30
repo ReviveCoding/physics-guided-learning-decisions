@@ -1,0 +1,350 @@
+{
+  "development": {
+    "simple": {
+      "roots": 1024,
+      "progress": 21.7734375,
+      "gain": 0.10546875,
+      "interval": [
+        0.046875,
+        0.17578125
+      ],
+      "changes": 10,
+      "opportunities": 57,
+      "captured": 10,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.10546875,
+      "cut": "-0.17272186606685327",
+      "vs_full": {
+        "roots": 1024,
+        "progress": 21.7734375,
+        "gain": 0.12890625,
+        "interval": [
+          0.05859375,
+          0.205078125
+        ],
+        "changes": 12,
+        "opportunities": 57,
+        "captured": 10,
+        "new_unsafe": 2,
+        "avoided": 0,
+        "unsafe": 2,
+        "headroom": 0.10546875
+      }
+    },
+    "learned": {
+      "roots": 1024,
+      "progress": 21.69140625,
+      "gain": 0.0234375,
+      "interval": [
+        0.0,
+        0.05859375
+      ],
+      "changes": 2,
+      "opportunities": 57,
+      "captured": 2,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.0234375,
+      "cut": "-0.5173820131839258",
+      "vs_full": {
+        "roots": 1024,
+        "progress": 21.69140625,
+        "gain": 0.046875,
+        "interval": [
+          0.0,
+          0.10546875
+        ],
+        "changes": 6,
+        "opportunities": 57,
+        "captured": 3,
+        "new_unsafe": 2,
+        "avoided": 0,
+        "unsafe": 2,
+        "headroom": 0.03515625
+      }
+    },
+    "ordinary": {
+      "roots": 1024,
+      "progress": 21.66796875,
+      "gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "changes": 0,
+      "opportunities": 57,
+      "captured": 0,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.0
+    },
+    "boundary": {
+      "roots": 1024,
+      "progress": 21.673828125,
+      "gain": 0.005859375,
+      "interval": [
+        -0.0703125,
+        0.08203125
+      ],
+      "changes": 14,
+      "opportunities": 57,
+      "captured": 7,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.087890625
+    },
+    "full": {
+      "roots": 1024,
+      "progress": 21.64453125,
+      "gain": -0.0234375,
+      "interval": [
+        -0.0703125,
+        0.0234375
+      ],
+      "changes": 4,
+      "opportunities": 57,
+      "captured": 1,
+      "new_unsafe": 0,
+      "avoided": 2,
+      "unsafe": 0,
+      "headroom": 0.01171875
+    }
+  },
+  "calibration": {
+    "simple": {
+      "roots": 1024,
+      "progress": 21.708984375,
+      "gain": 0.0234375,
+      "interval": [
+        0.0,
+        0.05859375
+      ],
+      "changes": 2,
+      "opportunities": 49,
+      "captured": 2,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 1,
+      "headroom": 0.0234375,
+      "cut": "-0.019996802685362358",
+      "vs_full": {
+        "roots": 1024,
+        "progress": 21.708984375,
+        "gain": 0.03515625,
+        "interval": [
+          -0.0234375,
+          0.10546875
+        ],
+        "changes": 7,
+        "opportunities": 50,
+        "captured": 5,
+        "new_unsafe": 0,
+        "avoided": 0,
+        "unsafe": 1,
+        "headroom": 0.05859375
+      }
+    },
+    "learned": {
+      "roots": 1024,
+      "progress": 21.685546875,
+      "gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "changes": 0,
+      "opportunities": 49,
+      "captured": 0,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 1,
+      "headroom": 0.0,
+      "cut": "inf",
+      "vs_full": {
+        "roots": 1024,
+        "progress": 21.685546875,
+        "gain": 0.01171875,
+        "interval": [
+          -0.03515625,
+          0.058886718750001066
+        ],
+        "changes": 5,
+        "opportunities": 50,
+        "captured": 3,
+        "new_unsafe": 0,
+        "avoided": 0,
+        "unsafe": 1,
+        "headroom": 0.03515625
+      }
+    },
+    "ordinary": {
+      "roots": 1024,
+      "progress": 21.685546875,
+      "gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "changes": 0,
+      "opportunities": 49,
+      "captured": 0,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 1,
+      "headroom": 0.0
+    },
+    "boundary": {
+      "roots": 1024,
+      "progress": 21.75,
+      "gain": 0.064453125,
+      "interval": [
+        -0.017578125,
+        0.146484375
+      ],
+      "changes": 12,
+      "opportunities": 49,
+      "captured": 8,
+      "new_unsafe": 1,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.09375
+    },
+    "full": {
+      "roots": 1024,
+      "progress": 21.673828125,
+      "gain": -0.01171875,
+      "interval": [
+        -0.0588867187499999,
+        0.03515625
+      ],
+      "changes": 5,
+      "opportunities": 49,
+      "captured": 2,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 1,
+      "headroom": 0.0234375
+    }
+  },
+  "confirmation": {
+    "simple": {
+      "roots": 1536,
+      "progress": 21.80859375,
+      "gain": 0.01953125,
+      "interval": [
+        0.0,
+        0.046875
+      ],
+      "changes": 3,
+      "opportunities": 74,
+      "captured": 2,
+      "new_unsafe": 1,
+      "avoided": 0,
+      "unsafe": 3,
+      "headroom": 0.01171875,
+      "cut": "-0.019996802685362358",
+      "vs_full": {
+        "roots": 1536,
+        "progress": 21.80859375,
+        "gain": 0.02734375,
+        "interval": [
+          -0.01171875,
+          0.0703125
+        ],
+        "changes": 8,
+        "opportunities": 75,
+        "captured": 5,
+        "new_unsafe": 1,
+        "avoided": 0,
+        "unsafe": 3,
+        "headroom": 0.03515625
+      }
+    },
+    "learned": {
+      "roots": 1536,
+      "progress": 21.7890625,
+      "gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "changes": 0,
+      "opportunities": 74,
+      "captured": 0,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.0,
+      "cut": "inf",
+      "vs_full": {
+        "roots": 1536,
+        "progress": 21.7890625,
+        "gain": 0.0078125,
+        "interval": [
+          -0.0234375,
+          0.046875
+        ],
+        "changes": 5,
+        "opportunities": 75,
+        "captured": 3,
+        "new_unsafe": 0,
+        "avoided": 0,
+        "unsafe": 2,
+        "headroom": 0.0234375
+      }
+    },
+    "ordinary": {
+      "roots": 1536,
+      "progress": 21.7890625,
+      "gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "changes": 0,
+      "opportunities": 74,
+      "captured": 0,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.0
+    },
+    "boundary": {
+      "roots": 1536,
+      "progress": 21.80078125,
+      "gain": 0.01171875,
+      "interval": [
+        -0.0546875,
+        0.078125
+      ],
+      "changes": 17,
+      "opportunities": 74,
+      "captured": 10,
+      "new_unsafe": 0,
+      "avoided": 1,
+      "unsafe": 1,
+      "headroom": 0.08203125
+    },
+    "full": {
+      "roots": 1536,
+      "progress": 21.78125,
+      "gain": -0.0078125,
+      "interval": [
+        -0.046875,
+        0.0234375
+      ],
+      "changes": 5,
+      "opportunities": 74,
+      "captured": 2,
+      "new_unsafe": 0,
+      "avoided": 0,
+      "unsafe": 2,
+      "headroom": 0.015625
+    }
+  }
+}

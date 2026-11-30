@@ -1,0 +1,251 @@
+{
+  "checks": {
+    "syntax:project_methods_v15/preplan/run.py": {
+      "pass": true,
+      "detail": null
+    },
+    "syntax:project_methods_v15/twinresolve/run.py": {
+      "pass": true,
+      "detail": null
+    },
+    "syntax:project_methods_v15/mapscale/run.py": {
+      "pass": true,
+      "detail": null
+    },
+    "syntax:project_methods_v15/verification/verify.py": {
+      "pass": true,
+      "detail": null
+    },
+    "syntax:project_methods_v15/physical_causal/run.py": {
+      "pass": true,
+      "detail": null
+    },
+    "syntax:project_methods_v15/physical_causal/resume_native_confirmation.py": {
+      "pass": true,
+      "detail": null
+    },
+    "v14_baseline_bytes_unchanged": {
+      "pass": true,
+      "detail": {
+        "members": 1068,
+        "missing": [],
+        "mismatch": []
+      }
+    },
+    "native_result_exists": {
+      "pass": true,
+      "detail": null
+    },
+    "external_result_exists": {
+      "pass": true,
+      "detail": null
+    },
+    "map_result_exists": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_result_exists": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_result_exists": {
+      "pass": true,
+      "detail": null
+    },
+    "native_hidden_effect_mae": {
+      "pass": true,
+      "detail": {
+        "recalc": 1.8547957537359916,
+        "saved": 1.8547957537359916
+      }
+    },
+    "native_hidden_absolute_cf_mae": {
+      "pass": true,
+      "detail": {
+        "recalc": 2.016572139741845,
+        "saved": 2.016572139741845
+      }
+    },
+    "native_hidden_identity_mean": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.01066884422852174,
+        "saved": 0.01066884422852174
+      }
+    },
+    "native_hidden_identity_max_cell_command_mean": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.05106027407099101,
+        "saved": 0.05106027407099101
+      }
+    },
+    "native_hidden_rootmax_mean": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.087372164760317,
+        "saved": 0.087372164760317
+      }
+    },
+    "native_hidden_action_counts": {
+      "pass": true,
+      "detail": null
+    },
+    "native_output_effect_mae": {
+      "pass": true,
+      "detail": {
+        "recalc": 1.8494944845756471,
+        "saved": 1.8494944845756471
+      }
+    },
+    "native_output_absolute_cf_mae": {
+      "pass": true,
+      "detail": {
+        "recalc": 2.033047726495206,
+        "saved": 2.033047726495206
+      }
+    },
+    "native_output_identity_mean": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.010748698251571757,
+        "saved": 0.010748698251571757
+      }
+    },
+    "native_output_identity_max_cell_command_mean": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.05407544672523983,
+        "saved": 0.05407544672523983
+      }
+    },
+    "native_output_rootmax_mean": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.07241218106616065,
+        "saved": 0.07241218106616065
+      }
+    },
+    "native_output_action_counts": {
+      "pass": true,
+      "detail": null
+    },
+    "external_response_mae_a": {
+      "pass": true,
+      "detail": {
+        "recalc": 2.072262875951689,
+        "saved": 2.072262875951689
+      }
+    },
+    "external_response_delta_a": {
+      "pass": true,
+      "detail": {
+        "recalc": -0.04477227707709337,
+        "saved": -0.04477227707709337
+      }
+    },
+    "external_mse_delta_a2": {
+      "pass": true,
+      "detail": {
+        "recalc": -0.019319109021633425,
+        "saved": -0.019319109021633425
+      }
+    },
+    "external_max_cell_mae_delta_a": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.023297415319093386,
+        "saved": 0.023297415319093386
+      }
+    },
+    "external_tail_risk_delta": {
+      "pass": true,
+      "detail": {
+        "recalc": 0.0,
+        "saved": 0.0
+      }
+    },
+    "map_condition_f1_replay": {
+      "pass": true,
+      "detail": {
+        "conditions": 16,
+        "max_error": 0.0
+      }
+    },
+    "preplan_rep0_ordinary_progress": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep0_boundary_progress": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep0_new_unsafe": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep1_ordinary_progress": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep1_boundary_progress": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep1_new_unsafe": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep2_ordinary_progress": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep2_boundary_progress": {
+      "pass": true,
+      "detail": null
+    },
+    "preplan_rep2_new_unsafe": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_development_base20_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_development_joint36_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_development_geo_residual_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_development_geo_base_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_calibration_base20_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_calibration_joint36_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_calibration_geo_residual_mean": {
+      "pass": true,
+      "detail": null
+    },
+    "twin_calibration_geo_base_mean": {
+      "pass": true,
+      "detail": null
+    }
+  },
+  "errors": [],
+  "pass": true,
+  "summary": {
+    "total": 47,
+    "passed": 47,
+    "failed": 0
+  }
+}

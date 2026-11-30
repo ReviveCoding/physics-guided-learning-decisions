@@ -1,0 +1,23 @@
+[
+  {
+    "name": "native_draw",
+    "ns": 1795977642783207036,
+    "role": "v15_wm16_development",
+    "n": 192,
+    "attempts": 192
+  },
+  {
+    "name": "native_draw",
+    "ns": 1795977648685995097,
+    "role": "v15_wm16_calibration",
+    "n": 384,
+    "attempts": 384
+  },
+  {
+    "name": "native_draw",
+    "ns": 1795977656320080690,
+    "role": "v15_wm16_confirmation",
+    "n": 512,
+    "attempts": 512
+  }
+]

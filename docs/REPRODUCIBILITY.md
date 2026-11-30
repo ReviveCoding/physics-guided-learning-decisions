@@ -1,0 +1,84 @@
+# Reproducibility
+
+WorldMechanics v0.16 supports three distinct operations: verifying packaged files, recomputing results from saved evaluation data, and regenerating the experiments from inherited source archives. Completing one operation does not imply that the others have been completed.
+
+## 1. Verify the packaged study
+
+Run from the repository root with Python 3.11 or later. This command uses only the Python standard library.
+
+```bash
+python study/code/verify_bundle.py
+```
+
+The verifier checks each member listed in [CONTENTS_SHA256.json](../study/CONTENTS_SHA256.json). The manifest describes the packaged study, including its documentation. A hash match confirms file identity against that manifest; it is not a test of the scientific conclusion.
+
+## 2. Recompute the saved-data audit
+
+The release verification command uses Python 3.12 and the lightweight dependency set. It verifies the manifest's complete coverage, parses JSON and NPZ evidence, checks Python syntax, and reruns the 223-check audit on a temporary copy:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-ci.txt
+python tools/verify_evidence.py --study-dir study --report build/verification.json
+```
+
+The verifier preserves the original study and writes the current validation receipt to `build/verification.json`. It checks the regenerated audit against the saved receipt and the regenerated diagnostics against their recorded values. The source tree is checked again after execution. See [CI.md](CI.md) for exact comparison tolerances and workflow behavior.
+
+The underlying audit can also be run directly. It recomputes metrics and consistency checks from saved predictions and decisions without fitting or loading the inherited experiment models. It writes `results/v16_audit.json` and `results/diagnostics.json`, so use a copy to preserve the packaged evidence:
+
+```bash
+cp -a study /tmp/worldmechanics-v016-audit
+python /tmp/worldmechanics-v016-audit/code/audit.py
+```
+
+Use an unused copy destination for each direct audit. The audit dependencies are NumPy, SciPy, and threadpoolctl. The original audit receipt records 223 passed checks and no failures. A newly completed run should be reported separately with its own environment and revision. Source: [audit implementation](../study/code/audit.py), [saved receipt](../study/results/v16_audit.json).
+
+## 3. Regenerate the complete experiment
+
+Full regeneration requires 15 original dependency archives containing inherited generators, source trees, models, and earlier experiment packages. The latest study alone does not provide the full dependency closure. The expected archive hashes are recorded in [INPUT_SHA256.json](../study/INPUT_SHA256.json); the restoration logic is in [restore.py](../study/code/restore.py).
+
+Keep the original archives below one parent directory. The v0.14 Core and PrePlan archives must be in the same subdirectory. Supply a new or empty output directory:
+
+```bash
+python -m pip install -r study/requirements.txt
+python study/code/reproduce.py /path/to/worldmechanics_archives /path/to/new_run
+```
+
+The runner verifies archive hashes, restores the inherited baseline, repeats v0.15 verification, trains and evaluates the new branches, executes the MAPSCALE follow-up, and audits the newly saved data. It writes logs and results under the new run directory. The paths in this command are user-selected directories, not files included in the repository. Full regeneration is possible only when all required original archives are available and pass their hash checks.
+
+After a complete regeneration, compare its recorded outputs with the packaged study:
+
+```bash
+python study/code/compare_runs.py study /path/to/new_run /path/to/replay_comparison.json
+```
+
+The comparison covers the selected result JSON files and evaluation arrays implemented in [compare_runs.py](../study/code/compare_runs.py). The original [full replay receipt](../study/results/full_replay.json) records 11 JSON files, 327 array files, and 2,631 arrays with no mismatches. It is a historical receipt, not evidence that the release CI has regenerated those results.
+
+## Recorded environment
+
+| Component | Recorded version or requirement |
+|---|---|
+| Operating system | Linux x86_64 |
+| Python | 3.12.14 |
+| NumPy | 2.3.5 |
+| SciPy | 1.17.0 |
+| scikit-learn | 1.8.0 |
+| joblib | 1.5.3 |
+| threadpoolctl | 3.6.0 |
+| pandas | 2.2.3 |
+| matplotlib | 3.10.8 |
+| Pillow | 13.0.0 |
+
+The exact package list is in [requirements.txt](../study/requirements.txt). TwinResolve uses an inherited Linux `dispatch.so`; use Linux or WSL2 on x86_64 for that branch. `WM_MAP_WORKERS` controls MAPSCALE concurrency and `WM_WORKERS` controls TwinResolve concurrency. Neither setting changes the intended evaluation unit.
+
+## What the checks establish
+
+| Check | What it establishes | What it does not establish |
+|---|---|---|
+| File manifest | Packaged members match their expected hashes. | Correct calculations or complete dependency availability. |
+| Saved-data audit | Recorded arrays satisfy the implemented metric and consistency checks. | Fresh data generation or model retraining. |
+| Baseline replay | The inherited verification completed and checked preserved v0.14 files. | Generalization of new policies. |
+| Full replay comparison | Selected results and evaluation arrays matched across recorded complete runs. | Independent implementation, new checkpoints, or field validation. |
+
+Each experimental role uses a separate seed namespace. Historical roots used for fitting or experiment design are excluded from the new confirmation evidence. Repeated views, counterfactual commands, checkpoints, and future draws remain attached to their generator root for paired analysis. See the [primary protocol](../study/PROTOCOL.md) and [follow-up protocol](../study/MAPSCALE_FOLLOWUP_PROTOCOL.md) for branch-specific criteria.
