@@ -8,6 +8,8 @@ Run from the repository root in a Python 3.12 environment. See [REPRODUCIBILITY.
 
 ```sh
 python -m pip install -r requirements-ci.txt
+bash -n tools/restore_latest.sh
+python -m unittest discover -s tests -p 'test_restore_checkpoint.py'
 python tools/verify_evidence.py --study-dir study --report build/verification.json
 python tools/verify_publication.py --repo-dir . --report build/publication.json
 ```
@@ -26,9 +28,13 @@ The source study is checked again after execution to confirm that its files have
 
 ## Publication files and links
 
-The second command uses the Python standard library to verify `docs/reports/PUBLICATION_SHA256.json`. The manifest covers every report file except itself. Required formats are PDF, Word and Markdown for both the comprehensive technical report and the resume brief. The checker validates exact manifest coverage, SHA-256 digests, PDF signatures and Word archive integrity. It rejects unsafe paths and symbolic links.
+The publication verification command uses the Python standard library to verify `docs/reports/PUBLICATION_SHA256.json`. The manifest covers every report file except itself. Required formats are PDF, Word and Markdown for both the comprehensive technical report and the resume brief. The checker validates exact manifest coverage, SHA-256 digests, PDF signatures and Word archive integrity. It rejects unsafe paths and symbolic links.
 
 It also resolves relative Markdown file links in the repository README, release notes and current documentation. External web links and in-page fragments are outside that check. The receipt is written to `build/publication.json`, outside the report tree. These checks validate publication packaging; the methods and scientific interpretation are documented in the reports and underlying evidence.
+
+## Recovery tooling checks
+
+CI checks the syntax of `tools/restore_latest.sh` and runs `tests/test_restore_checkpoint.py` through the standard-library `unittest` runner. These focused tests exercise the recovery helper with local fixtures. They do not restore the original multi-gigabyte payload, load the inherited experimental models or train new models. A complete portable restoration and its current-code receipts remain separate from these CI checks. See [PORTABILITY.md](PORTABILITY.md) for that procedure.
 
 ## Interpretation
 

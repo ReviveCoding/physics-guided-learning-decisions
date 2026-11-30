@@ -4,7 +4,7 @@
 
 WorldMechanics investigates how physical structure, causal interventions, and uncertainty estimates can improve predictions and decisions. It connects four research projects through explicit failure analysis, strong fixed controls, separate development and confirmation data, and executable checks of recorded evidence.
 
-Release v0.16.1 adds an English comprehensive technical report, a resume brief, source-linked report materials and current recovery guidance to the v0.16.0 research checkpoint. The reports connect the original projects, versioned experiments, implemented methods and measured results.
+Release v0.16.2 adds an offline continuation path for the current repository, using a separately verified source overlay with the preserved v0.16.0 research payload. The English technical report, resume brief and source-linked materials introduced in [v0.16.1](https://github.com/ReviveCoding/WorldMechanics/releases/tag/v0.16.1) remain available. The research code, fitted models and recorded results retain their [v0.16.0](https://github.com/ReviveCoding/WorldMechanics/releases/tag/v0.16.0) identities.
 
 The v0.16.0 research checkpoint contains five primary experimental branches and a separate MAPSCALE follow-up. None of the five primary candidates met every criterion for replacing its baseline. The release preserves the improvements, failed criteria, fitted models, evaluation arrays, protocols, and reproducibility records needed to inspect that conclusion. The follow-up also did not qualify for replacement. See [results](docs/RESULTS.md) and the [release notes](RELEASE_NOTES.md).
 
@@ -39,9 +39,20 @@ Lower error and cost are better. MAPSCALE differences above are percentage point
 | Comprehensive technical report | [PDF](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf), [Word](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.docx), [Markdown](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.md) | Problem definition, methods, implementation, experimental results, evidence scope and reproducibility. |
 | Resume brief | [PDF](docs/reports/WorldMechanics_Resume_Brief_EN.pdf), [Word](docs/reports/WorldMechanics_Resume_Brief_EN.docx), [Markdown](docs/reports/WorldMechanics_Resume_Brief_EN.md) | Representative contribution statements, alternative resume bullets, Keywords and applied technical skills. |
 
+## Continue offline on another computer
+
+Copy the complete `WorldMechanics/portable` backup folder to the destination drive. Inside a prepared Linux x86_64 or WSL2 environment with glibc 2.29 or later, Bash 4 or later, Git, GNU core utilities and GNU tar with extended-attribute support, choose a new workspace on a native Linux filesystem:
+
+```bash
+bash /mnt/e/WorldMechanics/portable/restore_latest.sh \
+  "$HOME/worldmechanics-work"
+```
+
+Adjust the backup path to its actual mount. The recovery entry point uses `LATEST_CHECKPOINT.json` and `LATEST_SHA256SUMS.txt` to identify the current source overlay, restores the preserved base payload, and creates `repository/` on branch `continue/v0.16.2`. The included interpreter is available through the workspace's `run-python.sh`. Successful completion is recorded in `receipts/LATEST_RESTORE_VERIFICATION.json`; the current evidence and publication checks have separate receipts. Follow the [recovery guide](docs/PORTABILITY.md) for prerequisites, exact output paths and the distinction between current-code recovery and historical verification.
+
 ## Inspect the recorded evidence
 
-The commands below use Bash on Linux or WSL2, from the repository root. For transferring the original archives and setting up another computer, see [PORTABILITY.md](docs/PORTABILITY.md).
+The commands below use Bash on Linux or WSL2, from the repository root. An offline recovered workspace can use its included interpreter directly, as shown in [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md#offline-verification-in-a-recovered-workspace). The following setup uses an existing Python installation and a package index.
 
 Verify the study files with Python 3.11 or later:
 
@@ -87,7 +98,8 @@ These are receipts from the recorded study. A release CI run verifies the checks
 | `docs/REPRODUCIBILITY.md` | Saved-data validation and full experiment regeneration |
 | `docs/PORTABILITY.md` | Transfer verification, offline repository recovery, and setup on another computer |
 | `docs/PROVENANCE.md` | Source archive identity and the distinction between study receipts and release validation |
-| `tools/verify_evidence.py`, `docs/CI.md` | Current release verification command and its scope |
+| `tools/verify_evidence.py`, `tools/verify_publication.py`, `docs/CI.md` | Evidence and publication verification commands and their scope |
+| `tools/restore_latest.sh`, `tools/restore_checkpoint.py` | Offline recovery of the current source overlay using the preserved base payload |
 
 ## Extending the work
 

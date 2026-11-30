@@ -1,3 +1,26 @@
+# WorldMechanics v0.16.2
+
+Offline continuation and recovery release.
+
+## What this release adds
+
+1. A single `restore_latest.sh NEW_WORKSPACE` entry point for the separately supplied backup. It combines the preserved v0.16.0 payload with a manifest-pinned current-source Git bundle.
+2. A current working repository on `continue/v0.16.2`, a launcher that locates the included Python runtime relative to its workspace, and separate restoration, evidence and publication receipts.
+3. Explicit offline verification and full-regeneration commands, Linux system-library requirements, and a unique temporary directory for optional direct audits.
+4. Focused recovery-safety checks and shell syntax checks alongside the existing evidence and publication verification workflow.
+
+## Preserved research and reports
+
+The study protocols, branch implementations, fitted models, saved arrays and historical original-archive identities retain their v0.16.0 content. The v0.16.1 technical report, resume brief and supporting publication files are retained. This release changes recovery tooling and its guidance; it does not add experimental results.
+
+The existing base payload and its recorded verification remain pinned to v0.16.0. The current source bundle is distributed as a separate overlay under `overlays/`, with its exact commit and file identity in `LATEST_CHECKPOINT.json` and `LATEST_SHA256SUMS.txt`. See [PORTABILITY.md](docs/PORTABILITY.md) for the entry point, output paths and interpretation of the receipts.
+
+## Read and verify
+
+Repository CI runs the saved-data evidence check, publication packaging check, shell syntax checks and focused recovery-safety tests. An actual portable restore creates its own current-code receipts; CI safety tests do not substitute for that execution or for a separate physical-computer test. The [CI guide](docs/CI.md) gives the commands and scope, and [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md#offline-verification-in-a-recovered-workspace) shows how to use the included interpreter without a package index.
+
+## Previous release
+
 # WorldMechanics v0.16.1
 
 Documentation and reproducibility release dated 30 November 2026.

@@ -2,7 +2,7 @@
 
 WorldMechanics v0.16 supports three distinct operations: verifying packaged files, recomputing results from saved evaluation data, and regenerating the experiments from inherited source archives. Completing one operation does not imply that the others have been completed.
 
-The commands below use Bash on Linux or WSL2, from the repository root. Use [PORTABILITY.md](PORTABILITY.md) for the separately supplied v0.16.0 offline backup, its archive checks and recovery commands, and the recorded restoration scope. The [CI guide](CI.md) defines the lightweight verification scope.
+The commands below use Bash on Linux or WSL2, from the repository root. Use [PORTABILITY.md](PORTABILITY.md) to recover the current source overlay with the separately supplied v0.16.0 offline payload. The [CI guide](CI.md) defines the lightweight verification scope. The installed-environment commands use a package index; the recovered-workspace commands below use the included interpreter and packages without network access.
 
 ## 1. Verify the packaged study
 
@@ -30,11 +30,27 @@ The verifier preserves the original study and writes the current validation rece
 The underlying audit can also be run directly. It recomputes metrics and consistency checks from saved predictions and decisions without fitting or loading the inherited experiment models. It writes `results/v16_audit.json` and `results/diagnostics.json`, so use a copy to preserve the packaged evidence:
 
 ```bash
-cp -a study /tmp/worldmechanics-v016-audit
-python /tmp/worldmechanics-v016-audit/code/audit.py
+WM_AUDIT_DIR=$(mktemp -d "${TMPDIR:-/tmp}/worldmechanics-v016-audit.XXXXXX")
+cp -a study "$WM_AUDIT_DIR/study"
+python "$WM_AUDIT_DIR/study/code/audit.py"
 ```
 
-Use an unused copy destination for each direct audit. The audit dependencies are NumPy, SciPy, and threadpoolctl. The original audit receipt records 223 passed checks and no failures. A newly completed run should be reported separately with its own environment and revision. Source: [audit implementation](../study/code/audit.py), [saved receipt](../study/results/v16_audit.json).
+The unique temporary directory keeps each direct audit separate. The audit dependencies are NumPy, SciPy, and threadpoolctl. The original audit receipt records 223 passed checks and no failures. A newly completed run should be reported separately with its own environment and revision. Source: [audit implementation](../study/code/audit.py), [saved receipt](../study/results/v16_audit.json).
+
+## Offline verification in a recovered workspace
+
+After `restore_latest.sh` completes, use the workspace launcher with the recovered current repository. It resolves the included runtime relative to the workspace and keeps the original archive files intact:
+
+```bash
+WM_WORKSPACE="$HOME/worldmechanics-work"
+cd "$WM_WORKSPACE/repository"
+bash "$WM_WORKSPACE/run-python.sh" tools/verify_evidence.py \
+  --study-dir study --report build/verification.json
+bash "$WM_WORKSPACE/run-python.sh" tools/verify_publication.py \
+  --repo-dir . --report build/publication.json
+```
+
+These commands use the packaged Python 3.12.14 environment. They do not require `pip install`, a system Python installation, or a package-index connection. Recovery already runs both checks and stores its receipts under the workspace's `receipts/`; the commands above are available for verification during continued work. Use the launcher for project Python commands, and keep new outputs outside the frozen `study/` tree.
 
 ## 3. Regenerate the complete experiment
 
@@ -57,6 +73,22 @@ python study/code/compare_runs.py study /path/to/new_run /path/to/replay_compari
 
 The comparison covers the selected result JSON files and evaluation arrays implemented in [compare_runs.py](../study/code/compare_runs.py). The original [full replay receipt](../study/results/full_replay.json) records 11 JSON files, 327 array files, and 2,631 arrays with no mismatches. It is a historical receipt, not evidence that the release CI has regenerated those results.
 
+### Full regeneration with the offline runtime
+
+The recovered workspace also supplies the 15 required historical archives under `payload/originals/`. To perform a new complete experiment, choose a new run directory and use the same launcher:
+
+```bash
+WM_WORKSPACE="$HOME/worldmechanics-work"
+WM_RUN="$WM_WORKSPACE/runs/reproduction-001"
+cd "$WM_WORKSPACE/repository"
+bash "$WM_WORKSPACE/run-python.sh" study/code/reproduce.py \
+  "$WM_WORKSPACE/payload/originals" "$WM_RUN"
+bash "$WM_WORKSPACE/run-python.sh" study/code/compare_runs.py \
+  study "$WM_RUN" "$WM_WORKSPACE/runs/reproduction-001-comparison.json"
+```
+
+These commands start new training and evaluation work. They are separate from the completed historical replay and from the archive, runtime, saved-data and publication checks performed during recovery. Use a fresh output directory for each complete run and retain its logs and comparison receipt.
+
 ## Recorded environment
 
 | Component | Recorded version or requirement |
@@ -72,7 +104,7 @@ The comparison covers the selected result JSON files and evaluation arrays imple
 | matplotlib | 3.10.8 |
 | Pillow | 13.0.0 |
 
-The exact package list is in [requirements.txt](../study/requirements.txt). TwinResolve uses an inherited Linux `dispatch.so`; use Linux or WSL2 on x86_64 for that branch. `WM_MAP_WORKERS` controls MAPSCALE concurrency and `WM_WORKERS` controls TwinResolve concurrency. Neither setting changes the intended evaluation unit.
+The exact package list is in [requirements.txt](../study/requirements.txt). TwinResolve uses an inherited Linux x86_64 `dispatch.so` with `GLIBC_2.29` symbol requirements. Use a prepared glibc-based Linux x86_64 environment or WSL2 distribution with glibc 2.29 or later and a native Linux filesystem. The recorded portable restoration used Ubuntu 22.04 under WSL2; that record does not establish compatibility with every distribution. `WM_MAP_WORKERS` controls MAPSCALE concurrency and `WM_WORKERS` controls TwinResolve concurrency. Neither setting changes the intended evaluation unit.
 
 ## What the checks establish
 
