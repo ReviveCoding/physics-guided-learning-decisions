@@ -86,8 +86,8 @@ while IFS= read -r line || [[ -n "$line" ]]; do
   listed[$name]=1
   case "$name" in
     LATEST_CHECKPOINT.json|restore_latest.sh|restore_checkpoint.py) ;;
-    overlays/v0.16.2-*/WorldMechanics-v0.16.2.bundle)
-      [[ "$name" =~ ^overlays/v0\.16\.2-[0-9a-f]{7,40}/WorldMechanics-v0\.16\.2\.bundle$ ]] || fail 'Invalid latest bundle path'
+    overlays/v0.16.3-*/physics-guided-learning-decisions-v0.16.3.bundle)
+      [[ "$name" =~ ^overlays/v0\.16\.3-[0-9a-f]{7,40}/physics-guided-learning-decisions-v0\.16\.3\.bundle$ ]] || fail 'Invalid latest bundle path'
       bundle_count=$((bundle_count + 1)) ;;
     *) fail "Unexpected latest checksum path: $name" ;;
   esac

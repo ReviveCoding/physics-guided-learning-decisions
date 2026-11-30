@@ -1,5 +1,11 @@
 # Provenance and verification records
 
+## Project identity
+
+The current project title is Physics-Guided Learning and Decision Systems, with the subtitle Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making. The current repository is [ReviveCoding/physics-guided-learning-decisions](https://github.com/ReviveCoding/physics-guided-learning-decisions).
+
+Earlier releases were published under the name WorldMechanics. Original archive filenames, frozen study identifiers, base-payload filenames and historical receipts retain that name to preserve their source identities and hashes. The current name does not change the scientific code, models, recorded results or conclusions.
+
 ## Scientific source
 
 The v0.16 study was prepared from the original scientific source ZIP with this SHA-256:

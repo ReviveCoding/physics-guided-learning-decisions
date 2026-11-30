@@ -1,15 +1,17 @@
-# WorldMechanics research reports
+# Physics-Guided Learning and Decision Systems research reports
 
-The comprehensive technical report and resume brief describe research through WorldMechanics v0.16.0 at commit f0eaa04089cb1f30ee281dfe84165861cd914af7. They accompany the v0.16.1 documentation and tooling release. The research results are unchanged.
+Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
+
+The comprehensive technical report and resume brief describe research through v0.16.0 at commit f0eaa04089cb1f30ee281dfe84165861cd914af7. These editions use the project name introduced in v0.16.3. The research results are unchanged. The project was previously called WorldMechanics; original source titles, archive filenames and frozen evidence records retain that historical name.
 
 ## Documents
 
-- [Comprehensive technical report](WorldMechanics_Comprehensive_Technical_Report_EN.pdf)
-- [Editable technical report](WorldMechanics_Comprehensive_Technical_Report_EN.docx)
-- [Technical report Markdown](WorldMechanics_Comprehensive_Technical_Report_EN.md)
-- [Resume brief](WorldMechanics_Resume_Brief_EN.pdf)
-- [Editable resume brief](WorldMechanics_Resume_Brief_EN.docx)
-- [Resume brief Markdown](WorldMechanics_Resume_Brief_EN.md)
+- [Comprehensive technical report](Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf)
+- [Editable technical report](Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.docx)
+- [Technical report Markdown](Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.md)
+- [Resume brief](Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.pdf)
+- [Editable resume brief](Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.docx)
+- [Resume brief Markdown](Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.md)
 
 The report retains its 14 chapters, eight appendices, 45 tables, 12 figures, 134 claim records and 22-estimator inventory. Results retain their specific comparator, cohort, unit, uncertainty and acceptance decision. Recorded replay and same-host restoration remain distinct from independent reproduction or field deployment.
 

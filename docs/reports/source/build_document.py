@@ -11,7 +11,7 @@ from docx.oxml.ns import qn
 
 OUT=Path(__file__).resolve().parent.parent
 WORK=OUT/'build'
-STEM='WorldMechanics_Comprehensive_Technical_Report_EN'
+STEM='Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN'
 WIDTH=7.05
 BLACK=RGBColor(0,0,0)
 
@@ -71,7 +71,7 @@ def style_doc(d):
 
 def header_footer(d):
     sec=d.sections[0];sec.different_first_page_header_footer=True
-    h=sec.header.paragraphs[0];h.text='WorldMechanics  |  Comprehensive Technical Report';h.style=d.styles['Header']
+    h=sec.header.paragraphs[0];h.text='Physics-Guided Learning and Decision Systems  |  Comprehensive Technical Report';h.style=d.styles['Header']
     f=sec.footer.paragraphs[0];f.style=d.styles['Footer'];f.paragraph_format.tab_stops.add_tab_stop(Inches(WIDTH),WD_ALIGN_PARAGRAPH.RIGHT)
     f.add_run('Evidence baseline v0.16.0');f.add_run('\t')
     f.add_run('Page ')
@@ -140,10 +140,10 @@ def main():
     (WORK/'pandoc_stderr.txt').write_text(r.stderr)
     if r.returncode:raise RuntimeError(r.stderr)
     d=Document(OUT/(STEM+'.docx'));style_doc(d);header_footer(d)
-    d.core_properties.title='WorldMechanics Comprehensive Technical Report'
-    d.core_properties.subject='Research methods implementation evaluation and reproducibility through v0.16.0'
-    d.core_properties.author='WorldMechanics';d.core_properties.last_modified_by='WorldMechanics'
-    d.core_properties.comments='';d.core_properties.keywords='WorldMechanics; physical causal intervention; segmentation; planning; information acquisition'
+    d.core_properties.title='Physics-Guided Learning and Decision Systems Comprehensive Technical Report'
+    d.core_properties.subject='Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making'
+    d.core_properties.author='Physics-Guided Learning and Decision Systems';d.core_properties.last_modified_by='Physics-Guided Learning and Decision Systems'
+    d.core_properties.comments='';d.core_properties.keywords='Physics-Guided Learning and Decision Systems; physical causal intervention; segmentation; planning; information acquisition'
     d.core_properties.revision=1
     ps=d.paragraphs
     compact_evidence_appendix=False
@@ -151,8 +151,9 @@ def main():
         txt=p.text.strip()
         if p.style.name=='Heading 1':
             compact_evidence_appendix=txt.startswith('Appendix H ')
-        if i==0 and txt=='WorldMechanics':p.style=d.styles['Title'];p.paragraph_format.space_before=Pt(85);p.paragraph_format.space_after=Pt(14)
+        if i==0 and txt=='Physics-Guided Learning and Decision Systems':p.style=d.styles['Title'];p.paragraph_format.space_before=Pt(85);p.paragraph_format.space_after=Pt(14)
         elif txt=='Comprehensive Technical Report':p.style=d.styles['Subtitle'];p.paragraph_format.space_after=Pt(14)
+        elif txt=='Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making':p.style=d.styles['Subtitle'];p.paragraph_format.space_after=Pt(14)
         elif p.style.name=='Heading 1':
             p.paragraph_format.page_break_before=txt!='Reader guide'
         if re.match(r'^(Table|Figure) \d+\.',txt):
@@ -190,6 +191,6 @@ def main():
 
 if __name__=='__main__':
     import tempfile
-    with tempfile.TemporaryDirectory(prefix='wm_document_') as tmp:
+    with tempfile.TemporaryDirectory(prefix='physics_guided_document_') as tmp:
         WORK=Path(tmp)
         main()

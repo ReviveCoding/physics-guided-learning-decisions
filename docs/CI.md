@@ -1,6 +1,6 @@
 # Evidence verification
 
-The [evidence workflow](../.github/workflows/ci.yml) runs on every push, pull request and tag push. It can also be started manually. The job uses Ubuntu 24.04 and Python 3.12, with action revisions fixed to full commit hashes. [Workflow runs and their receipts](https://github.com/ReviveCoding/WorldMechanics/actions/workflows/ci.yml) are available in GitHub Actions.
+The [evidence workflow](../.github/workflows/ci.yml) runs on every push, pull request and tag push. It can also be started manually. The job uses Ubuntu 24.04 and Python 3.12, with action revisions fixed to full commit hashes. [Workflow runs and their receipts](https://github.com/ReviveCoding/physics-guided-learning-decisions/actions/workflows/ci.yml) are available in GitHub Actions.
 
 ## Local execution
 
@@ -38,6 +38,6 @@ CI checks the syntax of `tools/restore_latest.sh` and runs `tests/test_restore_c
 
 ## Interpretation
 
-A passing run verifies the integrity and internal consistency of the distributed evidence and independently recomputes the WM16 audit. It does not repeat model fitting, simulator generation, the full historical replay, or the earlier 47-check baseline evaluation. The audit includes a check of that baseline's recorded receipt. Historical replay receipts remain records of their original executions.
+A passing run verifies the integrity and internal consistency of the distributed evidence and independently recomputes the v0.16 audit. It does not repeat model fitting, simulator generation, the full historical replay, or the earlier 47-check baseline evaluation. The audit includes a check of that baseline's recorded receipt. Historical replay receipts remain records of their original executions.
 
 Changing a checksum manifest cannot establish that a revised scientific result is valid. Changes to protocols, source code or saved evidence require review of the corresponding methods and claims.

@@ -1,16 +1,16 @@
-# WorldMechanics
+# Physics-Guided Learning and Decision Systems
 
 Comprehensive Technical Report
 
-Physical causal intervention, segmentation repair, risk aware planning, and information acquisition
+Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
 
-Evidence through WorldMechanics v0.16.0  
+Evidence through v0.16.0  
 Report date 30 November 2026  
 Code baseline f0eaa04089cb1f30ee281dfe84165861cd914af7
 
 # Abstract
 
-WorldMechanics studies whether information available before a decision can identify useful interventions on a prediction or control system. It extends four research projects: Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM, and TwinResolve. The work combines small predictive models, explicit physical and decision constraints, selective correction, and paired evaluation against strong alternatives. The resulting research package contains five current experimental branches because physical intervention is evaluated separately at the internal representation and output levels.
+Physics-Guided Learning and Decision Systems studies whether information available before a decision can identify useful interventions on a prediction or control system. It extends four research projects: Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM, and TwinResolve. The work combines small predictive models, explicit physical and decision constraints, selective correction, and paired evaluation against strong alternatives. The resulting research package contains five current experimental branches because physical intervention is evaluated separately at the internal representation and output levels.
 
 The evidence includes original studies using public electric vehicle charging, image, and trajectory data; controlled synthetic studies; development across versions v0.01 through v0.16; and saved implementation, evaluation, and reproduction records. Positive results are specific to their conditions. Examples include a 3.53% reduction in trajectory average displacement error against a quadratic-history comparator in v0.02, a 1.500931 percentage point segmentation F1 gain from temporal information in v0.07, and an 8.83% reduction in physical intervention effect error in v0.13. The last result did not satisfy its separate invariance condition. In the latest output-correction study, response error decreased by 0.043312 A relative to the original predictor, but the candidate remained worse than the stronger v0.12 policy. The latest mask selector improved mean F1 on its eight in-distribution conditions while losing substantially on two clean conditions outside that distribution. [1, 2]
 
@@ -20,7 +20,7 @@ None of the five v0.16 candidates met every condition required to replace its fi
 
 The central result is a set of conditional improvements together with a clear record of where those improvements cease to justify replacing an existing policy. Average prediction error, recovery of a physical intervention effect, safe progress, and the net value of additional information are different objectives. The project measures them separately and retains negative results when a new method helps one objective but harms another.
 
-The original charging studies provide evidence that physical residuals, censoring-aware targets, additional sensing, and restricted schedule changes can help under specified data and control assumptions. The image and trajectory studies motivate selective repair and decisions near safety boundaries. The WorldMechanics extensions make the alternatives explicit: an internal intervention is compared with a matched output correction; a repaired mask is compared with preserving the original mask; a faster action is compared with the existing action and a simple margin rule; and a learned information policy is compared with fixed policies that already exploit useful historical information. [6, 7, 8, 9, 10]
+The original charging studies provide evidence that physical residuals, censoring-aware targets, additional sensing, and restricted schedule changes can help under specified data and control assumptions. The image and trajectory studies motivate selective repair and decisions near safety boundaries. The project's extensions make the alternatives explicit: an internal intervention is compared with a matched output correction; a repaired mask is compared with preserving the original mask; a faster action is compared with the existing action and a simple margin rule; and a learned information policy is compared with fixed policies that already exploit useful historical information. [6, 7, 8, 9, 10]
 
 Current performance should be assessed in three layers. First, earlier positive experiments remain valid within their stated cohorts and comparators. Second, v0.16 contains measurable local improvements, including output correction against the original predictor and segmentation gains on selected in-distribution conditions. Third, the full replacement decisions are negative because accuracy, safety, invariance, or performance against stronger alternatives failed somewhere in the required evaluation. Aggregating those layers into a single project success rate would discard the research questions that distinguish them. [1, 2, 11]
 
@@ -29,6 +29,8 @@ The implementation is a research execution and evidence package. It supports dep
 The next experiments should address the failures directly. Priority questions are whether pre-decision features can rank genuinely safe planning improvements, whether segmentation repair and fallback can preserve both ordinary and shifted conditions, whether physical invariance can be protected without losing intervention accuracy, and whether information-value estimates contain usable signal beyond fixed policies. New confirmation data are necessary after a rule is changed using the current confirmation results. The final chapters specify these proposals without treating their expected benefits as observed performance.
 
 # Reader guide
+
+Physics-Guided Learning and Decision Systems is the current name of the research software suite previously called WorldMechanics. Historical archive filenames, source-document titles and frozen verification records retain that earlier name. The research checkpoint, component names and reported results are unchanged.
 
 Chapters 1 through 4 establish the scope, research questions, prior work, data, and common evaluation language. Chapters 5 and 6 cover the physical studies, followed by segmentation, planning, and information acquisition in Chapters 7 through 9. Chapters 10 through 14 synthesize the achievements, explain implementation and reproduction, assess limitations, and state the next research questions. The appendices contain implementation identifiers, settings, version history, the full claim index, source identities, and reproduction details.
 
@@ -154,7 +156,7 @@ The extension names are Physical-Causal-Intervention, MAPSCALE-RepairSelect, Pre
 
 ## 1.1 Research definition
 
-WorldMechanics investigates a recurring difficulty in applied machine learning: a model may expose an apparent error or uncertainty without exposing enough information to choose a beneficial intervention. Correcting the prediction, moving an internal representation, selecting a different physical action, or purchasing additional information can each introduce a new loss. The project asks whether an observation-based decision rule can improve the relevant endpoint while preserving conditions that should not change. [10, 4]
+The project investigates a recurring difficulty in applied machine learning: a model may expose an apparent error or uncertainty without exposing enough information to choose a beneficial intervention. Correcting the prediction, moving an internal representation, selecting a different physical action, or purchasing additional information can each introduce a new loss. The project asks whether an observation-based decision rule can improve the relevant endpoint while preserving conditions that should not change. [10, 4]
 
 The program extends existing projects rather than presenting a single jointly trained model. Physical-Causal Interpretability examines electric vehicle charging physics, observational ambiguity, internal representations, and intervention effects. MAPSCALE studies the recovery of missed segmentation support and preservation of already correct predictions. PrePlan-RiskFM connects trajectory prediction and uncertainty to action-level safety and progress. TwinResolve studies the relationship between charging forecasts, scheduling choices, and the value of additional historical information. Their shared experimental form is useful for comparison, but it does not imply that they share one dataset, loss, training pipeline, or deployment environment. [6, 8, 9, 7]
 
@@ -266,13 +268,13 @@ No additional numerical performance target is introduced retrospectively. Propos
 
 Interchange intervention training provides a way to align low-level neural behavior with high-level causal structure by comparing the consequences of corresponding interventions. Distributed alignment search addresses the alignment between interpretable variables and distributed neural representations. These works motivate intervention-based tests rather than relying only on correlations between activations and labels. The physical studies apply related intervention and alignment principles to small charging models with explicit latent factors and matched controls. [24, 25, 6]
 
-The interpretation must respect identifiability. An alignment that reproduces selected intervention behavior does not by itself identify a unique latent mechanism. The observability counterexamples in the physical study further show why an input may not determine the desired physical counterfactual. The identifiability literature is used here to frame that limit; its theoretical results are not claimed as a new theorem proved by WorldMechanics. [26, 6]
+The interpretation must respect identifiability. An alignment that reproduces selected intervention behavior does not by itself identify a unique latent mechanism. The observability counterexamples in the physical study further show why an input may not determine the desired physical counterfactual. The identifiability literature is used here to frame that limit; its theoretical results are not claimed as a new theorem proved by this project. [26, 6]
 
 The project's specific contribution is the construction and evaluation of physically meaningful intervention targets, observation-equivalent examples, donor contracts, output controls, and invariance requirements. The report therefore presents success against the relevant output and random-direction controls before attributing a result to the intended internal representation. Later failures under stronger controls remain part of the evidence.
 
 ## 3.2 Risk calibration and downstream decisions
 
-Learn then Test separates learning a predictor from testing candidate decision rules against risk requirements. Its guarantees depend on the specified tests, dependence assumptions, and error-control procedure. WorldMechanics uses calibration and acceptance concepts in several versions, but the latest empirical scenario-bootstrap rules are not automatically equivalent to a complete Learn then Test procedure. A reference to the literature does not transfer its guarantee to a different implementation. [27, 11]
+Learn then Test separates learning a predictor from testing candidate decision rules against risk requirements. Its guarantees depend on the specified tests, dependence assumptions, and error-control procedure. The project uses calibration and acceptance concepts in several versions, but the latest empirical scenario-bootstrap rules are not automatically equivalent to a complete Learn then Test procedure. A reference to the literature does not transfer its guarantee to a different implementation. [27, 11]
 
 End-to-end conformal calibration studies uncertainty in relation to a downstream optimization objective. It is relevant to PrePlan's distinction between point forecasts, interval behavior, and selected actions. The current project uses its own residual corrections, margins, and action rules. It does not claim implementation of that paper's full optimization architecture or a theorem inherited from it. [28, 9]
 
@@ -306,7 +308,7 @@ The evidence supports application-specific methodological and engineering contri
 
 ## 4.1 Data lineage
 
-The original projects and the latest extensions use different sources and serve different purposes. Public field data anchor parts of the charging prediction research. The original image study evaluates selected segmentation development examples. PrePlan combines a historical motion-data result, a separate synthetic forecasting study, and exploratory pedestrian evaluation. The latest WorldMechanics branches primarily use controlled synthetic scenarios and inherited fixed components. A later synthetic study therefore cannot be described as an independent field confirmation of an earlier public-data result. [6, 7, 8, 9, 20]
+The original projects and the latest extensions use different sources and serve different purposes. Public field data anchor parts of the charging prediction research. The original image study evaluates selected segmentation development examples. PrePlan combines a historical motion-data result, a separate synthetic forecasting study, and exploratory pedestrian evaluation. The latest branches in this research suite primarily use controlled synthetic scenarios and inherited fixed components. A later synthetic study therefore cannot be described as an independent field confirmation of an earlier public-data result. [6, 7, 8, 9, 20]
 
 Table 6. Data sources and their role in the evidence
 
@@ -317,7 +319,7 @@ Table 6. Data sources and their role in the evidence
 | KIT charging characterization | Physical and battery-response reference data | Exact archived version and use are determined by project manifests |
 | Original MAPSCALE images and fixed backbone predictions | Segmentation development and repair analysis | 16 frames from two contexts, with positive support concentrated in one context |
 | Original motion and pedestrian records | Historical P77 result and separate ETH/UCY exploration | Selected tracks, scenes, and overlapping windows have distinct roles |
-| WorldMechanics synthetic generators | Controlled intervention, mask, trajectory, and information-policy comparisons | Generated scenario with all repeated commands, views, and futures kept together |
+| Project synthetic generators | Controlled intervention, mask, trajectory, and information-policy comparisons | Generated scenario with all repeated commands, views, and futures kept together |
 
 The official ACN portal identifies the data source and registration conditions. ACN-Sim supplies an open simulator whose software license is distinct from the data access terms. Electric Nation includes records whose measurement intervals and field meanings require attention to the specific export. The KIT record supplies its own data license. ETH and UCY source conditions and mirrored preprocessing must not be conflated with the license of a model repository that hosts a convenient copy. Waymo's dataset terms and official evaluation procedure are separate from a historical claim recorded in the project. [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
 
@@ -370,7 +372,7 @@ A metric's unit and aggregation order are part of its definition. Physical effec
 
 Latest segmentation F1 is computed by pooling TP, FP, and FN across five pairs within a scenario and condition, then taking the prescribed condition and scenario averages. It is not an average of five pair-level F1 values. Original image-level pixel pooling follows the original report's contract. [47, 8]
 
-Trajectory ADE averages errors at valid timestamps; FDE evaluates the specified forecast endpoint. In the relevant WorldMechanics forecasting studies, a missing endpoint is not silently replaced by the last valid observation. Minimum ADE or FDE over multiple proposed trajectories is a different metric from error of a single prediction. [9, 19]
+Trajectory ADE averages errors at valid timestamps; FDE evaluates the specified forecast endpoint. In the relevant forecasting studies in this research suite, a missing endpoint is not silently replaced by the last valid observation. Minimum ADE or FDE over multiple proposed trajectories is a different metric from error of a single prediction. [9, 19]
 
 PrePlan progress is the distance of a selected three-second action, averaged over all evaluated scenarios. A newly unsafe event occurs when the comparator was safe and the selected candidate has negative true margin. Changed-support safe headroom averages the attainable true-safe progress gain over the full cohort, restricted in the numerator to scenarios whose action changed. It is not a clearance distance or an average restricted to changed cases. [48, 11]
 
@@ -400,9 +402,9 @@ The remaining chapters apply these definitions to each method. They report both 
 
 Physical-Causal Interpretability studies the difference between predicting an electric vehicle's charging current and understanding how that current would change under an intervention. The distinction matters because the charging command describes available supply, whereas delivered current also depends on the vehicle's ability to accept charge. A vehicle drawing 6 A under a 6 A command may be supply constrained, battery constrained, or compatible with several different battery states. Accurate prediction under the observed command does not by itself determine the response to a higher command or to a change in a latent physical variable. ([6], pp. 1-3; [19], §5.1)
 
-The original project addressed five connected questions: factual forecasting, the magnitude and sign of physical intervention effects, the functional role of internal representations, the value of additional observations or training labels, and the protection of cases that should remain unchanged. Its six research rounds combined public measurements from US and UK charging systems, controlled German vehicle records, and synthetic physical experiments. WorldMechanics subsequently extended this work through Physical-Causal-Intervention, whose Representation and Output branches are examined in Chapter 6. The original field evaluations and the later synthetic intervention experiments have different populations, targets, and evidence levels. ([6], pp. 3-16; [18], §§3.1, 5)
+The original project addressed five connected questions: factual forecasting, the magnitude and sign of physical intervention effects, the functional role of internal representations, the value of additional observations or training labels, and the protection of cases that should remain unchanged. Its six research rounds combined public measurements from US and UK charging systems, controlled German vehicle records, and synthetic physical experiments. The research suite subsequently extended this work through Physical-Causal-Intervention, whose Representation and Output branches are examined in Chapter 6. The original field evaluations and the later synthetic intervention experiments have different populations, targets, and evidence levels. ([6], pp. 3-16; [18], §§3.1, 5)
 
-The original numerical results below were checked against the audited technical report and its page-level claim register. They have not all been independently reconstructed from original field prediction arrays for this report. The later WorldMechanics results additionally connect to archived code, result files, and recorded array audits. This distinction preserves the positive field evidence without presenting it as fresh validation of the latest intervention policies. ([49], OPC-01-OPC-14; [13]; [51])
+The original numerical results below were checked against the audited technical report and its page-level claim register. They have not all been independently reconstructed from original field prediction arrays for this report. The later results in this research suite additionally connect to archived code, result files, and recorded array audits. This distinction preserves the positive field evidence without presenting it as fresh validation of the latest intervention policies. ([49], OPC-01-OPC-14; [13]; [51])
 
 ## 5.2 The charging law and the five-minute prediction target
 
@@ -784,9 +786,9 @@ Recorded audits recompute effects, response errors, factual losses, tail transit
 
 MAPSCALE studies when a segmentation result should be changed. A correction can recover missed lane-marking pixels while adding false positives, or improve aggregate F1 while removing pixels that the original model classified correctly. MAPSCALE-RepairSelect extends this problem to temporal observations and to choosing among fixed correction procedures. Its central object is the utility of an edit under a specified comparison, rather than the complexity of the correction model. The experiments therefore distinguish better candidate masks, better selection between candidates, and preservation of a previously successful result. [8] (pp.1-5); [19] (§6.1).
 
-Three computational layers occur in this lineage. The original study refines the outputs of image-segmentation backbones on real lane-marking images. Early WorldMechanics experiments train small synthetic current-frame and temporal predictors. Later experiments freeze these predictors and learn a routing rule over their outputs. The v0.16 contribution belongs to the third layer: four small regressors select existing masks. It does not represent a newly trained image backbone or a demonstrated improvement on the original real-image evaluation. [19] (§§6.2.1-6.2.3); [47].
+Three computational layers occur in this lineage. The original study refines the outputs of image-segmentation backbones on real lane-marking images. Early experiments in the research suite train small synthetic current-frame and temporal predictors. Later experiments freeze these predictors and learn a routing rule over their outputs. The v0.16 contribution belongs to the third layer: four small regressors select existing masks. It does not represent a newly trained image backbone or a demonstrated improvement on the original real-image evaluation. [19] (§§6.2.1-6.2.3); [47].
 
-This distinction also explains the change in data. The recovered source trees examined during v0.02 contained code and reports but no materialized image, probability, or sequence arrays needed for the proposed temporal experiment. The recorded inspection covered two recovered trees, not every possible location of the original data. WorldMechanics consequently introduced an explicit synthetic generator and retained the original study as a separate evidence stream. [19] (§6.2.1); [50].
+This distinction also explains the change in data. The recovered source trees examined during v0.02 contained code and reports but no materialized image, probability, or sequence arrays needed for the proposed temporal experiment. The recorded inspection covered two recovered trees, not every possible location of the original data. The research suite consequently introduced an explicit synthetic generator and retained the original study as a separate evidence stream. [19] (§6.2.1); [50].
 
 ## 7.2 Original real-image refinement: architecture, controls, and results
 
@@ -970,7 +972,7 @@ The cumulative result is a technically useful but conditional selection system. 
 
 PrePlan-RiskFM asks whether a more accurate trajectory forecast produces more reliable uncertainty estimates and better decisions. These are separate objectives. Lower average displacement error can coexist with worse vulnerable-road-user performance, undercoverage in a new scene, or an unsafe action near a decision boundary. Conversely, a conservative uncertainty estimate can reduce observed unsafe events by stopping more often. PrePlan-Boundary studies this last connection through a fixed menu of motion actions, with progress and safety evaluated together. [9] (§§0-1); [19] (§7.1).
 
-Three lineages must remain distinct: the historical P76/P77 reports; a separately implemented lightweight research foundation and its ETH/UCY exploration; and WorldMechanics v0.01-v0.16, which inherits the foundation's observation contracts and synthetic generators. Similar version numbers in the foundation and WorldMechanics identify different projects. The CPU Ridge and gradient-boosting experiments do not reproduce the historical P77 neural/GPU predictor. [9] (§2); [50].
+Three lineages must remain distinct: the historical P76/P77 reports; a separately implemented lightweight research foundation and its ETH/UCY exploration; and the research suite's v0.01-v0.16 experiments, which inherits the foundation's observation contracts and synthetic generators. Similar version numbers in the foundation and this research suite identify different projects. The CPU Ridge and gradient-boosting experiments do not reproduce the historical P77 neural/GPU predictor. [9] (§2); [50].
 
 ## 8.2 Original forecasting and planning evidence
 
@@ -1002,7 +1004,7 @@ Calibration does not resolve scene shift automatically. Against a nominal 90% ra
 
 The foundation's separate toy planning test makes the risk-progress tradeoff explicit. Across 270 test scenes, constant-velocity point prediction produces eight false-greenlight proxy events and mean progress 22.38 m; the uncalibrated hybrid produces five and 22.22 m; calibrated hybrid produces zero and 19.67 m. Zero observed events neither establishes zero population risk nor compensates for the lost progress. This is straight-line, point-circle planning, without oriented boxes, road constraints, reactive traffic, or real closed-loop driving. [9] (§9); [49] (OPR-03).
 
-## 8.3 The WorldMechanics decision model
+## 8.3 The decision model
 
 Each synthetic root contains three agents with one second of observed position history, sampled at 11 time points, and observed agent types. The generator includes cruising, lead braking, cut-in, pedestrian crossing, cyclist merging, and intersection turning. Scenario-type labels and future maneuvers are not inference features. Four ego actions travel straight for three seconds at 8, 4, 2, or 0 m/s, producing progress \(p=(24,12,6,0)\) m. Evaluation uses 30 future positions at 0.1-second intervals, ego radius 1.5 m, and vehicle/pedestrian/cyclist radii of 2.2/0.6/1.0 m. [19] (§7.2); [11].
 
@@ -1205,7 +1207,7 @@ Historical schedule replay remains another evidence family. After site recalibra
 
 ## 9.5 Query-before-information architecture
 
-WorldMechanics formalized this distinction through an observation API, an action budget, and separate information policies. A root contains eight decision contexts, each constructed from seven days of synthetic observed history. Before another record is purchased, the router sees only base-view features and predictions already needed for base allocation. Future outcomes, latent regimes, root identifiers, and unpurchased views are not permitted inference features. Simulation outcomes provide fitting targets and evaluation, not runtime observations. [11]; [23].
+The research suite formalized this distinction through an observation API, an action budget, and separate information policies. A root contains eight decision contexts, each constructed from seven days of synthetic observed history. Before another record is purchased, the router sees only base-view features and predictions already needed for base allocation. Future outcomes, latent regimes, root identifiers, and unpurchased views are not permitted inference features. Simulation outcomes provide fitting targets and evaluation, not runtime observations. [11]; [23].
 
 There are two purchasable view types. The behavioral view expands the records used for stay/request log-ratio summaries from six to 32. The electrical view expands current-response log-residual records from six to 35. Both read more of the existing seven-day history. Neither reveals future departure, future demand, future current, or a hidden acceptance parameter directly. The information policy may purchase at most two views per root in the current inherited policy bundle. Evaluating a possible query with a model is not itself a purchase. [11] glossary and Twin input contract.
 
@@ -1387,7 +1389,7 @@ The original reports add complementary evidence. Field charging predictions bene
 
 ## 10.2 Strong comparators change the conclusion
 
-A candidate-versus-original comparison asks whether an intervention has value relative to doing nothing. A candidate-versus-strong-control comparison asks whether the new method is needed to obtain that value. WorldMechanics repeatedly finds that the answers differ. In the latest Physical Output study, the selected natural-distribution transition policy reduces response error against the original predictor, yet the older v0.12 policy achieves lower response error on the same confirmation cohort. The difference is therefore not explained away by comparing different data. [52]
+A candidate-versus-original comparison asks whether an intervention has value relative to doing nothing. A candidate-versus-strong-control comparison asks whether the new method is needed to obtain that value. The research suite repeatedly finds that the answers differ. In the latest Physical Output study, the selected natural-distribution transition policy reduces response error against the original predictor, yet the older v0.12 policy achieves lower response error on the same confirmation cohort. The difference is therefore not explained away by comparing different data. [52]
 
 The native representation study similarly separates targeted learning from global shrinkage and a simple observation-based guard. The v0.13 effect improvement remains measurable, but its invariance bound fails. In v0.16, improving average effect accuracy does not eliminate the large-command null distortion. These comparisons prevent a purely representational explanation from being accepted when a simpler output or control policy is competitive. [53, 58]
 
@@ -1610,7 +1612,7 @@ These priorities are proposed from the observed bottlenecks. No numerical gain i
 
 # 14 Conclusions {#chapter-14}
 
-WorldMechanics establishes a research framework for evaluating whether an observation-based intervention is useful beyond a strong fixed alternative. Its four original lineages contribute physical prediction and observability analysis, segmentation repair, uncertainty-aware trajectory decisions, and information acquisition for charging control. The extensions implement these ideas with explicit observation contracts, scenario-level paired comparisons, protection requirements, preserved artifacts, and executable checks.
+The project establishes a research framework for evaluating whether an observation-based intervention is useful beyond a strong fixed alternative. Its four original lineages contribute physical prediction and observability analysis, segmentation repair, uncertainty-aware trajectory decisions, and information acquisition for charging control. The extensions implement these ideas with explicit observation contracts, scenario-level paired comparisons, protection requirements, preserved artifacts, and executable checks.
 
 The prediction objective has been achieved in several specified comparisons, including original field studies and controlled trajectory and segmentation experiments. The intervention objective has conditional support under particular models, commands, and comparators, while unique causal interpretation and broad invariance remain unestablished. The decision objective has positive evidence in some original restricted-control studies, but the latest PrePlan and TwinResolve candidates do not meet their replacement requirements. Selective output and segmentation correction show local improvements while failing stronger-comparator or protection conditions.
 
@@ -1620,17 +1622,17 @@ Reproduction support is substantial within its measured scope: source and data i
 
 # References {#references}
 
-Project repository sources below refer to the frozen v0.16.0 baseline, commit f0eaa04089cb1f30ee281dfe84165861cd914af7. Original reports retain their own dates and identifiers. Companion-file paths refer to the report package; external links identify the original publication or official source. Access review date: 30 November 2026.
+Project repository sources below refer to the frozen v0.16.0 baseline, commit f0eaa04089cb1f30ee281dfe84165861cd914af7. Original reports retain their own dates, titles and identifiers, including the previous project name WorldMechanics. Companion-file paths refer to the report package; external links identify the original publication or official source. Access review date: 30 November 2026.
 
 [1] WorldMechanics historical performance claim ledger. Companion file `supporting/evidence/historical_claims.json`.
 
 [2] WorldMechanics v0.16 quantitative claim ledger. Companion file `supporting/evidence/claim_ledger.json`.
 
-[3] [WorldMechanics v0.16 results and decisions](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md). File `docs/RESULTS.md`.
+[3] [WorldMechanics v0.16 results and decisions](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md). File `docs/RESULTS.md`.
 
-[4] [WorldMechanics v0.16 primary experiment protocol](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md). File `study/PROTOCOL.md`.
+[4] [WorldMechanics v0.16 primary experiment protocol](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md). File `study/PROTOCOL.md`.
 
-[5] [MAPSCALE follow-up protocol](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md). File `study/MAPSCALE_FOLLOWUP_PROTOCOL.md`.
+[5] [MAPSCALE follow-up protocol](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md). File `study/MAPSCALE_FOLLOWUP_PROTOCOL.md`.
 
 [6] Physical-Causal Interpretability Interim Technical Report audited English edition. Companion file `supporting/archived_sources.md`.
 
@@ -1640,33 +1642,33 @@ Project repository sources below refer to the frozen v0.16.0 baseline, commit f0
 
 [9] PrePlan-RiskFM Interim Research Report. Companion file `supporting/archived_sources.md`.
 
-[10] [WorldMechanics initial development plan](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md). File `study/history/v01/DEVELOPMENT_PLAN_KO.md`.
+[10] [WorldMechanics initial development plan](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md). File `study/history/v01/DEVELOPMENT_PLAN_KO.md`.
 
 [11] WorldMechanics implementation and evaluation contracts. Companion file `supporting/evidence/latest_contracts.json`.
 
 [12] WorldMechanics fitted estimator inventory. Companion file `supporting/evidence/model_inventory.json`.
 
-[13] [WorldMechanics v0.16 saved-data audit receipt](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json). File `study/results/v16_audit.json`.
+[13] [WorldMechanics v0.16 saved-data audit receipt](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json). File `study/results/v16_audit.json`.
 
-[14] [Recorded complete replay comparison](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/full_replay.json). File `study/results/full_replay.json`.
+[14] [Recorded complete replay comparison](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/full_replay.json). File `study/results/full_replay.json`.
 
 [15] Portable dependency restoration verification receipt. Companion file `supporting/portable/receipts/RESTORE_VERIFICATION.json`.
 
-[16] [Physical Representation v0.16 implementation](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py). File `study/code/native.py`.
+[16] [Physical Representation v0.16 implementation](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py). File `study/code/native.py`.
 
-[17] [Physical Output v0.16 implementation](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py). File `study/code/output.py`.
+[17] [Physical Output v0.16 implementation](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py). File `study/code/output.py`.
 
 [18] Original-project design and evidence synthesis. Companion file `supporting/evidence/original_design_register.json`.
 
 [19] WorldMechanics integrated knowledge dossier. Companion file `supporting/archived_sources.md`.
 
-[20] [WorldMechanics source provenance](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/PROVENANCE.md). File `docs/PROVENANCE.md`.
+[20] [WorldMechanics source provenance](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/PROVENANCE.md). File `docs/PROVENANCE.md`.
 
-[21] [WorldMechanics reproduction instructions](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md). File `docs/REPRODUCIBILITY.md`.
+[21] [WorldMechanics reproduction instructions](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md). File `docs/REPRODUCIBILITY.md`.
 
-[22] [Packaged evidence verifier](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/tools/verify_evidence.py). File `tools/verify_evidence.py`.
+[22] [Packaged evidence verifier](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/tools/verify_evidence.py). File `tools/verify_evidence.py`.
 
-[23] [TwinResolve v0.16 implementation](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py). File `study/code/twin.py`.
+[23] [TwinResolve v0.16 implementation](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py). File `study/code/twin.py`.
 
 [24] [Inducing Causal Structure for Interpretable Neural Networks](https://proceedings.mlr.press/v162/geiger22a.html). Atticus Geiger, Zhengxuan Wu, Hanson Lu, Josh Rozner, Elisa Kreiss, Thomas Icard, Noah Goodman, Christopher Potts. ICML; PMLR 162:7324-7338.
 
@@ -1682,7 +1684,7 @@ Project repository sources below refer to the frozen v0.16.0 baseline, commit f0
 
 [30] [Mastering Multiple-Expert Routing: Realizable H-Consistency and Strong Guarantees for Learning to Defer](https://proceedings.mlr.press/v267/mao25c.html). Anqi Mao, Mehryar Mohri, Yutao Zhong. ICML; PMLR 267:43035-43066.
 
-[31] [TwinResolve simulation-allocation record](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json). File `study/results/twin/allocation.json`.
+[31] [TwinResolve simulation-allocation record](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json). File `study/results/twin/allocation.json`.
 
 [32] Related-work and external-data review. Companion file `supporting/evidence/related_sources.json`.
 
@@ -1714,59 +1716,59 @@ Project repository sources below refer to the frozen v0.16.0 baseline, commit f0
 
 [46] [Argoverse 2](https://www.argoverse.org/av2.html).
 
-[47] [MAPSCALE v0.16 implementation](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py). File `study/code/mapscale.py`.
+[47] [MAPSCALE v0.16 implementation](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py). File `study/code/mapscale.py`.
 
-[48] [PrePlan v0.16 implementation](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py). File `study/code/preplan.py`.
+[48] [PrePlan v0.16 implementation](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py). File `study/code/preplan.py`.
 
 [49] Original-project quantitative claim ledger and source identities. Companion file `supporting/evidence/supplemental_claims.json`.
 
 [50] WorldMechanics version timeline v0.01 through v0.16. Companion file `supporting/evidence/version_timeline.json`.
 
-[51] [Integrated inherited-baseline numerical verification](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/baseline_replay/INTEGRATED_QA.json). File `study/results/baseline_replay/INTEGRATED_QA.json`.
+[51] [Integrated inherited-baseline numerical verification](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/baseline_replay/INTEGRATED_QA.json). File `study/results/baseline_replay/INTEGRATED_QA.json`.
 
-[52] [Physical Output v0.16 result file](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json). File `study/results/output/results.json`.
+[52] [Physical Output v0.16 result file](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json). File `study/results/output/results.json`.
 
-[53] [WorldMechanics v0.13 PC](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/physical_causal/RESULTS_KO.md). File `study/history/v13/physical_causal/RESULTS_KO.md`.
+[53] [WorldMechanics v0.13 PC](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/physical_causal/RESULTS_KO.md). File `study/history/v13/physical_causal/RESULTS_KO.md`.
 
-[54] [WorldMechanics v0.12 PC](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/physical_causal/RESULTS_KO.md). File `study/history/v12/physical_causal/RESULTS_KO.md`.
+[54] [WorldMechanics v0.12 PC](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/physical_causal/RESULTS_KO.md). File `study/history/v12/physical_causal/RESULTS_KO.md`.
 
-[55] [WorldMechanics v0.08 PC](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/physical_causal/RESULTS_KO.md). File `study/history/v08/physical_causal/RESULTS_KO.md`.
+[55] [WorldMechanics v0.08 PC](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/physical_causal/RESULTS_KO.md). File `study/history/v08/physical_causal/RESULTS_KO.md`.
 
-[56] [WorldMechanics v0.11 PC](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md). File `study/history/v11/physical_causal/RESULTS_KO.md`.
+[56] [WorldMechanics v0.11 PC](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md). File `study/history/v11/physical_causal/RESULTS_KO.md`.
 
-[57] [WorldMechanics v0.14 PC](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v14/physical_causal/RESULTS_KO.md). File `study/history/v14/physical_causal/RESULTS_KO.md`.
+[57] [WorldMechanics v0.14 PC](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v14/physical_causal/RESULTS_KO.md). File `study/history/v14/physical_causal/RESULTS_KO.md`.
 
-[58] [Physical Representation v0.16 result file](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json). File `study/results/native/results.json`.
+[58] [Physical Representation v0.16 result file](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json). File `study/results/native/results.json`.
 
-[59] [WorldMechanics saved-result diagnostics](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json). File `study/results/diagnostics.json`.
+[59] [WorldMechanics saved-result diagnostics](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json). File `study/results/diagnostics.json`.
 
-[60] [WorldMechanics v0.07 MAP](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md). File `study/history/v07/DEVELOPMENT_REVIEW_KO.md`.
+[60] [WorldMechanics v0.07 MAP](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md). File `study/history/v07/DEVELOPMENT_REVIEW_KO.md`.
 
-[61] [WorldMechanics v0.10 MAP](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md). File `study/history/v10/mapscale/RESULTS_KO.md`.
+[61] [WorldMechanics v0.10 MAP](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md). File `study/history/v10/mapscale/RESULTS_KO.md`.
 
-[62] [WorldMechanics v0.11 MAP](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md). File `study/history/v11/mapscale/RESULTS_KO.md`.
+[62] [WorldMechanics v0.11 MAP](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md). File `study/history/v11/mapscale/RESULTS_KO.md`.
 
-[63] [MAPSCALE v0.16 main result file](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json). File `study/results/mapscale/results.json`.
+[63] [MAPSCALE v0.16 main result file](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json). File `study/results/mapscale/results.json`.
 
-[64] [MAPSCALE follow-up result file](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json). File `study/results/map_guard/results.json`.
+[64] [MAPSCALE follow-up result file](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json). File `study/results/map_guard/results.json`.
 
 [65] WorldMechanics stored illustrative cases and exact array locators. Companion file `supporting/evidence/latest_saved_cases.json`.
 
-[66] [TwinResolve v0.16 confirmation results](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json). File `study/results/twin/confirmation.json`.
+[66] [TwinResolve v0.16 confirmation results](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json). File `study/results/twin/confirmation.json`.
 
-[67] [WorldMechanics v0.13 TWIN](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/twinresolve/RESULTS_KO.md). File `study/history/v13/twinresolve/RESULTS_KO.md`.
+[67] [WorldMechanics v0.13 TWIN](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/twinresolve/RESULTS_KO.md). File `study/history/v13/twinresolve/RESULTS_KO.md`.
 
-[68] [WorldMechanics repository overview](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/README.md). File `README.md`.
+[68] [WorldMechanics repository overview](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/README.md). File `README.md`.
 
-[69] [Full experiment regeneration runner](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/reproduce.py). File `study/code/reproduce.py`.
+[69] [Full experiment regeneration runner](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/reproduce.py). File `study/code/reproduce.py`.
 
-[70] [Recorded full experiment dependencies](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/requirements.txt). File `study/requirements.txt`.
+[70] [Recorded full experiment dependencies](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/requirements.txt). File `study/requirements.txt`.
 
-[71] [Dependency restoration implementation](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/restore.py). File `study/code/restore.py`.
+[71] [Dependency restoration implementation](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/restore.py). File `study/code/restore.py`.
 
-[72] [Evidence verification scope and continuous integration](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/CI.md). File `docs/CI.md`.
+[72] [Evidence verification scope and continuous integration](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/CI.md). File `docs/CI.md`.
 
-[73] [Original dependency archive hash manifest](https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json). File `study/INPUT_SHA256.json`.
+[73] [Original dependency archive hash manifest](https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json). File `study/INPUT_SHA256.json`.
 
 [74] Portable payload manifest. Companion file `supporting/portable/PAYLOAD_MANIFEST.json`.
 
@@ -3586,7 +3588,7 @@ metric: normal worst-decile loss; unit: kWh; comparator value: 1.58435; candidat
 
 metric: stress worst-decile loss; unit: kWh; comparator value: 1.850168; candidate value: 1.836192; favorable direction: lower_is_better; difference from printed values: -0.013976; uncertainty: interval not specified; orientation not specified; status not_reported_for_this_contrast_in_cited_passage.
 
-Scope: The original report explicitly states that the energy and tail-loss requirements for this particular study passed. This original daily-reallocation study is distinct from the later WorldMechanics v0.16 information-query router. Its pass and the later router no-adoption decision are compatible.
+Scope: The original report explicitly states that the energy and tail-loss requirements for this particular study passed. This original daily-reallocation study is distinct from the later v0.16 information-query router. Its pass and the later router no-adoption decision are compatible.
 
 Controls: Absolute energy gains are only 6-8 Wh/vehicle; cost rises by 0.001128/0.001326 USD. Direction-specific-vs-single-risk-score CI includes zero; phase-aware sLLF supplies more energy at greater cost.
 
@@ -3710,7 +3712,7 @@ metric: ADE; unit: m; comparator value: 5.7126; candidate value: 4.1502; favorab
 
 metric: FDE; unit: m; comparator value: 15.7121; candidate value: 11.3329; favorable direction: lower_is_better; reported difference: -4.3792; uncertainty: interval [-6.1713, -2.8473]; orientation candidate_minus_comparator; status reported_in_original_document; confidence level 0.95; reported relative reduction percent: 27.87.
 
-Scope: Toy synthetic foundation v0.1, distinct from WorldMechanics v0.01 and original P77. 
+Scope: Toy synthetic foundation v0.1, distinct from this research suite's v0.01 and original P77. 
 
 Controls: Constant acceleration is stronger than CV at 4.4420/12.1447 m; a paired hybrid-versus-CA interval is not supplied. Hybrid miss@2m is 95.24%.
 

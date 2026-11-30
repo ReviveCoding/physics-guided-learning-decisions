@@ -8,20 +8,22 @@ Start inside a prepared glibc-based Linux x86_64 environment or x86_64 WSL2 dist
 
 The backup drive can use exFAT for storage. The workspace must be on a native Linux filesystem such as ext4 so the runtime, symbolic links and source-identification attributes can be restored. The included Python environment supplies Python 3.12.14 and its pinned packages. The recovery commands use that environment without a system Python installation or package-index access.
 
-Copy the complete `WorldMechanics/portable` backup folder when moving to another computer. In WSL, adjust `/mnt/e` to its actual mounted drive and choose a new workspace:
+Copy the complete `Physics-Guided-Learning-Decisions/portable` backup folder when moving to another computer. In WSL, adjust `/mnt/e` to its actual mounted drive and choose a new workspace:
 
 ```bash
-bash /mnt/e/WorldMechanics/portable/restore_latest.sh \
-  "$HOME/worldmechanics-work"
+bash /mnt/e/Physics-Guided-Learning-Decisions/portable/restore_latest.sh \
+  "$HOME/physics-guided-learning-decisions-work"
 ```
+
+The current checkpoint requires `project_title` to be `Physics-Guided Learning and Decision Systems` and `project_subtitle` to be `Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making`. Its repository identity is `ReviveCoding/physics-guided-learning-decisions`.
 
 The current checkpoint is identified by files beside the shell entry point:
 
 | Backup path | Purpose |
 |---|---|
-| `LATEST_CHECKPOINT.json` | Repository, release tag, exact source commit, frozen study-tree identity, and source-bundle path, size and SHA-256. |
+| `LATEST_CHECKPOINT.json` | Exact `project_title` and `project_subtitle`, repository, release tag, source commit, frozen study-tree identity, and source-bundle path, size and SHA-256. |
 | `LATEST_SHA256SUMS.txt` | Checksums for the checkpoint manifest, recovery shell, recovery helper and current-source Git bundle. |
-| `overlays/v0.16.2-<commit-prefix>/WorldMechanics-v0.16.2.bundle` | Current repository objects, references, documentation and publication files for offline recovery. The manifest specifies the actual path. |
+| `overlays/v0.16.3-<commit-prefix>/physics-guided-learning-decisions-v0.16.3.bundle` | Current repository objects, references, documentation and publication files for offline recovery. The manifest specifies the actual path. |
 | `restore_latest.sh` and `restore_checkpoint.py` | The shell entry point and checkpoint recovery implementation. Their repository sources are under `tools/`. |
 | `LATEST_READY.json`, when present | Recorded outcome of a completed current-code restoration. The manifest alone does not establish that restoration has been tested. |
 
@@ -31,7 +33,7 @@ The workspace contains the following paths after successful restoration:
 |---|---|
 | `payload/` | Extracted immutable base payload, including original archives, Python and offline wheels. |
 | `base/` | Exact v0.16.0 repository, restored inherited baseline and receipts from this base-restoration run. |
-| `repository/` | Current repository at the full commit from `LATEST_CHECKPOINT.json`, on branch `continue/v0.16.2`. |
+| `repository/` | Current repository at the full commit from `LATEST_CHECKPOINT.json`, on branch `continue/v0.16.3`. |
 | `run-python.sh` | Launcher that resolves the included runtime and inherited baseline relative to its own workspace. |
 | `receipts/LATEST_RESTORE_VERIFICATION.json` | Current-code restoration result, with the recovered checkpoint identity and verification outcomes. |
 | `receipts/LATEST_EVIDENCE_VERIFICATION.json` | Current repository's saved-data audit result. |
@@ -45,26 +47,26 @@ A successful restore records `status: passed` in `receipts/LATEST_RESTORE_VERIFI
 Enter the current repository and use the included interpreter:
 
 ```bash
-WM_WORKSPACE="$HOME/worldmechanics-work"
-cd "$WM_WORKSPACE/repository"
+PROJECT_WORKSPACE="$HOME/physics-guided-learning-decisions-work"
+cd "$PROJECT_WORKSPACE/repository"
 git branch --show-current
 git log -1 --format='%H %s'
-bash "$WM_WORKSPACE/run-python.sh" --version
+bash "$PROJECT_WORKSPACE/run-python.sh" --version
 ```
 
-The branch is `continue/v0.16.2`; the commit must agree with `LATEST_CHECKPOINT.json`. The [offline verification commands](REPRODUCIBILITY.md#offline-verification-in-a-recovered-workspace) use this launcher for evidence and publication checks. The same guide gives optional full-regeneration commands, which start new research work and write to a new run directory.
+The branch is `continue/v0.16.3`; the commit must agree with `LATEST_CHECKPOINT.json`. The [offline verification commands](REPRODUCIBILITY.md#offline-verification-in-a-recovered-workspace) use this launcher for evidence and publication checks. The same guide gives optional full-regeneration commands, which start new research work and write to a new run directory.
 
 Recovery tests in repository CI check the tooling's specified safety cases. The historical base receipts below describe a clean restore on the same physical computer. A new current-code receipt records its own execution and environment. None of these statements establishes a test on a separate physical computer unless that test is actually performed and recorded.
 
 ## Immutable base checkpoint
 
-The immutable base payload preserves the WorldMechanics v0.16.0 research checkpoint at commit `f0eaa04089cb1f30ee281dfe84165861cd914af7`, its 15 inherited dependency archives, the original WM16 archive, and an offline Linux Python environment. The package was restored from the E-drive backup into a new Linux directory on 2026-11-30. Its original archive files, runtime and verification records are retained.
+The immutable base payload preserves the v0.16.0 research checkpoint, originally published as WorldMechanics, at commit `f0eaa04089cb1f30ee281dfe84165861cd914af7`, its 15 inherited dependency archives, the original WM16 archive, and an offline Linux Python environment. The package was restored from the E-drive backup into a new Linux directory on 2026-11-30. Its original archive files, runtime and verification records are retained.
 
 This base payload is separate from the GitHub source checkout and release ZIP. Later repository documentation or tooling changes do not update the checkpoint inside this backup. Its exact version is recorded in `SOURCE_MANIFEST.json` and `READY.json`.
 
 ## Base payload layout and identity
 
-The backup entry point is `E:\WorldMechanics\portable`, normally `/mnt/e/WorldMechanics/portable` in WSL. Copy the complete backup directory when moving it to another drive.
+The backup entry point is `E:\Physics-Guided-Learning-Decisions\portable`, normally `/mnt/e/Physics-Guided-Learning-Decisions/portable` in WSL. Copy the complete backup directory when moving it to another drive.
 
 | Path beside the payload archive | Purpose |
 |---|---|
@@ -107,9 +109,9 @@ Use a prepared glibc-based Linux x86_64 environment or x86_64 WSL2 distribution 
 The E backup uses exFAT for storage. The tar preserves Linux file metadata, symbolic links, and original source-identification attributes. Extract the runtime and restore the repository onto a native Linux filesystem such as ext4. Choose two distinct new or empty directories outside the backup:
 
 ```bash
-bash /mnt/e/WorldMechanics/portable/restore_from_backup.sh \
-  "$HOME/worldmechanics-payload" \
-  "$HOME/worldmechanics-restored"
+bash /mnt/e/Physics-Guided-Learning-Decisions/portable/restore_from_backup.sh \
+  "$HOME/physics-guided-payload" \
+  "$HOME/physics-guided-restored"
 ```
 
 Adjust the backup path if its drive or directory changes. The first output directory receives the extracted payload. The second receives `repository/`, `baseline/`, `receipts/`, and runtime cache files. The script rejects nonempty destinations and checks the payload destination's filesystem before extraction.
@@ -123,18 +125,18 @@ The script verifies the complete tar checksum, extracts it with user extended at
 5. Loads the inherited `dispatch.so` libraries and runs the repository's 223-check saved-data verifier.
 6. Confirms that the recovered repository remains unchanged and writes the final receipt.
 
-Inspect `worldmechanics-restored/receipts/RESTORE_VERIFICATION.json` after completion. A `status` of `passed` records completion of the sequence. `SAVED_DATA_AUDIT.json` records the narrower evidence-audit result. Retain failure receipts and use a new destination for a subsequent recovery attempt.
+Inspect `physics-guided-restored/receipts/RESTORE_VERIFICATION.json` after completion. A `status` of `passed` records completion of the sequence. `SAVED_DATA_AUDIT.json` records the narrower evidence-audit result. Retain failure receipts and use a new destination for a subsequent recovery attempt.
 
 ## Verify an already extracted base payload
 
 For an archive check without restoring another repository, use the existing helper with a new report path outside the payload:
 
 ```bash
-WM_PAYLOAD="$HOME/worldmechanics-payload"
-WM_CHECKS="$HOME/worldmechanics-archive-check"
-bash "$WM_PAYLOAD/run-python.sh" "$WM_PAYLOAD/worldmechanics_portable.py" \
-  verify --root "$WM_PAYLOAD" \
-  --report "$WM_CHECKS/ARCHIVE_VERIFICATION.json" --require-xattrs
+PROJECT_PAYLOAD="$HOME/physics-guided-payload"
+PROJECT_CHECKS="$HOME/physics-guided-archive-check"
+bash "$PROJECT_PAYLOAD/run-python.sh" "$PROJECT_PAYLOAD/worldmechanics_portable.py" \
+  verify --root "$PROJECT_PAYLOAD" \
+  --report "$PROJECT_CHECKS/ARCHIVE_VERIFICATION.json" --require-xattrs
 ```
 
 The command checks the original archives, their member CRCs and SHA-256 digests, source files, and preserved source-identification metadata. It writes the requested receipt and an adjacent `ARCHIVE_VERIFICATION_MEMBER_SHA256.json` file. It does not clone a repository, restore the historical baseline, or run the saved-data audit.
@@ -142,9 +144,9 @@ The command checks the original archives, their member CRCs and SHA-256 digests,
 To run the full restoration sequence from an already extracted payload, choose another new or empty Linux directory:
 
 ```bash
-bash "$WM_PAYLOAD/run-python.sh" "$WM_PAYLOAD/worldmechanics_portable.py" \
-  restore --root "$WM_PAYLOAD" \
-  --output "$HOME/worldmechanics-restored-002" --require-xattrs
+bash "$PROJECT_PAYLOAD/run-python.sh" "$PROJECT_PAYLOAD/worldmechanics_portable.py" \
+  restore --root "$PROJECT_PAYLOAD" \
+  --output "$HOME/physics-guided-restored-002" --require-xattrs
 ```
 
 The launcher is `run-python.sh` at the payload root. `runtime/python-relative-path.txt` identifies its included interpreter. Neither command requires a Python installation from a package index.
@@ -154,14 +156,14 @@ The launcher is `run-python.sh` at the payload root. `runtime/python-relative-pa
 Run the packaged interpreter directly through its launcher:
 
 ```bash
-bash "$HOME/worldmechanics-payload/run-python.sh" --version
+bash "$HOME/physics-guided-payload/run-python.sh" --version
 ```
 
 If a separate package directory is needed, use the included wheelhouse and hash requirements:
 
 ```bash
-bash "$HOME/worldmechanics-payload/rebuild_packages.sh" \
-  "$HOME/worldmechanics-packages-rebuilt"
+bash "$HOME/physics-guided-payload/rebuild_packages.sh" \
+  "$HOME/physics-guided-packages-rebuilt"
 ```
 
 The rebuild command requires a new or empty target and uses `--no-index --require-hashes`. It creates the requested package directory; it does not change the launcher's configured `runtime/site-packages` path. The existing installed packages are sufficient for the documented restoration and saved-data checks.

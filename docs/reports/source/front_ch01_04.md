@@ -1,16 +1,16 @@
-# WorldMechanics
+# Physics-Guided Learning and Decision Systems
 
 Comprehensive Technical Report
 
-Physical causal intervention, segmentation repair, risk aware planning, and information acquisition
+Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
 
-Evidence through WorldMechanics v0.16.0  
+Evidence through v0.16.0  
 Report date 30 November 2026  
 Code baseline f0eaa04089cb1f30ee281dfe84165861cd914af7
 
 ## Abstract
 
-WorldMechanics studies whether information available before a decision can identify useful interventions on a prediction or control system. It extends four research projects: Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM, and TwinResolve. The work combines small predictive models, explicit physical and decision constraints, selective correction, and paired evaluation against strong alternatives. The resulting research package contains five current experimental branches because physical intervention is evaluated separately at the internal representation and output levels.
+Physics-Guided Learning and Decision Systems studies whether information available before a decision can identify useful interventions on a prediction or control system. It extends four research projects: Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM, and TwinResolve. The work combines small predictive models, explicit physical and decision constraints, selective correction, and paired evaluation against strong alternatives. The resulting research package contains five current experimental branches because physical intervention is evaluated separately at the internal representation and output levels.
 
 The evidence includes original studies using public electric vehicle charging, image, and trajectory data; controlled synthetic studies; development across versions v0.01 through v0.16; and saved implementation, evaluation, and reproduction records. Positive results are specific to their conditions. Examples include a 3.53% reduction in trajectory average displacement error against a quadratic-history comparator in v0.02, a 1.500931 percentage point segmentation F1 gain from temporal information in v0.07, and an 8.83% reduction in physical intervention effect error in v0.13. The last result did not satisfy its separate invariance condition. In the latest output-correction study, response error decreased by 0.043312 A relative to the original predictor, but the candidate remained worse than the stronger v0.12 policy. The latest mask selector improved mean F1 on its eight in-distribution conditions while losing substantially on two clean conditions outside that distribution. [S-HCLAIMS; S-CLAIMS]
 
@@ -20,7 +20,7 @@ None of the five v0.16 candidates met every condition required to replace its fi
 
 The central result is a set of conditional improvements together with a clear record of where those improvements cease to justify replacing an existing policy. Average prediction error, recovery of a physical intervention effect, safe progress, and the net value of additional information are different objectives. The project measures them separately and retains negative results when a new method helps one objective but harms another.
 
-The original charging studies provide evidence that physical residuals, censoring-aware targets, additional sensing, and restricted schedule changes can help under specified data and control assumptions. The image and trajectory studies motivate selective repair and decisions near safety boundaries. The WorldMechanics extensions make the alternatives explicit: an internal intervention is compared with a matched output correction; a repaired mask is compared with preserving the original mask; a faster action is compared with the existing action and a simple margin rule; and a learned information policy is compared with fixed policies that already exploit useful historical information. [S-PC; S-TWIN; S-MAP; S-PRE; S-PLAN]
+The original charging studies provide evidence that physical residuals, censoring-aware targets, additional sensing, and restricted schedule changes can help under specified data and control assumptions. The image and trajectory studies motivate selective repair and decisions near safety boundaries. The project's extensions make the alternatives explicit: an internal intervention is compared with a matched output correction; a repaired mask is compared with preserving the original mask; a faster action is compared with the existing action and a simple margin rule; and a learned information policy is compared with fixed policies that already exploit useful historical information. [S-PC; S-TWIN; S-MAP; S-PRE; S-PLAN]
 
 Current performance should be assessed in three layers. First, earlier positive experiments remain valid within their stated cohorts and comparators. Second, v0.16 contains measurable local improvements, including output correction against the original predictor and segmentation gains on selected in-distribution conditions. Third, the full replacement decisions are negative because accuracy, safety, invariance, or performance against stronger alternatives failed somewhere in the required evaluation. Aggregating those layers into a single project success rate would discard the research questions that distinguish them. [S-HCLAIMS; S-CLAIMS; S-CONTRACTS]
 
@@ -29,6 +29,8 @@ The implementation is a research execution and evidence package. It supports dep
 The next experiments should address the failures directly. Priority questions are whether pre-decision features can rank genuinely safe planning improvements, whether segmentation repair and fallback can preserve both ordinary and shifted conditions, whether physical invariance can be protected without losing intervention accuracy, and whether information-value estimates contain usable signal beyond fixed policies. New confirmation data are necessary after a rule is changed using the current confirmation results. The final chapters specify these proposals without treating their expected benefits as observed performance.
 
 ## Reader guide
+
+Physics-Guided Learning and Decision Systems is the current name of the research software suite previously called WorldMechanics. Historical archive filenames, source-document titles and frozen verification records retain that earlier name. The research checkpoint, component names and reported results are unchanged.
 
 Chapters 1 through 4 establish the scope, research questions, prior work, data, and common evaluation language. Chapters 5 and 6 cover the physical studies, followed by segmentation, planning, and information acquisition in Chapters 7 through 9. Chapters 10 through 14 synthesize the achievements, explain implementation and reproduction, assess limitations, and state the next research questions. The appendices contain implementation identifiers, settings, version history, the full claim index, source identities, and reproduction details.
 
@@ -63,7 +65,7 @@ The extension names are Physical-Causal-Intervention, MAPSCALE-RepairSelect, Pre
 
 ### 1.1 Research definition
 
-WorldMechanics investigates a recurring difficulty in applied machine learning: a model may expose an apparent error or uncertainty without exposing enough information to choose a beneficial intervention. Correcting the prediction, moving an internal representation, selecting a different physical action, or purchasing additional information can each introduce a new loss. The project asks whether an observation-based decision rule can improve the relevant endpoint while preserving conditions that should not change. [S-PLAN; S-PROTOCOL]
+The project investigates a recurring difficulty in applied machine learning: a model may expose an apparent error or uncertainty without exposing enough information to choose a beneficial intervention. Correcting the prediction, moving an internal representation, selecting a different physical action, or purchasing additional information can each introduce a new loss. The project asks whether an observation-based decision rule can improve the relevant endpoint while preserving conditions that should not change. [S-PLAN; S-PROTOCOL]
 
 The program extends existing projects rather than presenting a single jointly trained model. Physical-Causal Interpretability examines electric vehicle charging physics, observational ambiguity, internal representations, and intervention effects. MAPSCALE studies the recovery of missed segmentation support and preservation of already correct predictions. PrePlan-RiskFM connects trajectory prediction and uncertainty to action-level safety and progress. TwinResolve studies the relationship between charging forecasts, scheduling choices, and the value of additional historical information. Their shared experimental form is useful for comparison, but it does not imply that they share one dataset, loss, training pipeline, or deployment environment. [S-PC; S-MAP; S-PRE; S-TWIN]
 
@@ -175,13 +177,13 @@ No additional numerical performance target is introduced retrospectively. Propos
 
 Interchange intervention training provides a way to align low-level neural behavior with high-level causal structure by comparing the consequences of corresponding interventions. Distributed alignment search addresses the alignment between interpretable variables and distributed neural representations. These works motivate intervention-based tests rather than relying only on correlations between activations and labels. The physical studies apply related intervention and alignment principles to small charging models with explicit latent factors and matched controls. [R-IIT; R-DAS; S-PC]
 
-The interpretation must respect identifiability. An alignment that reproduces selected intervention behavior does not by itself identify a unique latent mechanism. The observability counterexamples in the physical study further show why an input may not determine the desired physical counterfactual. The identifiability literature is used here to frame that limit; its theoretical results are not claimed as a new theorem proved by WorldMechanics. [R-IDENT; S-PC]
+The interpretation must respect identifiability. An alignment that reproduces selected intervention behavior does not by itself identify a unique latent mechanism. The observability counterexamples in the physical study further show why an input may not determine the desired physical counterfactual. The identifiability literature is used here to frame that limit; its theoretical results are not claimed as a new theorem proved by this project. [R-IDENT; S-PC]
 
 The project's specific contribution is the construction and evaluation of physically meaningful intervention targets, observation-equivalent examples, donor contracts, output controls, and invariance requirements. The report therefore presents success against the relevant output and random-direction controls before attributing a result to the intended internal representation. Later failures under stronger controls remain part of the evidence.
 
 ### 3.2 Risk calibration and downstream decisions
 
-Learn then Test separates learning a predictor from testing candidate decision rules against risk requirements. Its guarantees depend on the specified tests, dependence assumptions, and error-control procedure. WorldMechanics uses calibration and acceptance concepts in several versions, but the latest empirical scenario-bootstrap rules are not automatically equivalent to a complete Learn then Test procedure. A reference to the literature does not transfer its guarantee to a different implementation. [R-LTT; S-CONTRACTS]
+Learn then Test separates learning a predictor from testing candidate decision rules against risk requirements. Its guarantees depend on the specified tests, dependence assumptions, and error-control procedure. The project uses calibration and acceptance concepts in several versions, but the latest empirical scenario-bootstrap rules are not automatically equivalent to a complete Learn then Test procedure. A reference to the literature does not transfer its guarantee to a different implementation. [R-LTT; S-CONTRACTS]
 
 End-to-end conformal calibration studies uncertainty in relation to a downstream optimization objective. It is relevant to PrePlan's distinction between point forecasts, interval behavior, and selected actions. The current project uses its own residual corrections, margins, and action rules. It does not claim implementation of that paper's full optimization architecture or a theorem inherited from it. [R-E2E; S-PRE]
 
@@ -215,7 +217,7 @@ The evidence supports application-specific methodological and engineering contri
 
 ### 4.1 Data lineage
 
-The original projects and the latest extensions use different sources and serve different purposes. Public field data anchor parts of the charging prediction research. The original image study evaluates selected segmentation development examples. PrePlan combines a historical motion-data result, a separate synthetic forecasting study, and exploratory pedestrian evaluation. The latest WorldMechanics branches primarily use controlled synthetic scenarios and inherited fixed components. A later synthetic study therefore cannot be described as an independent field confirmation of an earlier public-data result. [S-PC; S-TWIN; S-MAP; S-PRE; S-PROVENANCE]
+The original projects and the latest extensions use different sources and serve different purposes. Public field data anchor parts of the charging prediction research. The original image study evaluates selected segmentation development examples. PrePlan combines a historical motion-data result, a separate synthetic forecasting study, and exploratory pedestrian evaluation. The latest branches in this research suite primarily use controlled synthetic scenarios and inherited fixed components. A later synthetic study therefore cannot be described as an independent field confirmation of an earlier public-data result. [S-PC; S-TWIN; S-MAP; S-PRE; S-PROVENANCE]
 
 Table 5. Data sources and their role in the evidence
 
@@ -226,7 +228,7 @@ Table 5. Data sources and their role in the evidence
 | KIT charging characterization | Physical and battery-response reference data | Exact archived version and use are determined by project manifests |
 | Original MAPSCALE images and fixed backbone predictions | Segmentation development and repair analysis | 16 frames from two contexts, with positive support concentrated in one context |
 | Original motion and pedestrian records | Historical P77 result and separate ETH/UCY exploration | Selected tracks, scenes, and overlapping windows have distinct roles |
-| WorldMechanics synthetic generators | Controlled intervention, mask, trajectory, and information-policy comparisons | Generated scenario with all repeated commands, views, and futures kept together |
+| Project synthetic generators | Controlled intervention, mask, trajectory, and information-policy comparisons | Generated scenario with all repeated commands, views, and futures kept together |
 
 The official ACN portal identifies the data source and registration conditions. ACN-Sim supplies an open simulator whose software license is distinct from the data access terms. Electric Nation includes records whose measurement intervals and field meanings require attention to the specific export. The KIT record supplies its own data license. ETH and UCY source conditions and mirrored preprocessing must not be conflated with the license of a model repository that hosts a convenient copy. Waymo's dataset terms and official evaluation procedure are separate from a historical claim recorded in the project. [D-ACN; D-ACN-REGISTER; D-ACNSIM-PAPER; D-ACNSIM-CODE; D-UK; D-UK-FIELDS; D-KIT; D-ETH; D-UCY; D-ETHUCY-MIRROR; D-WAYMO-TERMS]
 
@@ -273,7 +275,7 @@ A metric's unit and aggregation order are part of its definition. Physical effec
 
 Latest segmentation F1 is computed by pooling TP, FP, and FN across five pairs within a scenario and condition, then taking the prescribed condition and scenario averages. It is not an average of five pair-level F1 values. Original image-level pixel pooling follows the original report's contract. [S-MAP-CODE; S-MAP]
 
-Trajectory ADE averages errors at valid timestamps; FDE evaluates the specified forecast endpoint. In the relevant WorldMechanics forecasting studies, a missing endpoint is not silently replaced by the last valid observation. Minimum ADE or FDE over multiple proposed trajectories is a different metric from error of a single prediction. [S-PRE; S-DOS]
+Trajectory ADE averages errors at valid timestamps; FDE evaluates the specified forecast endpoint. In the relevant forecasting studies in this research suite, a missing endpoint is not silently replaced by the last valid observation. Minimum ADE or FDE over multiple proposed trajectories is a different metric from error of a single prediction. [S-PRE; S-DOS]
 
 PrePlan progress is the distance of a selected three-second action, averaged over all evaluated scenarios. A newly unsafe event occurs when the comparator was safe and the selected candidate has negative true margin. Changed-support safe headroom averages the attainable true-safe progress gain over the full cohort, restricted in the numerator to scenarios whose action changed. It is not a clearance distance or an average restricted to changed cases. [S-PRE-CODE; S-CONTRACTS]
 

@@ -1,3 +1,30 @@
+# Physics-Guided Learning and Decision Systems v0.16.3
+
+Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
+
+Project identity and distribution release.
+
+## What this release changes
+
+1. Adopts the official project title and subtitle in the current repository, documentation, technical report and resume brief.
+2. Updates current report filenames, file links and required-format verification while retaining their scientific content and source references.
+3. Aligns the recovery manifest, current-source bundle, Git origin and `continue/v0.16.3` branch with `ReviveCoding/physics-guided-learning-decisions`. The canonical backup root is `E:\Physics-Guided-Learning-Decisions`.
+4. Preserves the frozen scientific study, original archive identities and immutable v0.16.0 base payload.
+
+## Research and provenance scope
+
+This release changes the project identity and its distribution references. It introduces no new experiments, fitted models or performance claims. The study's v0.16.0 identities and the original source-archive hashes remain unchanged. The report titles and current filenames use the new name; historical source identifiers retain their original names where needed for provenance.
+
+The current recovery manifest records the exact title, subtitle and source commit. Its separately hashed bundle is named `physics-guided-learning-decisions-v0.16.3.bundle` beneath the manifest-selected `overlays/` path. The preserved base payload keeps its original filename and checksum. See [PORTABILITY.md](docs/PORTABILITY.md) for recovery and [PROVENANCE.md](docs/PROVENANCE.md) for the historical identity boundary.
+
+## Read and verify
+
+Use the [technical report](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf), [resume brief](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.pdf), [CI guide](docs/CI.md) and [offline continuation guide](docs/PORTABILITY.md). Verification still separates scientific saved-data checks, publication integrity, recovery-tool tests and actual restoration receipts.
+
+## Earlier releases
+
+The entries below describe releases published under the former project name WorldMechanics. Their release names and version-specific behavior are retained as historical records; current file links lead to the renamed publication files.
+
 # WorldMechanics v0.16.2
 
 Offline continuation and recovery release.
@@ -39,7 +66,7 @@ The experimental code, protocols, fitted estimators and recorded arrays retain t
 
 ## Read and verify
 
-Start with the [comprehensive technical report](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf), [resume brief](docs/reports/WorldMechanics_Resume_Brief_EN.pdf), [reproducibility guide](docs/REPRODUCIBILITY.md) or [portable recovery guide](docs/PORTABILITY.md).
+Start with the [comprehensive technical report](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf), [resume brief](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.pdf), [reproducibility guide](docs/REPRODUCIBILITY.md) or [portable recovery guide](docs/PORTABILITY.md).
 
 ```bash
 python -m pip install -r requirements-ci.txt

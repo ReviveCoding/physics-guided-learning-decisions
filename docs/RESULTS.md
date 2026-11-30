@@ -4,7 +4,7 @@
 
 ## Decision
 
-WorldMechanics v0.16 tested five primary candidates across four research projects. None met all criteria for replacing its baseline. The separate MAPSCALE follow-up also failed its complete replacement criteria. Positive average effects are retained alongside the controls, uncertainty estimates, and conditions that prevented promotion.
+The v0.16 research checkpoint tested five primary candidates across four research projects. None met all criteria for replacing its baseline. The separate MAPSCALE follow-up also failed its complete replacement criteria. Positive average effects are retained alongside the controls, uncertainty estimates, and conditions that prevented promotion.
 
 The v0.16 additions use synthetic generators and inherited fixed checkpoints. Earlier project reports include field and public-data experiments; those earlier findings are not fresh v0.16 field validation. The [primary protocol](../study/PROTOCOL.md), [follow-up protocol](../study/MAPSCALE_FOLLOWUP_PROTOCOL.md), and branch results are the evidence for the figures below.
 

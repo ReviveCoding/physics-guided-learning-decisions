@@ -28,8 +28,8 @@ MANIFEST_NAME = "PUBLICATION_SHA256.json"
 REQUIRED_FILES = {
     f"{name}.{extension}"
     for name in (
-        "WorldMechanics_Comprehensive_Technical_Report_EN",
-        "WorldMechanics_Resume_Brief_EN",
+        "Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN",
+        "Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN",
     )
     for extension in ("md", "docx", "pdf")
 }

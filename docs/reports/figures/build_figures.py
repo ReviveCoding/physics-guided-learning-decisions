@@ -34,7 +34,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 COMMIT = "f0eaa04089cb1f30ee281dfe84165861cd914af7"
-GIT = f"https://github.com/ReviveCoding/WorldMechanics/blob/{COMMIT}/"
+GIT = f"https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/{COMMIT}/"
 BLUE = "#0072B2"
 GREEN = "#00856A"
 ORANGE = "#C54E23"
@@ -599,8 +599,8 @@ def main():
         fig = build(record["data"])
         layout = verify_layout(fig)
         png, pdf = args.output_dir / (key+".png"), args.output_dir / (key+".pdf")
-        fig.savefig(png, dpi=300, metadata={"Software": "WorldMechanics frozen-result figure builder"})
-        fig.savefig(pdf, metadata={"Creator": "WorldMechanics frozen-result figure builder", "CreationDate": None, "ModDate": None})
+        fig.savefig(png, dpi=300, metadata={"Software": "Physics-Guided Learning and Decision Systems frozen-result figure builder"})
+        fig.savefig(pdf, metadata={"Creator": "Physics-Guided Learning and Decision Systems frozen-result figure builder", "CreationDate": None, "ModDate": None})
         with Image.open(png) as im:
             pixel_size = list(im.size); dpi = list(im.info.get("dpi", ()))
             assert pixel_size == [int(round(v*300)) for v in fig.get_size_inches()]

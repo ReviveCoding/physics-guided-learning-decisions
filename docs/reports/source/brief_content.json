@@ -1,9 +1,10 @@
 {
-  "title": "WorldMechanics Resume Brief",
-  "byline": "Jinwoo Bae | Research through v0.16.0 | 30 November 2026",
+  "title": "Physics-Guided Learning and Decision Systems",
+  "byline": "Resume Brief | Jinwoo Bae | Research through v0.16.0 | 30 November 2026",
   "overview": [
-    "WorldMechanics develops ML methods and research software for EV charging forecasts, segmentation repair, trajectory decisions and selective information acquisition. It extends Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM and TwinResolve through physical modeling, observation-based correction and controlled evaluation.",
-    "Contribution scope: algorithm and model implementation, feature engineering, experimental design, inference optimization and reproducible software delivery. The v0.16 implementation contains 22 fitted estimators across five experimental branches."
+    "Physics-Guided Learning and Decision Systems is a research suite of ML methods and software for EV charging forecasts, segmentation repair, trajectory decisions and selective information acquisition. It extends Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM and TwinResolve through physical modeling, observation-based correction and controlled evaluation.",
+    "Contribution scope: algorithm and model implementation, feature engineering, experimental design, inference optimization and reproducible software delivery. The v0.16 implementation contains 22 fitted estimators across five experimental branches.",
+    "Previously named WorldMechanics; historical source filenames and verification records retain that name."
   ],
   "representative_bullets": [
     {
@@ -281,7 +282,7 @@
     {
       "id": "C17",
       "heading": "Deterministic experiment replay",
-      "text": "Validated reproducible WorldMechanics execution using fixed seeds, frozen source versions and exact JSON-and-array comparisons, reproducing all 11 result JSON files and 2,631 arrays across 327 evaluation files in the recorded replay.",
+      "text": "Validated reproducible execution of the research suite using fixed seeds, frozen source versions and exact JSON-and-array comparisons, reproducing all 11 result JSON files and 2,631 arrays across 327 evaluation files in the recorded replay.",
       "keywords": [
         "Deterministic replay",
         "Regression testing",
@@ -595,8 +596,8 @@
     }
   ],
   "primary_source": {
-    "label": "WorldMechanics Comprehensive Technical Report",
-    "url": "https://github.com/ReviveCoding/WorldMechanics/releases/download/v0.16.1/WorldMechanics_Comprehensive_Technical_Report_EN.pdf",
+    "label": "Physics-Guided Learning and Decision Systems Comprehensive Technical Report",
+    "url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/download/v0.16.3/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf",
     "description": ", 30 November 2026, evidence through v0.16.0. Page numbers below refer to its 135-page PDF. The report links the original studies, versioned implementations, protocols and result artifacts."
   },
   "references": [
@@ -640,5 +641,6 @@
       "coverage": "Technical skills and implementation details",
       "location": "Comprehensive report Chapters 5-9 and 11; Appendix C, pp. 84-92; source-linked model inventory and implementation contracts. Original MAPSCALE details appear in Section 7.2, pp. 35-37; inherited TwinResolve source and portable scripts support the data-processing and shell-integration entries."
     }
-  ]
+  ],
+  "subtitle": "Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making"
 }

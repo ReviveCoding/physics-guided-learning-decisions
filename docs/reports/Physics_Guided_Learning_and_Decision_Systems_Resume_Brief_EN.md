@@ -1,12 +1,16 @@
-# WorldMechanics Resume Brief
+# Physics-Guided Learning and Decision Systems
 
-Jinwoo Bae | Research through v0.16.0 | 30 November 2026
+Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
+
+Resume Brief | Jinwoo Bae | Research through v0.16.0 | 30 November 2026
 
 ## A Project Overview
 
-WorldMechanics develops ML methods and research software for EV charging forecasts, segmentation repair, trajectory decisions and selective information acquisition. It extends Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM and TwinResolve through physical modeling, observation-based correction and controlled evaluation.
+Physics-Guided Learning and Decision Systems is a research suite of ML methods and software for EV charging forecasts, segmentation repair, trajectory decisions and selective information acquisition. It extends Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM and TwinResolve through physical modeling, observation-based correction and controlled evaluation.
 
 Contribution scope: algorithm and model implementation, feature engineering, experimental design, inference optimization and reproducible software delivery. The v0.16 implementation contains 22 fitted estimators across five experimental branches.
+
+Previously named WorldMechanics; historical source filenames and verification records retain that name.
 
 ## B Suggested Representative Resume Bullets
 
@@ -122,7 +126,7 @@ Keywords: GitHub Actions; Continuous integration; Schema and integrity validatio
 
 ### C17 Deterministic experiment replay
 
-Validated reproducible WorldMechanics execution using fixed seeds, frozen source versions and exact JSON-and-array comparisons, reproducing all 11 result JSON files and 2,631 arrays across 327 evaluation files in the recorded replay.
+Validated reproducible execution of the research suite using fixed seeds, frozen source versions and exact JSON-and-array comparisons, reproducing all 11 result JSON files and 2,631 arrays across 327 evaluation files in the recorded replay.
 
 Keywords: Deterministic replay; Regression testing; Seed management; Artifact comparison; Reproducible research.
 
@@ -247,7 +251,7 @@ Systems and tools: Conditional inference, CPU profiling, multiprocessing, Git, G
 
 ## F Source References
 
-[WorldMechanics Comprehensive Technical Report](https://github.com/ReviveCoding/WorldMechanics/releases/download/v0.16.1/WorldMechanics_Comprehensive_Technical_Report_EN.pdf), 30 November 2026, evidence through v0.16.0. Page numbers below refer to its 135-page PDF. The report links the original studies, versioned implementations, protocols and result artifacts.
+[Physics-Guided Learning and Decision Systems Comprehensive Technical Report](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/download/v0.16.3/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf), 30 November 2026, evidence through v0.16.0. Page numbers below refer to its 135-page PDF. The report links the original studies, versioned implementations, protocols and result artifacts.
 
 R1 B1 and C1-C4. Comprehensive report Sections 5.2 and 5.4-5.7, pp. 19-24; Appendix D original Physical results. Original audited Physical-Causal Interpretability report, pp. 8-13, 19 and 22-25.
 

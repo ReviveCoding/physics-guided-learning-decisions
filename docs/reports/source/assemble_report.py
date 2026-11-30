@@ -2,7 +2,7 @@ from pathlib import Path
 import json,re
 HERE=Path(__file__).resolve().parent
 OUT=HERE.parent
-STEM="WorldMechanics_Comprehensive_Technical_Report_EN"
+STEM="Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN"
 COMMIT="f0eaa04089cb1f30ee281dfe84165861cd914af7"
 CHUNKS=['front_ch01_04.md','ch05_06_physical.md','ch07_08_map_preplan.md','ch09_twin.md','ch10_14_synthesis.md','appendices_A_D.md','appendices_E_H.md']
 def read(p):return json.loads(Path(p).read_text())
@@ -87,7 +87,7 @@ def assemble(raw,cat,fmeta):
     contents+=['']
     t=t.replace('## Notation and terminology','\n'.join(contents)+'\n## Notation and terminology',1)
     refs=['## References {#references}','',
-          'Project repository sources below refer to the frozen v0.16.0 baseline, commit '+COMMIT+'. Original reports retain their own dates and identifiers. Companion-file paths refer to the report package; external links identify the original publication or official source. Access review date: 30 November 2026.','']
+          'Project repository sources below refer to the frozen v0.16.0 baseline, commit '+COMMIT+'. Original reports retain their own dates, titles and identifiers, including the previous project name WorldMechanics. Companion-file paths refer to the report package; external links identify the original publication or official source. Access review date: 30 November 2026.','']
     registry=[]
     for n,sid in enumerate(used,1):
         x=cat[sid];url=x['url_or_package_path'];title=x['title']
@@ -103,7 +103,7 @@ def assemble(raw,cat,fmeta):
     # Convert the body hierarchy to Word Heading 1/2/3 while reserving the first title.
     def heading(m):
         hashes,title=m[1],m[2]
-        if title=='WorldMechanics':return '# WorldMechanics'
+        if title=='Physics-Guided Learning and Decision Systems':return '# Physics-Guided Learning and Decision Systems'
         if len(hashes)>=2:
             if re.match(r'^\d+ ',title):title+=' {#chapter-'+title.split()[0]+'}'
             elif title.startswith('Appendix '):title+=' {#appendix-'+title.split()[1].lower()+'}'

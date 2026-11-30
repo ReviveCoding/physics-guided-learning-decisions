@@ -1,4 +1,4 @@
-"""Recover and verify the current repository using an offline checkpoint bundle."""
+"""Recover Physics-Guided Learning and Decision Systems from an offline bundle."""
 
 from __future__ import annotations
 
@@ -16,9 +16,12 @@ import time
 from datetime import datetime, timezone
 
 
-VERSION = "v0.16.2"
-REPOSITORY = "ReviveCoding/WorldMechanics"
-ORIGIN = "https://github.com/ReviveCoding/WorldMechanics.git"
+PROJECT_TITLE = "Physics-Guided Learning and Decision Systems"
+PROJECT_SUBTITLE = "Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making"
+VERSION = "v0.16.3"
+REPOSITORY = "ReviveCoding/physics-guided-learning-decisions"
+ORIGIN = "https://github.com/ReviveCoding/physics-guided-learning-decisions.git"
+BUNDLE_BASENAME = f"physics-guided-learning-decisions-{VERSION}.bundle"
 CONTINUATION_BRANCH = "continue/" + VERSION
 STUDY_TREE = "9f4728a0f119c4dfc6441a16831649a120d07cc8"
 BASE_COMMIT = "f0eaa04089cb1f30ee281dfe84165861cd914af7"
@@ -115,10 +118,11 @@ def new_target(path: Path) -> Path:
 
 
 def validate_manifest(value: dict) -> dict:
-    required = {"schema_version", "repository", "version", "tag", "commit", "study_tree", "bundle"}
+    required = {"schema_version", "project_title", "project_subtitle", "repository", "version", "tag", "commit", "study_tree", "bundle"}
     require(isinstance(value, dict), "Checkpoint manifest must be an object")
     require(required <= value.keys() and not value.keys() - required - {"created_utc"}, "Unexpected checkpoint manifest fields")
     require(type(value["schema_version"]) is int and value["schema_version"] == 1, "Unsupported checkpoint schema")
+    require(value["project_title"] == PROJECT_TITLE and value["project_subtitle"] == PROJECT_SUBTITLE, "Project title or subtitle mismatch")
     require(value["repository"] == REPOSITORY and value["version"] == VERSION and value["tag"] == VERSION, "Repository or release identity mismatch")
     require(isinstance(value["commit"], str) and re.fullmatch(r"[0-9a-f]{40}", value["commit"]), "Invalid commit SHA")
     require(value["study_tree"] == STUDY_TREE, "Historical study tree contract changed")
@@ -127,7 +131,7 @@ def validate_manifest(value: dict) -> dict:
     bundle = value["bundle"]
     require(isinstance(bundle, dict) and set(bundle) == {"path", "size_bytes", "sha256"}, "Invalid bundle manifest")
     require(safe_relative(bundle["path"]), "Unsafe bundle path")
-    pattern = rf"overlays/{re.escape(VERSION)}-([0-9a-f]{{7,40}})/WorldMechanics-{re.escape(VERSION)}\.bundle"
+    pattern = rf"overlays/{re.escape(VERSION)}-([0-9a-f]{{7,40}})/{re.escape(BUNDLE_BASENAME)}"
     match = re.fullmatch(pattern, bundle["path"])
     require(match is not None and value["commit"].startswith(match[1]), "Bundle path does not identify the pinned commit")
     require(type(bundle["size_bytes"]) is int and bundle["size_bytes"] > 0, "Invalid bundle byte size")
@@ -354,6 +358,8 @@ def main() -> int:
     args = parser.parse_args()
     started = time.monotonic()
     receipt = {"schema_version": 1, "status": "failed", "operation": "latest_offline_restore",
+               "project_title": PROJECT_TITLE, "project_subtitle": PROJECT_SUBTITLE,
+               "repository": REPOSITORY,
                "started_utc": utc(), "host": platform.node(), "platform": platform.platform(),
                "python": platform.python_version(), "full_training_repeated": False,
                "new_research_experiments_run": False, "network_commands_invoked": False,

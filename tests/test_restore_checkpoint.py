@@ -1,6 +1,7 @@
 """Small safety and identity fixtures; these do not perform a payload restoration."""
 
 import copy
+import hashlib
 import importlib.util
 import json
 import os
@@ -25,9 +26,10 @@ SPEC.loader.exec_module(recovery)
 def manifest():
     return {
         "schema_version": 1, "repository": recovery.REPOSITORY,
+        "project_title": recovery.PROJECT_TITLE, "project_subtitle": recovery.PROJECT_SUBTITLE,
         "version": recovery.VERSION, "tag": recovery.VERSION,
         "commit": "1" * 40, "study_tree": recovery.STUDY_TREE,
-        "bundle": {"path": "overlays/v0.16.2-111111111111/WorldMechanics-v0.16.2.bundle",
+        "bundle": {"path": "overlays/v0.16.3-111111111111/physics-guided-learning-decisions-v0.16.3.bundle",
                    "size_bytes": 123, "sha256": "a" * 64},
     }
 
@@ -51,13 +53,70 @@ class RecoverySafetyTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     recovery.validate_manifest(data)
         for key, value in [("size_bytes", True), ("path", "../escape.bundle"),
-                           ("path", "overlays/v0.16.2-2222222/WorldMechanics-v0.16.2.bundle"),
+                           ("path", "overlays/v0.16.3-2222222/physics-guided-learning-decisions-v0.16.3.bundle"),
                            ("sha256", "not-a-hash")]:
             with self.subTest(bundle_key=key, value=value):
                 data = manifest()
                 data["bundle"][key] = value
                 with self.assertRaises(ValueError):
                     recovery.validate_manifest(data)
+
+    def test_renamed_project_identity_is_required(self):
+        current = manifest()
+        self.assertEqual(current["project_title"], "Physics-Guided Learning and Decision Systems")
+        self.assertEqual(current["project_subtitle"], "Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making")
+        self.assertEqual(current["repository"], "ReviveCoding/physics-guided-learning-decisions")
+        self.assertEqual(recovery.ORIGIN, "https://github.com/ReviveCoding/physics-guided-learning-decisions.git")
+        self.assertEqual(recovery.CONTINUATION_BRANCH, "continue/v0.16.3")
+        changes = [("project_title", "WorldMechanics"), ("project_subtitle", "Physical modeling"),
+                   ("repository", "ReviveCoding/WorldMechanics"), ("version", "v0.16.2"), ("tag", "v0.16.2")]
+        for key, value in changes:
+            with self.subTest(key=key):
+                data = copy.deepcopy(current)
+                data[key] = value
+                with self.assertRaises(ValueError):
+                    recovery.validate_manifest(data)
+        for key in ["project_title", "project_subtitle"]:
+            data = copy.deepcopy(current)
+            del data[key]
+            with self.assertRaises(ValueError):
+                recovery.validate_manifest(data)
+
+    @unittest.skipUnless(platform.system() == "Linux" and shutil.which("bash") and shutil.which("git"), "Linux tools are required")
+    def test_renamed_bundle_paths_in_python_and_shell(self):
+        current = manifest()
+        recovery.validate_manifest(current)
+        rejected = ["overlays/v0.16.2-111111111111/WorldMechanics-v0.16.2.bundle",
+                    "overlays/v0.16.3-111111111111/WorldMechanics-v0.16.3.bundle"]
+        for path in rejected:
+            data = copy.deepcopy(current)
+            data["bundle"]["path"] = path
+            with self.assertRaises(ValueError):
+                recovery.validate_manifest(data)
+        for index, bundle_path in enumerate([current["bundle"]["path"], *rejected]):
+            with self.subTest(bundle_path=bundle_path):
+                backup = self.root / f"backup-{index}"
+                backup.mkdir()
+                shutil.copyfile(SHELL, backup / "restore_latest.sh")
+                shutil.copyfile(HELPER, backup / "restore_checkpoint.py")
+                data = copy.deepcopy(current)
+                data["bundle"]["path"] = bundle_path
+                (backup / "LATEST_CHECKPOINT.json").write_text(json.dumps(data))
+                bundle = backup / bundle_path
+                bundle.parent.mkdir(parents=True)
+                bundle.write_bytes(b"path-validation fixture only")
+                names = ["LATEST_CHECKPOINT.json", "restore_latest.sh", "restore_checkpoint.py", bundle_path]
+                (backup / "LATEST_SHA256SUMS.txt").write_text("".join(
+                    hashlib.sha256((backup / name).read_bytes()).hexdigest() + "  " + name + "\n" for name in names))
+                workspace = self.root / f"workspace-{index}"
+                result = subprocess.run(["bash", str(backup / "restore_latest.sh"), str(workspace)], capture_output=True, text=True)
+                self.assertNotEqual(result.returncode, 0)
+                if index == 0:
+                    self.assertIn("Missing original backup file: restore_from_backup.sh", result.stderr)
+                else:
+                    self.assertIn("Unexpected latest checksum path", result.stderr)
+                self.assertFalse((workspace / "payload").exists())
+                self.assertFalse((workspace / "base").exists())
 
     def test_duplicate_json_and_nonfinite_rejected(self):
         path = self.root / "manifest.json"

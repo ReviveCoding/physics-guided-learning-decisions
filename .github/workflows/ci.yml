@@ -48,7 +48,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: wm16-verification-${{ github.run_id }}-${{ github.run_attempt }}
+          name: physics-guided-learning-decisions-verification-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             build/verification.json
             build/publication.json

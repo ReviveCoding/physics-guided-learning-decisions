@@ -1,6 +1,6 @@
 # Reproducibility
 
-WorldMechanics v0.16 supports three distinct operations: verifying packaged files, recomputing results from saved evaluation data, and regenerating the experiments from inherited source archives. Completing one operation does not imply that the others have been completed.
+The v0.16 research checkpoint supports three distinct operations: verifying packaged files, recomputing results from saved evaluation data, and regenerating the experiments from inherited source archives. Completing one operation does not imply that the others have been completed.
 
 The commands below use Bash on Linux or WSL2, from the repository root. Use [PORTABILITY.md](PORTABILITY.md) to recover the current source overlay with the separately supplied v0.16.0 offline payload. The [CI guide](CI.md) defines the lightweight verification scope. The installed-environment commands use a package index; the recovered-workspace commands below use the included interpreter and packages without network access.
 
@@ -30,9 +30,9 @@ The verifier preserves the original study and writes the current validation rece
 The underlying audit can also be run directly. It recomputes metrics and consistency checks from saved predictions and decisions without fitting or loading the inherited experiment models. It writes `results/v16_audit.json` and `results/diagnostics.json`, so use a copy to preserve the packaged evidence:
 
 ```bash
-WM_AUDIT_DIR=$(mktemp -d "${TMPDIR:-/tmp}/worldmechanics-v016-audit.XXXXXX")
-cp -a study "$WM_AUDIT_DIR/study"
-python "$WM_AUDIT_DIR/study/code/audit.py"
+PROJECT_AUDIT_DIR=$(mktemp -d "${TMPDIR:-/tmp}/physics-guided-v016-audit.XXXXXX")
+cp -a study "$PROJECT_AUDIT_DIR/study"
+python "$PROJECT_AUDIT_DIR/study/code/audit.py"
 ```
 
 The unique temporary directory keeps each direct audit separate. The audit dependencies are NumPy, SciPy, and threadpoolctl. The original audit receipt records 223 passed checks and no failures. A newly completed run should be reported separately with its own environment and revision. Source: [audit implementation](../study/code/audit.py), [saved receipt](../study/results/v16_audit.json).
@@ -42,11 +42,11 @@ The unique temporary directory keeps each direct audit separate. The audit depen
 After `restore_latest.sh` completes, use the workspace launcher with the recovered current repository. It resolves the included runtime relative to the workspace and keeps the original archive files intact:
 
 ```bash
-WM_WORKSPACE="$HOME/worldmechanics-work"
-cd "$WM_WORKSPACE/repository"
-bash "$WM_WORKSPACE/run-python.sh" tools/verify_evidence.py \
+PROJECT_WORKSPACE="$HOME/physics-guided-learning-decisions-work"
+cd "$PROJECT_WORKSPACE/repository"
+bash "$PROJECT_WORKSPACE/run-python.sh" tools/verify_evidence.py \
   --study-dir study --report build/verification.json
-bash "$WM_WORKSPACE/run-python.sh" tools/verify_publication.py \
+bash "$PROJECT_WORKSPACE/run-python.sh" tools/verify_publication.py \
   --repo-dir . --report build/publication.json
 ```
 
@@ -60,7 +60,7 @@ Keep the original archives below one parent directory. The v0.14 Core and PrePla
 
 ```bash
 python -m pip install -r study/requirements.txt
-python study/code/reproduce.py /path/to/worldmechanics_archives /path/to/new_run
+python study/code/reproduce.py /path/to/original_archives /path/to/new_run
 ```
 
 The runner verifies archive hashes, restores the inherited baseline, repeats v0.15 verification, trains and evaluates the new branches, executes the MAPSCALE follow-up, and audits the newly saved data. It writes logs and results under the new run directory. The paths in this command are user-selected directories, not files included in the repository. Full regeneration is possible only when all required original archives are available and pass their hash checks.
@@ -78,13 +78,13 @@ The comparison covers the selected result JSON files and evaluation arrays imple
 The recovered workspace also supplies the 15 required historical archives under `payload/originals/`. To perform a new complete experiment, choose a new run directory and use the same launcher:
 
 ```bash
-WM_WORKSPACE="$HOME/worldmechanics-work"
-WM_RUN="$WM_WORKSPACE/runs/reproduction-001"
-cd "$WM_WORKSPACE/repository"
-bash "$WM_WORKSPACE/run-python.sh" study/code/reproduce.py \
-  "$WM_WORKSPACE/payload/originals" "$WM_RUN"
-bash "$WM_WORKSPACE/run-python.sh" study/code/compare_runs.py \
-  study "$WM_RUN" "$WM_WORKSPACE/runs/reproduction-001-comparison.json"
+PROJECT_WORKSPACE="$HOME/physics-guided-learning-decisions-work"
+PROJECT_RUN="$PROJECT_WORKSPACE/runs/reproduction-001"
+cd "$PROJECT_WORKSPACE/repository"
+bash "$PROJECT_WORKSPACE/run-python.sh" study/code/reproduce.py \
+  "$PROJECT_WORKSPACE/payload/originals" "$PROJECT_RUN"
+bash "$PROJECT_WORKSPACE/run-python.sh" study/code/compare_runs.py \
+  study "$PROJECT_RUN" "$PROJECT_WORKSPACE/runs/reproduction-001-comparison.json"
 ```
 
 These commands start new training and evaluation work. They are separate from the completed historical replay and from the archive, runtime, saved-data and publication checks performed during recovery. Use a fresh output directory for each complete run and retain its logs and comparison receipt.

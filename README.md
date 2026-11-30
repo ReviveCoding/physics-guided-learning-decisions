@@ -1,10 +1,12 @@
-# WorldMechanics
+# Physics-Guided Learning and Decision Systems
 
-[Technical report](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf) · [Resume brief](docs/reports/WorldMechanics_Resume_Brief_EN.pdf) · [Results](docs/RESULTS.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Recovery guide](docs/PORTABILITY.md) · [Releases](https://github.com/ReviveCoding/WorldMechanics/releases) · [CI runs](https://github.com/ReviveCoding/WorldMechanics/actions/workflows/ci.yml)
+Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
 
-WorldMechanics investigates how physical structure, causal interventions, and uncertainty estimates can improve predictions and decisions. It connects four research projects through explicit failure analysis, strong fixed controls, separate development and confirmation data, and executable checks of recorded evidence.
+[Technical report](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf) · [Resume brief](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.pdf) · [Results](docs/RESULTS.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Recovery guide](docs/PORTABILITY.md) · [Releases](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases) · [CI runs](https://github.com/ReviveCoding/physics-guided-learning-decisions/actions/workflows/ci.yml)
 
-Release v0.16.2 adds an offline continuation path for the current repository, using a separately verified source overlay with the preserved v0.16.0 research payload. The English technical report, resume brief and source-linked materials introduced in [v0.16.1](https://github.com/ReviveCoding/WorldMechanics/releases/tag/v0.16.1) remain available. The research code, fitted models and recorded results retain their [v0.16.0](https://github.com/ReviveCoding/WorldMechanics/releases/tag/v0.16.0) identities.
+Physics-Guided Learning and Decision Systems investigates how physical structure, causal interventions, and uncertainty estimates can improve predictions and decisions. It connects four research projects through explicit failure analysis, strong fixed controls, separate development and confirmation data, and executable checks of recorded evidence.
+
+Release v0.16.3 adopts the current project title and subtitle across the repository, reports and recovery package. It retains the offline continuation workflow introduced in [v0.16.2](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.2) and the report content introduced in [v0.16.1](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.1). The scientific code, fitted models and recorded results retain their [v0.16.0](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.0) identities. Earlier releases used the name WorldMechanics; original archive names and hashes remain unchanged as [provenance](docs/PROVENANCE.md).
 
 The v0.16.0 research checkpoint contains five primary experimental branches and a separate MAPSCALE follow-up. None of the five primary candidates met every criterion for replacing its baseline. The release preserves the improvements, failed criteria, fitted models, evaluation arrays, protocols, and reproducibility records needed to inspect that conclusion. The follow-up also did not qualify for replacement. See [results](docs/RESULTS.md) and the [release notes](RELEASE_NOTES.md).
 
@@ -36,19 +38,19 @@ Lower error and cost are better. MAPSCALE differences above are percentage point
 
 | Document | Formats | Purpose |
 |---|---|---|
-| Comprehensive technical report | [PDF](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf), [Word](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.docx), [Markdown](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.md) | Problem definition, methods, implementation, experimental results, evidence scope and reproducibility. |
-| Resume brief | [PDF](docs/reports/WorldMechanics_Resume_Brief_EN.pdf), [Word](docs/reports/WorldMechanics_Resume_Brief_EN.docx), [Markdown](docs/reports/WorldMechanics_Resume_Brief_EN.md) | Representative contribution statements, alternative resume bullets, Keywords and applied technical skills. |
+| Comprehensive technical report | [PDF](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf), [Word](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.docx), [Markdown](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.md) | Problem definition, methods, implementation, experimental results, evidence scope and reproducibility. |
+| Resume brief | [PDF](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.pdf), [Word](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.docx), [Markdown](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.md) | Representative contribution statements, alternative resume bullets, Keywords and applied technical skills. |
 
 ## Continue offline on another computer
 
-Copy the complete `WorldMechanics/portable` backup folder to the destination drive. Inside a prepared Linux x86_64 or WSL2 environment with glibc 2.29 or later, Bash 4 or later, Git, GNU core utilities and GNU tar with extended-attribute support, choose a new workspace on a native Linux filesystem:
+Copy the complete `Physics-Guided-Learning-Decisions/portable` backup folder to the destination drive. Inside a prepared Linux x86_64 or WSL2 environment with glibc 2.29 or later, Bash 4 or later, Git, GNU core utilities and GNU tar with extended-attribute support, choose a new workspace on a native Linux filesystem:
 
 ```bash
-bash /mnt/e/WorldMechanics/portable/restore_latest.sh \
-  "$HOME/worldmechanics-work"
+bash /mnt/e/Physics-Guided-Learning-Decisions/portable/restore_latest.sh \
+  "$HOME/physics-guided-learning-decisions-work"
 ```
 
-Adjust the backup path to its actual mount. The recovery entry point uses `LATEST_CHECKPOINT.json` and `LATEST_SHA256SUMS.txt` to identify the current source overlay, restores the preserved base payload, and creates `repository/` on branch `continue/v0.16.2`. The included interpreter is available through the workspace's `run-python.sh`. Successful completion is recorded in `receipts/LATEST_RESTORE_VERIFICATION.json`; the current evidence and publication checks have separate receipts. Follow the [recovery guide](docs/PORTABILITY.md) for prerequisites, exact output paths and the distinction between current-code recovery and historical verification.
+Adjust the backup path to its actual mount. The recovery entry point uses `LATEST_CHECKPOINT.json` and `LATEST_SHA256SUMS.txt` to identify the current source overlay, restores the preserved base payload, and creates `repository/` on branch `continue/v0.16.3`. The included interpreter is available through the workspace's `run-python.sh`. Successful completion is recorded in `receipts/LATEST_RESTORE_VERIFICATION.json`; the current evidence and publication checks have separate receipts. Follow the [recovery guide](docs/PORTABILITY.md) for prerequisites, exact output paths and the distinction between current-code recovery and historical verification.
 
 ## Inspect the recorded evidence
 

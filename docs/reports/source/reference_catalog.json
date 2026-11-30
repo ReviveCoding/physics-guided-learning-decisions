@@ -13,7 +13,7 @@
     },
     {
       "id": "S-RESULTS",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md",
       "path": "docs/RESULTS.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 17423,
@@ -22,7 +22,7 @@
     },
     {
       "id": "S-PROTOCOL",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
       "path": "study/PROTOCOL.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 5110,
@@ -31,7 +31,7 @@
     },
     {
       "id": "S-FOLLOWUP",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
       "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 938,
@@ -60,7 +60,7 @@
     },
     {
       "id": "S-PLAN",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md",
       "path": "study/history/v01/DEVELOPMENT_PLAN_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 11412,
@@ -79,7 +79,7 @@
     },
     {
       "id": "S-AUDIT",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json",
       "path": "study/results/v16_audit.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 11524,
@@ -88,7 +88,7 @@
     },
     {
       "id": "S-REPLAY",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/full_replay.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/full_replay.json",
       "path": "study/results/full_replay.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 103,
@@ -102,7 +102,7 @@
     },
     {
       "id": "S-NATIVE-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
       "path": "study/code/native.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 3903,
@@ -111,7 +111,7 @@
     },
     {
       "id": "S-OUTPUT-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
       "path": "study/code/output.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 5921,
@@ -130,7 +130,7 @@
     },
     {
       "id": "S-PROVENANCE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/PROVENANCE.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/PROVENANCE.md",
       "path": "docs/PROVENANCE.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 3747,
@@ -139,7 +139,7 @@
     },
     {
       "id": "S-REPRO",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md",
       "path": "docs/REPRODUCIBILITY.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 5886,
@@ -148,7 +148,7 @@
     },
     {
       "id": "S-VERIFY-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/tools/verify_evidence.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/tools/verify_evidence.py",
       "path": "tools/verify_evidence.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 10435,
@@ -157,7 +157,7 @@
     },
     {
       "id": "S-TWIN-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
       "path": "study/code/twin.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 5658,
@@ -394,7 +394,7 @@
     },
     {
       "id": "S-TWIN-ALLOCATION",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json",
       "path": "study/results/twin/allocation.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 3681,
@@ -745,7 +745,7 @@
     },
     {
       "id": "S-MAP-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
       "path": "study/code/mapscale.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 6283,
@@ -754,7 +754,7 @@
     },
     {
       "id": "S-PRE-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
       "path": "study/code/preplan.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 3740,
@@ -773,7 +773,7 @@
     },
     {
       "id": "S-BASELINE-QA",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/baseline_replay/INTEGRATED_QA.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/baseline_replay/INTEGRATED_QA.json",
       "path": "study/results/baseline_replay/INTEGRATED_QA.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 5569,
@@ -782,7 +782,7 @@
     },
     {
       "id": "S-OUTPUT-RESULT",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
       "path": "study/results/output/results.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 19639,
@@ -791,7 +791,7 @@
     },
     {
       "id": "S-V13-PC",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/physical_causal/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/physical_causal/RESULTS_KO.md",
       "path": "study/history/v13/physical_causal/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 14179,
@@ -800,7 +800,7 @@
     },
     {
       "id": "S-V12-PC",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/physical_causal/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/physical_causal/RESULTS_KO.md",
       "path": "study/history/v12/physical_causal/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 7086,
@@ -809,7 +809,7 @@
     },
     {
       "id": "S-V08-PC",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/physical_causal/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/physical_causal/RESULTS_KO.md",
       "path": "study/history/v08/physical_causal/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 9340,
@@ -818,7 +818,7 @@
     },
     {
       "id": "S-V11-PC",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md",
       "path": "study/history/v11/physical_causal/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 9728,
@@ -827,7 +827,7 @@
     },
     {
       "id": "S-V14-PC",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v14/physical_causal/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v14/physical_causal/RESULTS_KO.md",
       "path": "study/history/v14/physical_causal/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 12905,
@@ -836,7 +836,7 @@
     },
     {
       "id": "S-NATIVE-RESULT",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
       "path": "study/results/native/results.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 8627,
@@ -845,7 +845,7 @@
     },
     {
       "id": "S-DIAGNOSTICS",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
       "path": "study/results/diagnostics.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 3644,
@@ -854,7 +854,7 @@
     },
     {
       "id": "S-V07-MAP",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md",
       "path": "study/history/v07/DEVELOPMENT_REVIEW_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 28031,
@@ -863,7 +863,7 @@
     },
     {
       "id": "S-V10-MAP",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md",
       "path": "study/history/v10/mapscale/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 11218,
@@ -872,7 +872,7 @@
     },
     {
       "id": "S-V11-MAP",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md",
       "path": "study/history/v11/mapscale/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 9492,
@@ -881,7 +881,7 @@
     },
     {
       "id": "S-MAP-RESULT",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
       "path": "study/results/mapscale/results.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 24707,
@@ -890,7 +890,7 @@
     },
     {
       "id": "S-GUARD-RESULT",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
       "path": "study/results/map_guard/results.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 24856,
@@ -904,7 +904,7 @@
     },
     {
       "id": "S-TWIN-CONF",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
       "path": "study/results/twin/confirmation.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 11691,
@@ -913,7 +913,7 @@
     },
     {
       "id": "S-V13-TWIN",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/twinresolve/RESULTS_KO.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/twinresolve/RESULTS_KO.md",
       "path": "study/history/v13/twinresolve/RESULTS_KO.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 13029,
@@ -922,7 +922,7 @@
     },
     {
       "id": "S-README",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/README.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/README.md",
       "path": "README.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 7637,
@@ -931,7 +931,7 @@
     },
     {
       "id": "S-RUN-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/reproduce.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/reproduce.py",
       "path": "study/code/reproduce.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 1428,
@@ -940,7 +940,7 @@
     },
     {
       "id": "S-REQUIREMENTS",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/requirements.txt",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/requirements.txt",
       "path": "study/requirements.txt",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 130,
@@ -949,7 +949,7 @@
     },
     {
       "id": "S-RESTORE-CODE",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/restore.py",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/restore.py",
       "path": "study/code/restore.py",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 1443,
@@ -958,7 +958,7 @@
     },
     {
       "id": "S-CI",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/CI.md",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/CI.md",
       "path": "docs/CI.md",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 2712,
@@ -967,7 +967,7 @@
     },
     {
       "id": "S-INPUTS",
-      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+      "url_or_package_path": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
       "path": "study/INPUT_SHA256.json",
       "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
       "bytes": 1827,

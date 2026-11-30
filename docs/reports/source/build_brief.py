@@ -10,7 +10,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 
 WORK=Path(__file__).resolve().parent
 OUT=WORK.parent
-STEM='WorldMechanics_Resume_Brief_EN'
+STEM='Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN'
 BLACK=RGBColor(0,0,0)
 
 def setfont(style,size,bold=False):
@@ -77,9 +77,10 @@ def main():
     for n in ['Heading 1','Heading 2']:
         pf=d.styles[n].paragraph_format;pf.keep_with_next=True;pf.keep_together=True;pf.space_before=Pt(13);pf.space_after=Pt(7)
     foot=s.footer.paragraphs[0];foot.alignment=WD_ALIGN_PARAGRAPH.RIGHT
-    foot.add_run('WorldMechanics | Resume Brief | ')
+    foot.add_run('Physics-Guided Learning and Decision Systems | Resume Brief | ')
     fld=OxmlElement('w:fldSimple');fld.set(qn('w:instr'),'PAGE');foot._p.append(fld)
     d.add_paragraph(x['title'],style='Title')
+    p=d.add_paragraph(x['subtitle'],style='Subtitle');p.paragraph_format.space_after=Pt(6)
     p=d.add_paragraph(x['byline'],style='Subtitle');p.paragraph_format.space_after=Pt(12)
     d.add_heading('A Project Overview',level=1)
     for t in x['overview']:d.add_paragraph(t)
@@ -101,15 +102,15 @@ def main():
         p=d.add_paragraph(ref['id']+' '+ref['coverage']+'. '+ref['location'])
         p.paragraph_format.keep_together=True;p.paragraph_format.space_after=Pt(6)
         for run in p.runs:run.font.size=Pt(10)
-    d.core_properties.title=x['title'];d.core_properties.author='Jinwoo Bae'
-    d.core_properties.subject='Resume bullet options and applied technical skills for WorldMechanics'
-    d.core_properties.keywords='WorldMechanics, resume, physical modeling, forecasting, computer vision, evaluation, reproducibility'
+    d.core_properties.title=x['title']+' Resume Brief';d.core_properties.author='Jinwoo Bae'
+    d.core_properties.subject=x['subtitle']
+    d.core_properties.keywords='Physics-Guided Learning and Decision Systems, resume, physical modeling, forecasting, computer vision, evaluation, reproducibility'
     d.core_properties.comments='';d.core_properties.last_modified_by='Jinwoo Bae'
     from datetime import datetime,timezone
     d.core_properties.created=datetime(2026,11,30,tzinfo=timezone.utc)
     d.core_properties.modified=datetime.now(timezone.utc)
     d.save(OUT/(STEM+'.docx'))
-    lines=['# '+x['title'],'',x['byline'],'','## A Project Overview','',*sum(([v,''] for v in x['overview']),[]),'## B Suggested Representative Resume Bullets','']
+    lines=['# '+x['title'],'',x['subtitle'],'',x['byline'],'','## A Project Overview','',*sum(([v,''] for v in x['overview']),[]),'## B Suggested Representative Resume Bullets','']
     for sec,bs in [('B',x['representative_bullets']),('C',x['bullet_options'])]:
         if sec=='C':lines.extend(['## C Resume Bullet Options',''])
         for b in bs:lines.extend(['### '+b['id']+' '+b['heading'],'',b['text'],'','Keywords: '+'; '.join(b['keywords'])+'.',''])

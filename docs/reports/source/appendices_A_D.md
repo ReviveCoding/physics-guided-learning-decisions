@@ -1794,7 +1794,7 @@ metric: normal worst-decile loss; unit: kWh; comparator value: 1.58435; candidat
 
 metric: stress worst-decile loss; unit: kWh; comparator value: 1.850168; candidate value: 1.836192; favorable direction: lower_is_better; difference from printed values: -0.013976; uncertainty: interval not specified; orientation not specified; status not_reported_for_this_contrast_in_cited_passage.
 
-Scope: The original report explicitly states that the energy and tail-loss requirements for this particular study passed. This original daily-reallocation study is distinct from the later WorldMechanics v0.16 information-query router. Its pass and the later router no-adoption decision are compatible.
+Scope: The original report explicitly states that the energy and tail-loss requirements for this particular study passed. This original daily-reallocation study is distinct from the later v0.16 information-query router. Its pass and the later router no-adoption decision are compatible.
 
 Controls: Absolute energy gains are only 6–8 Wh/vehicle; cost rises by 0.001128/0.001326 USD. Direction-specific-vs-single-risk-score CI includes zero; phase-aware sLLF supplies more energy at greater cost.
 
@@ -1918,7 +1918,7 @@ metric: ADE; unit: m; comparator value: 5.7126; candidate value: 4.1502; favorab
 
 metric: FDE; unit: m; comparator value: 15.7121; candidate value: 11.3329; favorable direction: lower_is_better; reported difference: -4.3792; uncertainty: interval [-6.1713, -2.8473]; orientation candidate_minus_comparator; status reported_in_original_document; confidence level 0.95; reported relative reduction percent: 27.87.
 
-Scope: Toy synthetic foundation v0.1, distinct from WorldMechanics v0.01 and original P77. 
+Scope: Toy synthetic foundation v0.1, distinct from this research suite's v0.01 and original P77. 
 
 Controls: Constant acceleration is stronger than CV at 4.4420/12.1447 m; a paired hybrid-versus-CA interval is not supplied. Hybrid miss@2m is 95.24%.
 

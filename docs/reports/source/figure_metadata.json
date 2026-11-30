@@ -8,7 +8,7 @@
       "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
       "expected_sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json"
     },
     "study/results/output/results.json": {
       "source_path": "study/results/output/results.json",
@@ -16,7 +16,7 @@
       "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
       "expected_sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json"
     },
     "study/results/mapscale/results.json": {
       "source_path": "study/results/mapscale/results.json",
@@ -24,7 +24,7 @@
       "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
       "expected_sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json"
     },
     "study/results/map_guard/results.json": {
       "source_path": "study/results/map_guard/results.json",
@@ -32,7 +32,7 @@
       "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
       "expected_sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json"
     },
     "study/results/preplan/rep0.json": {
       "source_path": "study/results/preplan/rep0.json",
@@ -40,7 +40,7 @@
       "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
       "expected_sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json"
     },
     "study/results/preplan/rep1.json": {
       "source_path": "study/results/preplan/rep1.json",
@@ -48,7 +48,7 @@
       "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
       "expected_sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json"
     },
     "study/results/preplan/rep2.json": {
       "source_path": "study/results/preplan/rep2.json",
@@ -56,7 +56,7 @@
       "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
       "expected_sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json"
     },
     "study/results/diagnostics.json": {
       "source_path": "study/results/diagnostics.json",
@@ -64,7 +64,7 @@
       "sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
       "expected_sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json"
     },
     "study/results/twin/confirmation.json": {
       "source_path": "study/results/twin/confirmation.json",
@@ -72,7 +72,7 @@
       "sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
       "expected_sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json"
     },
     "preparation/latest_saved_cases.json": {
       "source_path": "latest_saved_cases.json",
@@ -88,7 +88,7 @@
       "sha256": "ab8444860d197a07ea8b1805c532fcfbda2f61db169fddfac1cccbd741fe74c3",
       "expected_sha256": "ab8444860d197a07ea8b1805c532fcfbda2f61db169fddfac1cccbd741fe74c3",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/confirmation_0.npz"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/confirmation_0.npz"
     },
     "study/results/twin/confirmation_bank.npz": {
       "source_path": "study/results/twin/confirmation_bank.npz",
@@ -96,7 +96,7 @@
       "sha256": "15072dc72549591f06f74be9eba532a72e7c8920ad25d62e727188b2f04b6dc4",
       "expected_sha256": "15072dc72549591f06f74be9eba532a72e7c8920ad25d62e727188b2f04b6dc4",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation_bank.npz"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation_bank.npz"
     },
     "WorldMechanics_v10_Experiments_2026-11-24.zip": {
       "source_path": "WorldMechanics_v10_Experiments_2026-11-24.zip",
@@ -104,7 +104,7 @@
       "sha256": "6423596ea49a2596891857a4e2b00e8b4dfc9b40403cd35db675f96b51e9a750",
       "expected_sha256": "6423596ea49a2596891857a4e2b00e8b4dfc9b40403cd35db675f96b51e9a750",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
     },
     "WorldMechanics_v10_Experiments_2026-11-24.zip::project_methods_v10/mapscale/cost_results.json": {
       "archive_source": "WorldMechanics_v10_Experiments_2026-11-24.zip",
@@ -112,7 +112,7 @@
       "bytes": 2774,
       "sha256": "2babeb3be9e767b56421517f223e83b9dd6ccf79e416fd70de779cd39c3642c9",
       "immutable_url": null,
-      "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+      "integrity_reference_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
     },
     "WorldMechanics_v13_Experiments_2026-11-27.zip": {
       "source_path": "WorldMechanics_v13_Experiments_2026-11-27.zip",
@@ -120,7 +120,7 @@
       "sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
       "expected_sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
       "expected_hash_matched": true,
-      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+      "immutable_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
     },
     "WorldMechanics_v13_Experiments_2026-11-27.zip::project_methods_v13/twinresolve/results/compute_only_results.json": {
       "archive_source": "WorldMechanics_v13_Experiments_2026-11-27.zip",
@@ -128,7 +128,7 @@
       "bytes": 646,
       "sha256": "47cfac0e7b784e632154dcff399f6dc5eebdd3cd68384070cc312bafe9671c9a",
       "immutable_url": null,
-      "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+      "integrity_reference_url": "https://github.com/ReviveCoding/physics-guided-learning-decisions/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
     }
   },
   "figures": {
@@ -196,13 +196,13 @@
       "artifacts": [
         {
           "filename": "F04.png",
-          "bytes": 170542,
-          "sha256": "184a7da64cd71042afbbb5615b84d4982632373cf839cf7101f5ae8c3a8f5d10"
+          "bytes": 170572,
+          "sha256": "dd0d7bdc78a29689e5c0042a5cbf1e7ba6473b17fb21df24fdb5006aaa280d10"
         },
         {
           "filename": "F04.pdf",
-          "bytes": 24374,
-          "sha256": "f60518598e403ea8da5e37cc04311d2c829166838086b8de6eda8e5fbf3185de"
+          "bytes": 24372,
+          "sha256": "4ec1c6b491904859baf77749039368f10d92e24c02080ff2d2da276e6a27791e"
         }
       ],
       "rendering": {
@@ -317,13 +317,13 @@
       "artifacts": [
         {
           "filename": "F05.png",
-          "bytes": 203068,
-          "sha256": "a7be7eab76674484ed7b612c016c200ca8a5bca2d19587ccbd686adf37620d9e"
+          "bytes": 203098,
+          "sha256": "18c8f5bfdea262907525e47302a6b45cdb6c3ef66a79d3d2cae438d805e21add"
         },
         {
           "filename": "F05.pdf",
-          "bytes": 23243,
-          "sha256": "09d83dedd9b1b93c5a38309cccf77d33f6691f50c0ee6bfe8f9657c4f0b3c3e8"
+          "bytes": 23241,
+          "sha256": "a171a68b3f5b7bb503c0683f7eb3046445d1c2a7f460bb86817b9db746af21ca"
         }
       ],
       "rendering": {
@@ -468,13 +468,13 @@
       "artifacts": [
         {
           "filename": "F06.png",
-          "bytes": 229499,
-          "sha256": "6049dd7c44f1ddc804fd0c2d8879d184b711b231813c6c15edb5ae39720a37e5"
+          "bytes": 229529,
+          "sha256": "5a8895aa0d4db692d0cd66d0752a01c0c0113806b18e3cae2bfb6e57053856b7"
         },
         {
           "filename": "F06.pdf",
-          "bytes": 25462,
-          "sha256": "751cbb33fefab74b12f619234538614007072b113d5d09cde3e33873d3131ae3"
+          "bytes": 25460,
+          "sha256": "dde8db5324790bb24fbdbcfd943452cb9053971098720ad856132c29b97d964b"
         }
       ],
       "rendering": {
@@ -592,13 +592,13 @@
       "artifacts": [
         {
           "filename": "F07.png",
-          "bytes": 211583,
-          "sha256": "bb9e5d50bbffb9628ffb82f160b330429b5ffa43c76af553aa7d5e8b08366408"
+          "bytes": 211613,
+          "sha256": "d29ca406118bee59c05a4c2c5e690add3e89f8f2ce444234510c73a53aa638f2"
         },
         {
           "filename": "F07.pdf",
-          "bytes": 23965,
-          "sha256": "46ff525180fc5b99d58c1f1b1b52affa83b5d6d280b7e71b388120de6a8ccf24"
+          "bytes": 23963,
+          "sha256": "ce81a5fea2781f6d05715f5a10fcfeadb175bc13f4d500579ff3797e8b7438b3"
         }
       ],
       "rendering": {
@@ -701,13 +701,13 @@
       "artifacts": [
         {
           "filename": "F08.png",
-          "bytes": 209183,
-          "sha256": "85d8412bbd317b02aeea662626aae37948309e844c15354c76a8ae006056d389"
+          "bytes": 209213,
+          "sha256": "97d15d4f17ce435012089606393e8deca4e608c5ead710e9323bdd996cfe386d"
         },
         {
           "filename": "F08.pdf",
-          "bytes": 24470,
-          "sha256": "1c417be88f7df5ab4e120a7a6c7b08d844671d8fe17f36a8f685dac35a9e958e"
+          "bytes": 24468,
+          "sha256": "74e209be8566322018684989998d24fe1a9e1eaf9f7fac522cc2987ce9eaf7e0"
         }
       ],
       "rendering": {
@@ -805,13 +805,13 @@
       "artifacts": [
         {
           "filename": "F12.png",
-          "bytes": 215003,
-          "sha256": "8c1df9289b1ff118c0c1edf1de1a9e46047089fc95048881146755efd1e46646"
+          "bytes": 215033,
+          "sha256": "774986acf4615a76172c7931a3c9630998994f667d9f274728bc164b05f06687"
         },
         {
           "filename": "F12.pdf",
-          "bytes": 23519,
-          "sha256": "c9e3a1e9cb4c6cb6e24ef3ca657de09106feb85d904d8ccc9bc8798904c23cd6"
+          "bytes": 23517,
+          "sha256": "4638d564e3c89ed856b9e21dd9fba49896691c94a028553110d7617f834d8eab"
         }
       ],
       "rendering": {
@@ -926,13 +926,13 @@
       "artifacts": [
         {
           "filename": "F13.png",
-          "bytes": 212531,
-          "sha256": "4ddee4a52e7e05023c192db04db9dfd360716c3104be65a91b5aa69d22180602"
+          "bytes": 212561,
+          "sha256": "242102ee399580cbbd3d016e1441a9c27a985d436fe5edca34d75daf8c073b0f"
         },
         {
           "filename": "F13.pdf",
-          "bytes": 22314,
-          "sha256": "5c29bec169c59381d6c14bb93a192a540739ce16dd0a11c05b804daf330fe2d3"
+          "bytes": 22312,
+          "sha256": "52c17d953bf07a483786c348b44966478e33b0f0768370b7c3e057af8c74b384"
         }
       ],
       "rendering": {
@@ -1000,7 +1000,7 @@
   },
   "builder": {
     "filename": "build_figures.py",
-    "sha256": "489524e8640329673f50931bb4909f6dccc58650d9a6dd54342e8816c95315ca"
+    "sha256": "d3f1f2488c13cbd3d11df470c63faa3245599b9e1d2ef893d502c99ded67499b"
   },
   "validation": {
     "status": "PASS",
