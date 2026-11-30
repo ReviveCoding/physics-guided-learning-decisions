@@ -1,0 +1,644 @@
+{
+  "title": "WorldMechanics Resume Brief",
+  "byline": "Jinwoo Bae | Research through v0.16.0 | 30 November 2026",
+  "overview": [
+    "WorldMechanics develops ML methods and research software for EV charging forecasts, segmentation repair, trajectory decisions and selective information acquisition. It extends Physical-Causal Interpretability, MAPSCALE, PrePlan-RiskFM and TwinResolve through physical modeling, observation-based correction and controlled evaluation.",
+    "Contribution scope: algorithm and model implementation, feature engineering, experimental design, inference optimization and reproducible software delivery. The v0.16 implementation contains 22 fitted estimators across five experimental branches."
+  ],
+  "representative_bullets": [
+    {
+      "id": "B1",
+      "heading": "Physical state modeling for charging forecasts",
+      "text": "Developed a shared-state Transformer for Physical-Causal Interpretability to forecast EV charging current using physical decoding and coordinate-swap supervision, reducing five-minute forecast MAE by 33.0% (0.6670 to 0.4469 A versus a neural output-difference baseline) at matched training updates on 10,368 synthetic out-of-distribution scenarios.",
+      "keywords": [
+        "Transformer",
+        "Physics-informed modeling",
+        "Shared latent state",
+        "Counterfactual supervision",
+        "Distribution-shift evaluation"
+      ],
+      "evidence": [
+        "RB-PC-03"
+      ]
+    },
+    {
+      "id": "B2",
+      "heading": "Conditional segmentation inference",
+      "text": "Optimized MAPSCALE inference to reduce CPU processing time using selector-driven lazy candidate evaluation, cutting median per-case latency by 68.1% (41.05 to 13.11 ms versus eager evaluation) while preserving outputs on 120 matched timing cases from 10 synthetic scenarios, four conditions and three repeats.",
+      "keywords": [
+        "Conditional inference",
+        "Lazy evaluation",
+        "CPU profiling",
+        "Output parity",
+        "NumPy"
+      ],
+      "evidence": [
+        "MAP-LAZY-INFERENCE"
+      ]
+    }
+  ],
+  "bullet_options": [
+    {
+      "id": "C1",
+      "heading": "Measurement-aware charging forecasts",
+      "text": "Developed an EV current forecaster to account for irregular telemetry using a gradient-boosted taper residual with recent current, measurement age and local trend, reducing session-averaged five-minute MAE by 13.1% (0.4694 to 0.4078 A versus a locally retrained gated residual) on 631 UK Electric Nation sessions from 60 chargers.",
+      "keywords": [
+        "Time-series forecasting",
+        "Gradient boosting",
+        "Feature engineering",
+        "Telemetry timing",
+        "Session-weighted evaluation"
+      ],
+      "evidence": [
+        "RB-PC-01"
+      ]
+    },
+    {
+      "id": "C2",
+      "heading": "Sensor-assisted intervention inference",
+      "text": "Designed sensor-assisted physical inference to resolve ambiguous charging interventions using an independent acceptance-current measurement (noise standard deviation: 1 A) and selective sign prediction, increasing sign coverage from 23.52% to 33.25% and reducing error among reported signs from 3.51% to 1.31% versus equal-cost extra history across 1,152 simulated scenarios and 2,304 intervention effects.",
+      "keywords": [
+        "Sensor selection",
+        "Physical inversion",
+        "Selective prediction",
+        "Uncertainty calibration",
+        "Paired evaluation"
+      ],
+      "evidence": [
+        "RB-PC-04"
+      ]
+    },
+    {
+      "id": "C3",
+      "heading": "Batch acquisition for model improvement",
+      "text": "Developed a batch active-learning scorer to select useful charging experiments using predicted retraining gains and sample diversity, reducing out-of-distribution forecast MAE by 6.7% (0.792 to 0.739 A versus uniform sampling) at matched budgets of 819 acquired scenarios and 200 training updates per pool across six synthetic evaluation pools.",
+      "keywords": [
+        "Batch active learning",
+        "Acquisition functions",
+        "Diversity sampling",
+        "Matched labeling budgets",
+        "Controlled retraining"
+      ],
+      "evidence": [
+        "RB-PC-05"
+      ]
+    },
+    {
+      "id": "C4",
+      "heading": "Numerically verified charging simulation",
+      "text": "Implemented a piecewise 208 V charging simulator to generate factual and intervention rollouts using explicit state-of-charge and taper dynamics, matching ACN-Sim with a maximum current discrepancy of 2.6e-13 A across 512 trajectories and 4,608 time bins under the tested configurations.",
+      "keywords": [
+        "Physical simulation",
+        "EV charging dynamics",
+        "Numerical verification",
+        "Counterfactual rollouts",
+        "Reference implementation testing"
+      ],
+      "evidence": [
+        "RB-PC-12"
+      ]
+    },
+    {
+      "id": "C5",
+      "heading": "Conditional hidden-state intervention",
+      "text": "Implemented Physical-Causal-Intervention hidden-state editing to estimate charging effects using a 34-parameter conditional rank-two rotation, reducing effect MAE by 8.83% (1.6270 to 1.4833 A versus an equal-input, equal-parameter output-interpolation control) on 768 synthetic scenarios in the 16 A and 24 A diagnostic evaluation.",
+      "keywords": [
+        "Representation intervention",
+        "Low-rank rotation",
+        "Matched-capacity controls",
+        "Causal effect evaluation",
+        "Ablation studies"
+      ],
+      "evidence": [
+        "RB-PC-08"
+      ]
+    },
+    {
+      "id": "C6",
+      "heading": "Selective output correction",
+      "text": "Built Physical-Causal-Intervention output correction to improve charging-response estimates using gradient-boosted benefit, quantile-margin and event-risk models with shape projection, reducing response MAE by 2.11% (2.0491 to 2.0058 A versus the uncorrected predictor) on 3,200 response-eligible synthetic confirmation scenarios.",
+      "keywords": [
+        "Gradient boosting",
+        "Quantile regression",
+        "Constrained postprocessing",
+        "Selective correction",
+        "Event-risk modeling"
+      ],
+      "evidence": [
+        "RB-PC-09"
+      ]
+    },
+    {
+      "id": "C7",
+      "heading": "Temporal information in segmentation",
+      "text": "Trained MAPSCALE temporal segmentation ensembles to improve mask prediction using aligned prior-frame features, matched histogram-gradient-boosting controls and fixed binning, increasing scenario-mean F1 by 1.5009 percentage points versus a current-only residual model across 200 synthetic test scenarios and three training draws.",
+      "keywords": [
+        "Temporal feature fusion",
+        "Gradient boosting",
+        "Model ensembles",
+        "Histogram binning",
+        "Controlled ablations"
+      ],
+      "evidence": [
+        "MAP-TEMPORAL-ENSEMBLE"
+      ]
+    },
+    {
+      "id": "C8",
+      "heading": "Observation-based segmentation repair",
+      "text": "Built a MAPSCALE-RepairSelect router to select useful mask repair using 19 photometric, spectral and probability features with histogram gradient boosting, improving F1 by 22.59 to 24.30 percentage points versus fixed photometric repair across four periodic conditions on 100 synthetic confirmation scenarios while preserving the repair masks in all 400 ordinary-condition evaluations.",
+      "keywords": [
+        "Selective prediction",
+        "Photometric registration",
+        "Spectral features",
+        "Gradient boosting",
+        "Distribution-shift testing"
+      ],
+      "evidence": [
+        "MAP-OBSERVABLE-ROUTER"
+      ]
+    },
+    {
+      "id": "C9",
+      "heading": "History-based trajectory forecasting",
+      "text": "Developed a PrePlan-RiskFM trajectory predictor to improve eight-second forecasts using quadratic-history kinematics and standardized Ridge residual learning, reducing average displacement error by 3.53% (2.1416 to 2.0660 m versus a quadratic-history predictor) on 256 held-out synthetic scenes containing 768 agent tracks.",
+      "keywords": [
+        "Trajectory forecasting",
+        "Polynomial kinematics",
+        "Ridge regression",
+        "Feature standardization",
+        "Scene-based validation"
+      ],
+      "evidence": [
+        "PRE-KINEMATIC-FORECAST"
+      ]
+    },
+    {
+      "id": "C10",
+      "heading": "Forecast-to-action evaluation",
+      "text": "Built a PrePlan-Boundary benchmark to evaluate acceleration decisions using 339 observation features, lower-quantile gradient boosting and frozen calibration rules, producing three fitted replica models and paired progress, safety-transition and opportunity evaluations against three frozen planning baselines across 23,040 synthetic scenarios, including three separate 1,536-scenario confirmation cohorts.",
+      "keywords": [
+        "Quantile regression",
+        "Risk calibration",
+        "Policy evaluation",
+        "Action feasibility",
+        "Reproducible experimental design"
+      ],
+      "evidence": [
+        "PRE-LATEST-EVALUATION-PIPELINE"
+      ]
+    },
+    {
+      "id": "C11",
+      "heading": "Measured charging-response prediction",
+      "text": "Developed TwinResolve response forecasts to predict current 4, 12 and 24 seconds after charging commands using a physical model plus residual boosting, reducing session-averaged MAE by 56.6% (3.706 to 1.607 A) at Office 1 and 17.4% (1.968 to 1.626 A) at JPL versus physics alone on 698 and 310 ACN-Data sessions, respectively.",
+      "keywords": [
+        "Physics-informed residual learning",
+        "Short-horizon forecasting",
+        "Gradient boosting",
+        "Command-response modeling",
+        "Site-based evaluation"
+      ],
+      "evidence": [
+        "TWIN-01"
+      ]
+    },
+    {
+      "id": "C12",
+      "heading": "Censoring-aware state estimation",
+      "text": "Implemented a censoring-aware charging observer to estimate latent vehicle acceptance using wall-clock dynamics and a censored observation model, reducing latent-current MAE by 69.4% (6.048 to 1.853 A versus treating meter readings as exact labels) across 7,168 shared simulated test sessions covering seven conditions.",
+      "keywords": [
+        "Censored observations",
+        "Latent-state estimation",
+        "Observation modeling",
+        "Time-series dynamics",
+        "Controlled simulation"
+      ],
+      "evidence": [
+        "TWIN-02"
+      ]
+    },
+    {
+      "id": "C13",
+      "heading": "Decision-focused information acquisition",
+      "text": "Developed a TwinResolve query policy to select useful, timely charging information by jointly modeling response content and arrival, reducing reported charging deficit by 21.5% (0.06404 to 0.05024 kWh versus random queries) in a 2,500-panel simulation with 40,000 vehicles and four queries per panel.",
+      "keywords": [
+        "Value of information",
+        "Response-arrival modeling",
+        "Budgeted acquisition",
+        "Simulation-based evaluation",
+        "Decision-focused learning"
+      ],
+      "evidence": [
+        "TWIN-03"
+      ]
+    },
+    {
+      "id": "C14",
+      "heading": "Budget-constrained information and action selection",
+      "text": "Implemented TwinResolve-ValueRoute to allocate charging repairs from available observations using a query-before-information interface and exact multiple-choice knapsack optimization, selecting among five actions across eight contexts under an eight-block update budget with two purchasable information views.",
+      "keywords": [
+        "Dynamic programming",
+        "Multiple-choice knapsack",
+        "Resource allocation",
+        "Information-access controls",
+        "Decision interfaces"
+      ],
+      "evidence": [
+        "TWIN-07"
+      ]
+    },
+    {
+      "id": "C15",
+      "heading": "Decision-preserving model execution",
+      "text": "Optimized TwinResolve inference to execute only requested prediction heads using selective checkpoint evaluation and short-circuit routing, preserving all 27,648 development choices and matching 648 action-and-resource checks plus three short-circuit branch checks against the original execution path.",
+      "keywords": [
+        "Selective model execution",
+        "Inference optimization",
+        "Control-flow testing",
+        "Decision parity",
+        "Resource accounting"
+      ],
+      "evidence": [
+        "SYS-01"
+      ]
+    },
+    {
+      "id": "C16",
+      "heading": "Automated research verification and CI",
+      "text": "Built a research verification pipeline to validate released evidence using strict JSON and array checks, SHA-256 manifests and GitHub Actions, passing 223 saved-data checks over a 506-file evidence set with successful main-branch and release-tag CI runs.",
+      "keywords": [
+        "GitHub Actions",
+        "Continuous integration",
+        "Schema and integrity validation",
+        "SHA-256 provenance",
+        "Scientific software testing"
+      ],
+      "evidence": [
+        "SYS-02"
+      ]
+    },
+    {
+      "id": "C17",
+      "heading": "Deterministic experiment replay",
+      "text": "Validated reproducible WorldMechanics execution using fixed seeds, frozen source versions and exact JSON-and-array comparisons, reproducing all 11 result JSON files and 2,631 arrays across 327 evaluation files in the recorded replay.",
+      "keywords": [
+        "Deterministic replay",
+        "Regression testing",
+        "Seed management",
+        "Artifact comparison",
+        "Reproducible research"
+      ],
+      "evidence": [
+        "SYS-05"
+      ]
+    },
+    {
+      "id": "C18",
+      "heading": "Portable research environment restoration",
+      "text": "Packaged a portable Linux research environment to recover the verified experiment state using pinned offline dependencies, archive checksums and scripted restoration, restoring 8,103 files from 15 dependency archives with zero hash or CRC mismatches and passing six native-library loads plus 223 audit checks at a fresh Linux path.",
+      "keywords": [
+        "Bash automation",
+        "Offline dependency packaging",
+        "Linux and WSL2",
+        "Native library integration",
+        "Checksum-verified restoration"
+      ],
+      "evidence": [
+        "SYS-04"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages and Libraries",
+      "items": [
+        {
+          "skill": "Python",
+          "application": "Implemented model and experiment orchestration, feature construction, evaluation, evidence validation and restoration utilities."
+        },
+        {
+          "skill": "NumPy",
+          "application": "Computed vectorized features, policy losses, paired contrasts, seeded resampling and exact array comparisons."
+        },
+        {
+          "skill": "SciPy",
+          "application": "Calculated beta-distribution quantiles for conditional binomial confidence bounds in saved-data audits."
+        },
+        {
+          "skill": "pandas",
+          "application": "Processed historical TwinResolve calibration CSVs, constructed panel and case tables, and produced grouped policy summaries."
+        },
+        {
+          "skill": "PyTorch",
+          "application": "Implemented original Physical neural-model workflows and CPU saved-model validation."
+        },
+        {
+          "skill": "scikit-learn",
+          "application": "Fitted histogram gradient-boosted regressors and classifiers, Ridge models and training-only feature scalers."
+        },
+        {
+          "skill": "joblib",
+          "application": "Serialized fitted estimators and inspected model classes, feature dimensions and hyperparameters."
+        },
+        {
+          "skill": "Bash",
+          "application": "Automated portable runtime startup, checksum validation, offline environment setup and archive restoration."
+        }
+      ]
+    },
+    {
+      "category": "Machine Learning, Modeling and Algorithms",
+      "items": [
+        {
+          "skill": "Transformers, GRUs and LSTMs",
+          "application": "Modeled charging sequences and evaluated recurrent and attention-based forecasting references."
+        },
+        {
+          "skill": "Physics-guided latent states and residual learning",
+          "application": "Combined explicit charging dynamics with shared latent-state decoding and learned corrections to physical forecasts."
+        },
+        {
+          "skill": "Histogram gradient boosting",
+          "application": "Learned intervention benefits, event risks, segmentation repair values and planning scores."
+        },
+        {
+          "skill": "Quantile regression",
+          "application": "Estimated lower-tail planning scores and correction margins for calibrated selection."
+        },
+        {
+          "skill": "Multi-output Ridge regression",
+          "application": "Predicted relative information-policy costs with standardized features and checkpoint-specific interactions."
+        },
+        {
+          "skill": "Counterfactual and coordinate-swap supervision",
+          "application": "Trained and compared representations using paired factual and intervention targets."
+        },
+        {
+          "skill": "Low-rank representation intervention",
+          "application": "Implemented conditional rotations and subspace edits with matched output-level controls."
+        },
+        {
+          "skill": "Batch active learning",
+          "application": "Selected experiment batches using predicted retraining gains and sample diversity."
+        },
+        {
+          "skill": "Segmentation backbones and residual MLPs",
+          "application": "Refined frozen U-Net, DeepLabv3 and SegFormer outputs using geometry-conditioned residual corrections and cross-fitted scores."
+        }
+      ]
+    },
+    {
+      "category": "Data Processing and Data Quality",
+      "items": [
+        {
+          "skill": "Telemetry timestamp and eligibility handling",
+          "application": "Aligned charging commands and measurements, tracked observation age and excluded invalid gaps or boundary-crossing sessions."
+        },
+        {
+          "skill": "Censoring-aware target construction",
+          "application": "Represented command-limited readings as partial information about latent vehicle acceptance."
+        },
+        {
+          "skill": "Split and seed integrity",
+          "application": "Separated fitting, development, calibration and confirmation roles and checked historical-seed overlap."
+        },
+        {
+          "skill": "Grouped weighting and aggregation",
+          "application": "Kept sessions, scenarios, repeated conditions, checkpoints and simulated futures aligned with their actual independent units."
+        },
+        {
+          "skill": "Training-only normalization",
+          "application": "Fitted feature scalers on training inputs and reused the frozen transforms during evaluation."
+        },
+        {
+          "skill": "Structured experimental data",
+          "application": "Processed CSV, JSON and NPZ artifacts while preserving scenario identity, field definitions and source lineage."
+        }
+      ]
+    },
+    {
+      "category": "Evaluation, Benchmarking and Experimental Design",
+      "items": [
+        {
+          "skill": "Matched controls and ablation studies",
+          "application": "Compared information, architecture, capacity, supervision, action budgets and computation under explicit controls."
+        },
+        {
+          "skill": "Frozen model selection and confirmation",
+          "application": "Selected models and thresholds before evaluating separate confirmation cohorts."
+        },
+        {
+          "skill": "Distribution-shift and stress evaluation",
+          "application": "Tested altered charging laws, periodic image conditions, noise, missingness, command regimes and site-specific data."
+        },
+        {
+          "skill": "Task-specific metrics",
+          "application": "Evaluated current MAE and MSE, trajectory ADE and FDE, segmentation F1, Brier score, tail events, progress, unmet energy and query cost."
+        },
+        {
+          "skill": "Counterfactual opportunity analysis",
+          "application": "Separated available actions, feasible improvements and policy selections using paired scenario outcomes."
+        }
+      ]
+    },
+    {
+      "category": "Statistics, Calibration and Optimization",
+      "items": [
+        {
+          "skill": "Paired and clustered bootstrap inference",
+          "application": "Computed scenario- or session-based differences, confidence intervals and one-sided bounds with study-specific multiplicity adjustments."
+        },
+        {
+          "skill": "Conditional binomial confidence bounds",
+          "application": "Used beta quantiles to bound added-harm and avoided-event probabilities."
+        },
+        {
+          "skill": "Joint uncertainty calibration",
+          "application": "Calibrated trajectory envelopes and physical-effect intervals using scenario-level maximum errors."
+        },
+        {
+          "skill": "Threshold calibration and abstention",
+          "application": "Selected benefit or risk thresholds and retained baseline actions when the observation-based rule did not select a change."
+        },
+        {
+          "skill": "Sobol search and physical inversion",
+          "application": "Searched compatible battery states, propagated counterfactual effects and combined retained physical fits."
+        },
+        {
+          "skill": "Exact multiple-choice knapsack",
+          "application": "Allocated finite update resources across contexts by dynamic programming over discrete action choices."
+        },
+        {
+          "skill": "Shape-constrained projection",
+          "application": "Enforced nonnegativity, command caps and monotonicity in corrected charging predictions."
+        }
+      ]
+    },
+    {
+      "category": "ML Systems, Inference and Performance Engineering",
+      "items": [
+        {
+          "skill": "Lazy candidate evaluation",
+          "application": "Skipped direct segmentation-model execution when the frozen selector chose the existing prediction."
+        },
+        {
+          "skill": "Selective checkpoint-head execution",
+          "application": "Computed requested prediction heads and verified branch, decision and resource equivalence."
+        },
+        {
+          "skill": "CPU multiprocessing and thread control",
+          "application": "Generated evaluation banks with worker pools and constrained BLAS threading through threadpoolctl."
+        },
+        {
+          "skill": "Performance instrumentation",
+          "application": "Measured repeated CPU latency and model-call counts under recorded case, ordering and aggregation rules."
+        },
+        {
+          "skill": "Python and native C++ integration",
+          "application": "Compiled and loaded inherited shared libraries through ctypes and checked native loading after relocation."
+        }
+      ]
+    },
+    {
+      "category": "Software Engineering, Testing and Reliability",
+      "items": [
+        {
+          "skill": "Exact-equivalence regression testing",
+          "application": "Compared saved masks, policy choices, actions, resource counts and numeric arrays."
+        },
+        {
+          "skill": "Strict evidence validation",
+          "application": "Checked manifest coverage, rejected invalid JSON and used safe array-loading rules."
+        },
+        {
+          "skill": "SHA-256 and archive integrity",
+          "application": "Verified original archives, released artifacts and restored files with SHA-256 and CRC checks."
+        },
+        {
+          "skill": "Deterministic replay and provenance",
+          "application": "Linked frozen source, seeds, serialized estimators and regenerated results to their stored identities."
+        },
+        {
+          "skill": "Restoration verification",
+          "application": "Reconstructed dependencies and executed import, native-library and saved-data audit checks at a fresh filesystem path."
+        }
+      ]
+    },
+    {
+      "category": "Tools, Infrastructure and Execution Environments",
+      "items": [
+        {
+          "skill": "Git",
+          "application": "Maintained versioned implementations, immutable result references and release tags."
+        },
+        {
+          "skill": "GitHub Actions",
+          "application": "Automated integrity and saved-data checks with pinned actions and verification artifacts."
+        },
+        {
+          "skill": "Linux and WSL2",
+          "application": "Executed research code, integrated native libraries and validated the portable environment on Linux-compatible paths."
+        },
+        {
+          "skill": "Pinned runtimes and offline wheelhouses",
+          "application": "Packaged Python and dependency versions with hash-checked offline installation."
+        },
+        {
+          "skill": "Matplotlib",
+          "application": "Generated reproducible scientific figures from saved results, with explicit comparison cohorts and interval directions."
+        }
+      ]
+    },
+    {
+      "category": "Domain-Specific Methods",
+      "items": [
+        {
+          "skill": "EV charging physics",
+          "application": "Modeled state of charge, taper thresholds, acceptance-current limits, supply commands and charging-response dynamics."
+        },
+        {
+          "skill": "Trajectory kinematics and proximity planning",
+          "application": "Combined polynomial motion estimates, fixed action menus, geometric margins and calibrated uncertainty."
+        },
+        {
+          "skill": "Spatial and temporal segmentation",
+          "application": "Used photometric alignment, spectral and probability features, dilation rings and non-overlapping support proposals."
+        },
+        {
+          "skill": "Value of information and charging allocation",
+          "application": "Connected response content, response arrival, information purchases and finite-budget repair decisions."
+        }
+      ]
+    }
+  ],
+  "skills_summary": [
+    {
+      "label": "Languages and libraries",
+      "text": "Python, Bash, NumPy, pandas, SciPy, PyTorch, scikit-learn, joblib, ctypes."
+    },
+    {
+      "label": "Modeling",
+      "text": "Transformers, GRU/LSTM, physics-guided forecasting, censoring-aware estimation, gradient boosting, quantile regression, Ridge regression, counterfactual supervision, active learning."
+    },
+    {
+      "label": "Vision and decisions",
+      "text": "Semantic segmentation, photometric registration, spectral features, trajectory planning, selective prediction, dynamic programming, budget-constrained allocation."
+    },
+    {
+      "label": "Evaluation and statistics",
+      "text": "Paired and clustered bootstrap, binomial bounds, uncertainty calibration, matched ablations, distribution-shift testing, output-parity validation."
+    },
+    {
+      "label": "Systems and tools",
+      "text": "Conditional inference, CPU profiling, multiprocessing, Git, GitHub Actions, Linux/WSL2, reproducible environments, checksum-verified restoration, Matplotlib."
+    }
+  ],
+  "primary_source": {
+    "label": "WorldMechanics Comprehensive Technical Report",
+    "url": "https://github.com/ReviveCoding/WorldMechanics/releases/download/v0.16.1/WorldMechanics_Comprehensive_Technical_Report_EN.pdf",
+    "description": ", 30 November 2026, evidence through v0.16.0. Page numbers below refer to its 135-page PDF. The report links the original studies, versioned implementations, protocols and result artifacts."
+  },
+  "references": [
+    {
+      "id": "R1",
+      "coverage": "B1 and C1-C4",
+      "location": "Comprehensive report Sections 5.2 and 5.4-5.7, pp. 19-24; Appendix D original Physical results. Original audited Physical-Causal Interpretability report, pp. 8-13, 19 and 22-25."
+    },
+    {
+      "id": "R2",
+      "coverage": "C5-C6",
+      "location": "Comprehensive report Sections 6.4 and 6.6, pp. 27-28 and 31-34; historical v0.13 conditional-rotation results and v0.16 Output confirmation results."
+    },
+    {
+      "id": "R3",
+      "coverage": "B2 and C7-C8",
+      "location": "Comprehensive report Sections 7.3 and 7.7, pp. 37-38 and 41-42; Section 10.5, p. 63; Appendix D historical v0.07, v0.10 and v0.11 records."
+    },
+    {
+      "id": "R4",
+      "coverage": "C9-C10",
+      "location": "Comprehensive report Sections 8.4-8.7, pp. 45-48; v0.02 trajectory-forecast results; v0.16 PrePlan implementation and protocol."
+    },
+    {
+      "id": "R5",
+      "coverage": "C11-C13",
+      "location": "Comprehensive report Sections 9.2-9.4, pp. 51-54, and Appendix D original TwinResolve results; original TwinResolve report, pp. 9, 16 and 24-25."
+    },
+    {
+      "id": "R6",
+      "coverage": "C14-C15",
+      "location": "Comprehensive report Sections 9.5-9.7, pp. 54-56, and Section 9.10, pp. 59-60; v0.16 TwinResolve code and v0.13 inference-equivalence records."
+    },
+    {
+      "id": "R7",
+      "coverage": "C16-C18",
+      "location": "Comprehensive report Sections 11.2-11.4, pp. 65-68; release CI verification, full-replay comparisons and portable restoration receipts."
+    },
+    {
+      "id": "R8",
+      "coverage": "Technical skills and implementation details",
+      "location": "Comprehensive report Chapters 5-9 and 11; Appendix C, pp. 84-92; source-linked model inventory and implementation contracts. Original MAPSCALE details appear in Section 7.2, pp. 35-37; inherited TwinResolve source and portable scripts support the data-processing and shell-integration entries."
+    }
+  ]
+}

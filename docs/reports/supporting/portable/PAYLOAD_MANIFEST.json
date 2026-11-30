@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "created_utc": "2026-11-30T18:03:17.875430+00:00",
+  "file_name": "WorldMechanics-v0.16.0-portable-payload.tar",
+  "size_bytes": 3922722816,
+  "sha256": "f3419e0970feffd52f7691deba81e2a0a7702c0292687cc02603915005f6f0dd",
+  "format": "POSIX PAX tar with user xattrs",
+  "originals": 16,
+  "original_bytes": 3323622937,
+  "python": "3.12.14",
+  "wheel_count": 17,
+  "runtime_inventory_entries": 12873,
+  "full_training_repeated": false,
+  "payload_validation_pending": false,
+  "payload_validation_status": "passed",
+  "validated_utc": "2026-11-30T18:08:33.893030+00:00",
+  "restore_receipt": "receipts/RESTORE_VERIFICATION.json"
+}

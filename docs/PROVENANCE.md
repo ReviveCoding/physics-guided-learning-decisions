@@ -38,4 +38,4 @@ The current verification entry point is `tools/verify_evidence.py`. It writes a 
 
 Complete experiment regeneration requires the 15 original dependency archives identified by [INPUT_SHA256.json](../study/INPUT_SHA256.json). The archives must be supplied locally and must pass the restoration code's expected-hash checks. The repository's historical documentation is not a replacement for those archives. The repository does not redistribute the complete set of original report PDFs or all inherited source archives.
 
-See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for file validation, saved-data auditing, and full regeneration commands. See [RESULTS.md](RESULTS.md) for quantitative claims and their direct evidence paths.
+See [PORTABILITY.md](PORTABILITY.md) for the separately supplied v0.16.0 offline backup, its recovery commands, and the recorded restoration scope. That package pins its own source commit; later repository releases do not update it. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for file validation, saved-data auditing, and full regeneration commands. See [RESULTS.md](RESULTS.md) for quantitative claims and their direct evidence paths.

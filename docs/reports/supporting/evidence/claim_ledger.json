@@ -1,0 +1,3619 @@
+{
+  "schema_version": "1.0",
+  "project": "WorldMechanics",
+  "version": "v0.16.0",
+  "evidence_commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "extracted_from": "study",
+  "purpose": "Quantitative claim register from recorded research evidence.",
+  "current_branch_decision": "No five primary branches or separate MAPSCALE follow-up met all replacement criteria.",
+  "calculation_policy": "Differences are candidate minus comparator. F1 fraction times 100 is percentage points, not relative percent.",
+  "independent_sample_policy": "Generator root; conditions, cells, worlds, commands, checkpoints and future repeats remain paired.",
+  "claims": [
+    {
+      "id": "WM16-PREPLAN-R0-LEARNED-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.57421875,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.48828125,
+      "difference": 0.0859375,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 0
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.0390625,
+        "upper": 0.140625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.learned"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 11,
+      "safe_opportunities": 101,
+      "safe_opportunities_captured": 10,
+      "new_unsafe": 1,
+      "avoided_unsafe": 0,
+      "unsafe_total": 1,
+      "changed_support_headroom_m_per_root": 0.078125,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": false,
+        "headroom_at_least_005": true
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R0-SIMPLE-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.51953125,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.48828125,
+      "difference": 0.03125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 0
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.0078125,
+        "upper": 0.0625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 4,
+      "safe_opportunities": 101,
+      "safe_opportunities_captured": 4,
+      "new_unsafe": 0,
+      "avoided_unsafe": 0,
+      "unsafe_total": 0,
+      "changed_support_headroom_m_per_root": 0.03125,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": false
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R0-BOUNDARY-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.5,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.48828125,
+      "difference": 0.01171875,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 0
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.046875,
+        "upper": 0.07041015625000036,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.boundary"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 16,
+      "safe_opportunities": 101,
+      "safe_opportunities_captured": 9,
+      "new_unsafe": 0,
+      "avoided_unsafe": 0,
+      "unsafe_total": 0,
+      "changed_support_headroom_m_per_root": 0.06640625,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": true
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R0-FULL-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.49609375,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.48828125,
+      "difference": 0.0078125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 0
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.05078125,
+        "upper": 0.0625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.full"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 11,
+      "safe_opportunities": 101,
+      "safe_opportunities_captured": 7,
+      "new_unsafe": 0,
+      "avoided_unsafe": 0,
+      "unsafe_total": 0,
+      "changed_support_headroom_m_per_root": 0.05078125,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": true
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R0-LEARNED-VS-FULL",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress_difference",
+      "value": 0.078125,
+      "units": "m per root",
+      "comparator": "frozen full",
+      "baseline_value": 21.49609375,
+      "difference": 0.078125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 0
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.00390625,
+        "upper": 0.15625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.learned.vs_full"
+        }
+      ],
+      "caveats": [
+        "This comparator does not replace the ordinary-referenced safety gate."
+      ],
+      "new_unsafe_vs_full": 1
+    },
+    {
+      "id": "WM16-PREPLAN-R1-LEARNED-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.7890625,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.7890625,
+      "difference": 0.0,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 1
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.0,
+        "upper": 0.0,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.learned"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 0,
+      "safe_opportunities": 74,
+      "safe_opportunities_captured": 0,
+      "new_unsafe": 0,
+      "avoided_unsafe": 0,
+      "unsafe_total": 2,
+      "changed_support_headroom_m_per_root": 0.0,
+      "promotion_checks": {
+        "gain_positive": false,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": false
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R1-SIMPLE-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.80859375,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.7890625,
+      "difference": 0.01953125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 1
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.0,
+        "upper": 0.046875,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 3,
+      "safe_opportunities": 74,
+      "safe_opportunities_captured": 2,
+      "new_unsafe": 1,
+      "avoided_unsafe": 0,
+      "unsafe_total": 3,
+      "changed_support_headroom_m_per_root": 0.01171875,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": false,
+        "headroom_at_least_005": false
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R1-BOUNDARY-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.80078125,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.7890625,
+      "difference": 0.01171875,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 1
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.0546875,
+        "upper": 0.078125,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.boundary"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 17,
+      "safe_opportunities": 74,
+      "safe_opportunities_captured": 10,
+      "new_unsafe": 0,
+      "avoided_unsafe": 1,
+      "unsafe_total": 1,
+      "changed_support_headroom_m_per_root": 0.08203125,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": true
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R1-FULL-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.78125,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.7890625,
+      "difference": -0.0078125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 1
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.046875,
+        "upper": 0.0234375,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.full"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 5,
+      "safe_opportunities": 74,
+      "safe_opportunities_captured": 2,
+      "new_unsafe": 0,
+      "avoided_unsafe": 0,
+      "unsafe_total": 2,
+      "changed_support_headroom_m_per_root": 0.015625,
+      "promotion_checks": {
+        "gain_positive": false,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": false
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R1-LEARNED-VS-FULL",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress_difference",
+      "value": 0.0078125,
+      "units": "m per root",
+      "comparator": "frozen full",
+      "baseline_value": 21.78125,
+      "difference": 0.0078125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 1
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.0234375,
+        "upper": 0.046875,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.learned.vs_full"
+        }
+      ],
+      "caveats": [
+        "This comparator does not replace the ordinary-referenced safety gate."
+      ],
+      "new_unsafe_vs_full": 0
+    },
+    {
+      "id": "WM16-PREPLAN-R2-LEARNED-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.41015625,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.39453125,
+      "difference": 0.015625,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 2
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.0,
+        "upper": 0.0390625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.learned"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 2,
+      "safe_opportunities": 95,
+      "safe_opportunities_captured": 1,
+      "new_unsafe": 1,
+      "avoided_unsafe": 0,
+      "unsafe_total": 3,
+      "changed_support_headroom_m_per_root": 0.0078125,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": false,
+        "headroom_at_least_005": false
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R2-SIMPLE-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.5,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.39453125,
+      "difference": 0.10546875,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 2
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.0546875,
+        "upper": 0.1640625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 14,
+      "safe_opportunities": 95,
+      "safe_opportunities_captured": 13,
+      "new_unsafe": 1,
+      "avoided_unsafe": 0,
+      "unsafe_total": 3,
+      "changed_support_headroom_m_per_root": 0.09765625,
+      "promotion_checks": {
+        "gain_positive": true,
+        "no_new_unsafe": false,
+        "headroom_at_least_005": true
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R2-BOUNDARY-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.37890625,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.39453125,
+      "difference": -0.015625,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 2
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.10166015624999997,
+        "upper": 0.06640625,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.boundary"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 27,
+      "safe_opportunities": 95,
+      "safe_opportunities_captured": 13,
+      "new_unsafe": 0,
+      "avoided_unsafe": 1,
+      "unsafe_total": 1,
+      "changed_support_headroom_m_per_root": 0.1015625,
+      "promotion_checks": {
+        "gain_positive": false,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": true
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R2-FULL-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress",
+      "value": 21.34765625,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": 21.39453125,
+      "difference": -0.046875,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 2
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": -0.09765625,
+        "upper": 0.0,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.full"
+        }
+      ],
+      "caveats": [
+        "Progress includes travel contributed by unsafe changes.",
+        "Headroom is attainable truth-safe progress on changed roots averaged over the entire cohort, not clearance.",
+        "An empirical zero-new-unsafe count is not a population guarantee."
+      ],
+      "changes": 10,
+      "safe_opportunities": 95,
+      "safe_opportunities_captured": 2,
+      "new_unsafe": 0,
+      "avoided_unsafe": 1,
+      "unsafe_total": 1,
+      "changed_support_headroom_m_per_root": 0.0234375,
+      "promotion_checks": {
+        "gain_positive": false,
+        "no_new_unsafe": true,
+        "headroom_at_least_005": false
+      }
+    },
+    {
+      "id": "WM16-PREPLAN-R2-LEARNED-VS-FULL",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress_difference",
+      "value": 0.0625,
+      "units": "m per root",
+      "comparator": "frozen full",
+      "baseline_value": 21.34765625,
+      "difference": 0.0625,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 1536,
+        "role": "confirmation",
+        "replica": 2
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.95,
+        "lower": 0.01171875,
+        "upper": 0.12109375,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.learned.vs_full"
+        }
+      ],
+      "caveats": [
+        "This comparator does not replace the ordinary-referenced safety gate."
+      ],
+      "new_unsafe_vs_full": 2
+    },
+    {
+      "id": "WM16-PREPLAN-CAPTURE",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "safe_opportunity_capture_fraction",
+      "value": 0.040740740740740744,
+      "units": "fraction",
+      "comparator": "truth-defined available safe opportunities",
+      "baseline_value": null,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 4608,
+        "role": "confirmation",
+        "replicas": 3,
+        "roots_per_replica": 1536,
+        "opportunity_denominator": 270
+      },
+      "uncertainty": null,
+      "status": "derived_descriptive",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "derived_from_recorded_results",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/diagnostics.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+          "pointer": "preplan"
+        },
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.learned"
+        },
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.learned"
+        },
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.learned"
+        }
+      ],
+      "caveats": [
+        "Counts aggregate three fixed replicas; no pooled training-distribution inference.",
+        "The opportunity label requires truth and is not available at inference."
+      ],
+      "numerator": 11,
+      "denominator": 270,
+      "new_unsafe": 2,
+      "adjacent_reachable": 255,
+      "learned_changes": 13
+    },
+    {
+      "id": "WM16-PREPLAN-AGGREGATE-PROGRESS",
+      "version": "v0.16.0",
+      "branch": "PrePlan",
+      "metric": "mean_progress_difference",
+      "value": 0.033854166666666664,
+      "units": "m per root",
+      "comparator": "frozen ordinary",
+      "baseline_value": null,
+      "difference": 0.033854166666666664,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 4608,
+        "role": "confirmation",
+        "replicas": 3,
+        "roots_per_replica": 1536
+      },
+      "uncertainty": null,
+      "status": "derived_descriptive",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "derived_from_recorded_results",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/diagnostics.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+          "pointer": "preplan"
+        },
+        {
+          "path": "study/results/preplan/rep0.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "pointer": "confirmation.learned"
+        },
+        {
+          "path": "study/results/preplan/rep1.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+          "pointer": "confirmation.learned"
+        },
+        {
+          "path": "study/results/preplan/rep2.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+          "pointer": "confirmation.learned"
+        }
+      ],
+      "caveats": [
+        "Includes unsafe progress.",
+        "No pooled confidence interval was created."
+      ]
+    },
+    {
+      "id": "WM16-NATIVE-OUTPUT-EFFECT",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE",
+      "value": 1.7700212657916514,
+      "units": "A",
+      "comparator": "frozen output router",
+      "baseline_value": 1.7700212657916514,
+      "difference": 0.0,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation",
+        "repeated_structure": "8 crossed cells, 2 worlds, 4 commands within each root"
+      },
+      "uncertainty": {
+        "type": "paired root one-sided percentile bootstrap",
+        "level": 0.99,
+        "upper": 0.0,
+        "draws": 2000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.output"
+        }
+      ],
+      "caveats": [],
+      "effect_gate_upper_required_less_than": -0.02,
+      "null_upper": 0.1342993621002494,
+      "null_limit": 0.1,
+      "absolute_counterfactual_MAE": 1.9065162553989106,
+      "rootmax_null_gt_01_count": 88,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-NATIVE-OUTPUT-NULL",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "maximum_null_cell_command_mean_distortion",
+      "value": 0.08152196826864413,
+      "units": "A",
+      "comparator": "identity preservation",
+      "baseline_value": 0.0,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "type": "root bootstrap of maximum across null cells and commands",
+        "level": 0.99,
+        "upper": 0.1342993621002494,
+        "draws": 2000,
+        "applies_to": "absolute_metric"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.output"
+        }
+      ],
+      "caveats": [
+        "A maximum of cell means is not a per-root maximum guarantee."
+      ],
+      "max_allowed_upper": 0.1,
+      "mean_identity": 0.013992923298782559,
+      "mean_rootmax": 0.0960988525607684
+    },
+    {
+      "id": "WM16-NATIVE-HYBRID-EFFECT",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE",
+      "value": 1.7221917903388673,
+      "units": "A",
+      "comparator": "frozen output router",
+      "baseline_value": 1.7700212657916514,
+      "difference": -0.04782947545278435,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation",
+        "repeated_structure": "8 crossed cells, 2 worlds, 4 commands within each root"
+      },
+      "uncertainty": {
+        "type": "paired root one-sided percentile bootstrap",
+        "level": 0.99,
+        "upper": -0.020637852412765733,
+        "draws": 2000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.hybrid"
+        }
+      ],
+      "caveats": [],
+      "effect_gate_upper_required_less_than": -0.02,
+      "null_upper": 0.1342993621002494,
+      "null_limit": 0.1,
+      "absolute_counterfactual_MAE": 1.8537155570682566,
+      "rootmax_null_gt_01_count": 103,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-NATIVE-HYBRID-NULL",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "maximum_null_cell_command_mean_distortion",
+      "value": 0.08152196826864413,
+      "units": "A",
+      "comparator": "identity preservation",
+      "baseline_value": 0.0,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "type": "root bootstrap of maximum across null cells and commands",
+        "level": 0.99,
+        "upper": 0.1342993621002494,
+        "draws": 2000,
+        "applies_to": "absolute_metric"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.hybrid"
+        }
+      ],
+      "caveats": [
+        "A maximum of cell means is not a per-root maximum guarantee."
+      ],
+      "max_allowed_upper": 0.1,
+      "mean_identity": 0.01369955289650061,
+      "mean_rootmax": 0.10805532341647142
+    },
+    {
+      "id": "WM16-NATIVE-SHRINK-EFFECT",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE",
+      "value": 1.819140294157294,
+      "units": "A",
+      "comparator": "frozen output router",
+      "baseline_value": 1.7700212657916514,
+      "difference": 0.04911902836564256,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation",
+        "repeated_structure": "8 crossed cells, 2 worlds, 4 commands within each root"
+      },
+      "uncertainty": {
+        "type": "paired root one-sided percentile bootstrap",
+        "level": 0.99,
+        "upper": 0.07600690450494538,
+        "draws": 2000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.shrink"
+        }
+      ],
+      "caveats": [],
+      "effect_gate_upper_required_less_than": -0.02,
+      "null_upper": 0.11751194183771822,
+      "null_limit": 0.1,
+      "absolute_counterfactual_MAE": 1.9488087083668812,
+      "rootmax_null_gt_01_count": 98,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-NATIVE-SHRINK-NULL",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "maximum_null_cell_command_mean_distortion",
+      "value": 0.07133172223506361,
+      "units": "A",
+      "comparator": "identity preservation",
+      "baseline_value": 0.0,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "type": "root bootstrap of maximum across null cells and commands",
+        "level": 0.99,
+        "upper": 0.11751194183771822,
+        "draws": 2000,
+        "applies_to": "absolute_metric"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.shrink"
+        }
+      ],
+      "caveats": [
+        "A maximum of cell means is not a per-root maximum guarantee."
+      ],
+      "max_allowed_upper": 0.1,
+      "mean_identity": 0.012425330196025826,
+      "mean_rootmax": 0.09832270937519581
+    },
+    {
+      "id": "WM16-NATIVE-LEARNED-EFFECT",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE",
+      "value": 1.7259628785266652,
+      "units": "A",
+      "comparator": "frozen output router",
+      "baseline_value": 1.7700212657916514,
+      "difference": -0.0440583872649864,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation",
+        "repeated_structure": "8 crossed cells, 2 worlds, 4 commands within each root"
+      },
+      "uncertainty": {
+        "type": "paired root one-sided percentile bootstrap",
+        "level": 0.99,
+        "upper": -0.016910724057441078,
+        "draws": 2000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.learned"
+        }
+      ],
+      "caveats": [],
+      "effect_gate_upper_required_less_than": -0.02,
+      "null_upper": 0.12623924754213747,
+      "null_limit": 0.1,
+      "absolute_counterfactual_MAE": 1.8574541679480314,
+      "rootmax_null_gt_01_count": 93,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-NATIVE-LEARNED-NULL",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "maximum_null_cell_command_mean_distortion",
+      "value": 0.07395233056266613,
+      "units": "A",
+      "comparator": "identity preservation",
+      "baseline_value": 0.0,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "type": "root bootstrap of maximum across null cells and commands",
+        "level": 0.99,
+        "upper": 0.12623924754213747,
+        "draws": 2000,
+        "applies_to": "absolute_metric"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.learned"
+        }
+      ],
+      "caveats": [
+        "A maximum of cell means is not a per-root maximum guarantee."
+      ],
+      "max_allowed_upper": 0.1,
+      "mean_identity": 0.012764646469634933,
+      "mean_rootmax": 0.10371012823800962
+    },
+    {
+      "id": "WM16-NATIVE-SIMPLE-EFFECT",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE",
+      "value": 1.73863500399457,
+      "units": "A",
+      "comparator": "frozen output router",
+      "baseline_value": 1.7700212657916514,
+      "difference": -0.031386261797081406,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation",
+        "repeated_structure": "8 crossed cells, 2 worlds, 4 commands within each root"
+      },
+      "uncertainty": {
+        "type": "paired root one-sided percentile bootstrap",
+        "level": 0.99,
+        "upper": -0.0015316955443047363,
+        "draws": 2000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.simple"
+        }
+      ],
+      "caveats": [],
+      "effect_gate_upper_required_less_than": -0.02,
+      "null_upper": 0.12893359061869306,
+      "null_limit": 0.1,
+      "absolute_counterfactual_MAE": 1.870135614567965,
+      "rootmax_null_gt_01_count": 99,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-NATIVE-SIMPLE-NULL",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "maximum_null_cell_command_mean_distortion",
+      "value": 0.07455287940600669,
+      "units": "A",
+      "comparator": "identity preservation",
+      "baseline_value": 0.0,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "type": "root bootstrap of maximum across null cells and commands",
+        "level": 0.99,
+        "upper": 0.12893359061869306,
+        "draws": 2000,
+        "applies_to": "absolute_metric"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "A maximum of cell means is not a per-root maximum guarantee."
+      ],
+      "max_allowed_upper": 0.1,
+      "mean_identity": 0.012817168303233626,
+      "mean_rootmax": 0.10340065925334019
+    },
+    {
+      "id": "WM16-NATIVE-CALIBRATION",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE_difference",
+      "value": -0.058463323337799515,
+      "units": "A",
+      "comparator": "frozen output router",
+      "baseline_value": null,
+      "difference": -0.058463323337799515,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 384,
+        "role": "calibration"
+      },
+      "uncertainty": {
+        "type": "paired root one-sided percentile bootstrap",
+        "level": 0.99,
+        "upper": -0.028008429536819954,
+        "draws": 2000
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/native/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "pointer": "stages.calibration.learned"
+        }
+      ],
+      "caveats": [],
+      "null_upper": 0.059458530341035744,
+      "gate_pass": true
+    },
+    {
+      "id": "WM16-NATIVE-COMMAND24",
+      "version": "v0.16.0",
+      "branch": "Physical native",
+      "metric": "effect_MAE_at_24A",
+      "value": 2.6274327094989975,
+      "units": "A",
+      "comparator": "frozen output router at 24 A",
+      "baseline_value": 2.8187506113101346,
+      "difference": -0.19131790181113706,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 512,
+        "role": "confirmation",
+        "command_A": 24
+      },
+      "uncertainty": null,
+      "status": "derived_descriptive",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "derived_from_recorded_results",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/diagnostics.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+          "pointer": "native_commands"
+        }
+      ],
+      "caveats": [
+        "No new command-specific confirmation test was added."
+      ]
+    },
+    {
+      "id": "WM16-MAP-SIMPLE-VS-RAW",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.4332887757038902,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": 0.007788566705061545,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.004654910222669017,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": false,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-SIMPLE-VS-FULL19",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.4332887757038902,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "full19",
+      "baseline_value": 0.4332887757038902,
+      "difference": 0.0,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": false,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-SIMPLE-VS-UNION",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.4332887757038902,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "union",
+      "baseline_value": 0.4315832890424828,
+      "difference": 0.001705486661407396,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": -0.0002910055365222038,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.simple"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": false,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-PAIR-VS-RAW",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.43470884707083923,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": 0.009208638072010566,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0065461016402364805,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.pair"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": false,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-PAIR-VS-FULL19",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.43470884707083923,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "full19",
+      "baseline_value": 0.4332887757038902,
+      "difference": 0.001420071366949023,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0005748933859016233,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.pair"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": false,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-PAIR-VS-UNION",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.43470884707083923,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "union",
+      "baseline_value": 0.4315832890424828,
+      "difference": 0.0031255580283564193,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0010877237307600454,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.pair"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": false,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-EXTRA-VS-RAW",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.43548008211385375,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": 0.0099798731150251,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0072625293961313285,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": true,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-EXTRA-VS-FULL19",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.43548008211385375,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "full19",
+      "baseline_value": 0.4332887757038902,
+      "difference": 0.0021913064099635567,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0013120682088645747,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": true,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-EXTRA-VS-UNION",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "ID8_F1",
+      "value": 0.43548008211385375,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "union",
+      "baseline_value": 0.4315832890424828,
+      "difference": 0.0038967930713709525,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "repeated_structure": "8 ID views averaged within each generator root"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.0022067196933445686,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra"
+        }
+      ],
+      "caveats": [
+        "New fitting excludes periodic views but inherited models and development selection have periodic exposure.",
+        "Primary development and calibration contain no OOD views; their ood_ok field is not an empirical OOD test."
+      ],
+      "legacy_ok": true,
+      "ood_ok": false,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-OOD-PERIODIC_OOD_CLEAN_HIGH",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "condition_F1",
+      "value": 0.1788433586603849,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": -0.24665685033844373,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "condition": "periodic_ood_clean_high"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra.conditions.periodic_ood_clean_high"
+        }
+      ],
+      "caveats": [],
+      "allowed_loss_fraction": 0.001
+    },
+    {
+      "id": "WM16-MAP-OOD-PERIODIC_OOD_CLEAN_LOW",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "condition_F1",
+      "value": 0.11857810241590046,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": -0.3069221065829282,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "condition": "periodic_ood_clean_low"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra.conditions.periodic_ood_clean_low"
+        }
+      ],
+      "caveats": [],
+      "allowed_loss_fraction": 0.001
+    },
+    {
+      "id": "WM16-MAP-OOD-PERIODIC_OOD_NOISE_HIGH",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "condition_F1",
+      "value": 0.4255002089988286,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": 0.0,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "condition": "periodic_ood_noise_high"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra.conditions.periodic_ood_noise_high"
+        }
+      ],
+      "caveats": [],
+      "allowed_loss_fraction": 0.001
+    },
+    {
+      "id": "WM16-MAP-OOD-PERIODIC_OOD_NOISE_LOW",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE primary",
+      "metric": "condition_F1",
+      "value": 0.4255002089988286,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4255002089988286,
+      "difference": 0.0,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "condition": "periodic_ood_noise_low"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/mapscale/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "pointer": "confirmation.extra.conditions.periodic_ood_noise_low"
+        }
+      ],
+      "caveats": [],
+      "allowed_loss_fraction": 0.001
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-VS-RAW",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "ID8_F1",
+      "value": 0.4431746872297701,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "raw",
+      "baseline_value": 0.4335537727913518,
+      "difference": 0.009620914438418279,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "namespace": "distinct follow-up roots"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.00715308721909571,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation"
+        }
+      ],
+      "caveats": [
+        "Separate cohort from primary; 44.317% versus 43.548% is not a paired comparison.",
+        "Specified after primary results, with fixed models and no new fitting."
+      ],
+      "legacy_ok": false,
+      "ood_ok": true,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-VS-FULL19",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "ID8_F1",
+      "value": 0.4431746872297701,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "full19",
+      "baseline_value": 0.4426761299875047,
+      "difference": 0.0004985572422653824,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "namespace": "distinct follow-up roots"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": -0.0008229473104503289,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation"
+        }
+      ],
+      "caveats": [
+        "Separate cohort from primary; 44.317% versus 43.548% is not a paired comparison.",
+        "Specified after primary results, with fixed models and no new fitting."
+      ],
+      "legacy_ok": false,
+      "ood_ok": true,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-VS-UNION",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "ID8_F1",
+      "value": 0.4431746872297701,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "union",
+      "baseline_value": 0.4408057573547134,
+      "difference": 0.0023689298750567624,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "namespace": "distinct follow-up roots"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": 0.00039674970855203373,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation"
+        }
+      ],
+      "caveats": [
+        "Separate cohort from primary; 44.317% versus 43.548% is not a paired comparison.",
+        "Specified after primary results, with fixed models and no new fitting."
+      ],
+      "legacy_ok": false,
+      "ood_ok": true,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-VS-V15",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "ID8_F1",
+      "value": 0.4431746872297701,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "v15",
+      "baseline_value": 0.44278943760888567,
+      "difference": 0.0003852496208843985,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "namespace": "distinct follow-up roots"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": -0.00024097989352312208,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation"
+        }
+      ],
+      "caveats": [
+        "Separate cohort from primary; 44.317% versus 43.548% is not a paired comparison.",
+        "Specified after primary results, with fixed models and no new fitting."
+      ],
+      "legacy_ok": false,
+      "ood_ok": true,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-VS-EXTRA",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "ID8_F1",
+      "value": 0.4431746872297701,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "extra",
+      "baseline_value": 0.44470011737819093,
+      "difference": -0.0015254301484208042,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "namespace": "distinct follow-up roots"
+      },
+      "uncertainty": {
+        "type": "paired root percentile bootstrap",
+        "level": 0.99,
+        "lower": -0.0028181107594960043,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation"
+        }
+      ],
+      "caveats": [
+        "Separate cohort from primary; 44.317% versus 43.548% is not a paired comparison.",
+        "Specified after primary results, with fixed models and no new fitting."
+      ],
+      "legacy_ok": false,
+      "ood_ok": true,
+      "gate_pass": false
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-LEGACY_CLEAN",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "condition_F1",
+      "value": 0.9681364642773331,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "repair",
+      "baseline_value": 0.9973575294815413,
+      "difference": -0.029221065204208196,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "condition": "legacy_clean"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation.means.legacy_clean"
+        }
+      ],
+      "caveats": [],
+      "allowed_loss_fraction": 0.001
+    },
+    {
+      "id": "WM16-MAP-FOLLOWUP-LEGACY_NOISE",
+      "version": "v0.16.0",
+      "branch": "MAPSCALE follow-up",
+      "metric": "condition_F1",
+      "value": 0.9209856092103331,
+      "units": "fraction; difference multiply by 100 for percentage points",
+      "comparator": "repair",
+      "baseline_value": 0.9277784638587405,
+      "difference": -0.006792854648407398,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 80,
+        "role": "confirmation",
+        "condition": "legacy_noise"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/map_guard/results.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+          "pointer": "stages.confirmation.means.legacy_noise"
+        }
+      ],
+      "caveats": [],
+      "allowed_loss_fraction": 0.001
+    },
+    {
+      "id": "WM16-OUTPUT-FULL-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 1.9869220197293744,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.062180443599485935,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.full"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": false,
+      "point_eligible": false
+    },
+    {
+      "id": "WM16-OUTPUT-FULL-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.01064236937169769,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.01064236937169769,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.full.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-FULL-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 299,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": 12,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.full"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 24,
+      "avoided_harm_roots": 12,
+      "risk_delta_probability": 0.0015
+    },
+    {
+      "id": "WM16-OUTPUT-FROZEN15-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 2.010436766422856,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.038665696906004125,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.frozen15"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": false,
+      "point_eligible": true
+    },
+    {
+      "id": "WM16-OUTPUT-FROZEN15-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.014213386058312232,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.014213386058312232,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.frozen15.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-FROZEN15-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 285,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": -2,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.frozen15"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 2,
+      "avoided_harm_roots": 4,
+      "risk_delta_probability": -0.00025
+    },
+    {
+      "id": "WM16-OUTPUT-FROZEN12-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 1.9844245315523628,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.06467793177649767,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.frozen12"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": false,
+      "point_eligible": false
+    },
+    {
+      "id": "WM16-OUTPUT-FROZEN12-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.004011067321954358,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.004011067321954358,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.frozen12.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-FROZEN12-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 290,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": 3,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.frozen12"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 8,
+      "avoided_harm_roots": 5,
+      "risk_delta_probability": 0.000375
+    },
+    {
+      "id": "WM16-OUTPUT-NATURAL_OLD-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 2.0051681958961423,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.04393426743271815,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.natural_old"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": false,
+      "point_eligible": true
+    },
+    {
+      "id": "WM16-OUTPUT-NATURAL_OLD-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.018147074577898402,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.018147074577898402,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.natural_old.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-NATURAL_OLD-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 287,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": 0,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.natural_old"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 1,
+      "avoided_harm_roots": 1,
+      "risk_delta_probability": 0.0
+    },
+    {
+      "id": "WM16-OUTPUT-NATURAL_TRANSITION-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 2.005790216392261,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.043312246936599276,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": {
+        "type": "stratified paired root bootstrap",
+        "level": 0.95,
+        "lower": -0.049290860197742016,
+        "upper": -0.03726990240700595,
+        "draws": 20000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.natural_transition"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": true,
+      "point_eligible": true
+    },
+    {
+      "id": "WM16-OUTPUT-NATURAL_TRANSITION-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.018185867993417485,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.018185867993417485,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "estimate": -0.01818586799341748,
+        "ci95": [
+          -0.021653374331268533,
+          -0.014710616662422245
+        ],
+        "one_sided_upper": -0.014710616662422245,
+        "upper_quantile": 0.975,
+        "bootstrap_repetitions": 20000,
+        "n_roots": 8000
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.natural_transition.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-NATURAL_TRANSITION-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 284,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": -3,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": {
+        "threshold_a": 7.0,
+        "candidate_risk": 0.0355,
+        "baseline_risk": 0.035875,
+        "risk_delta": -0.000375,
+        "conservative_one_sided_95_upper": 0.003545798503277427,
+        "margin_probability": 0.005,
+        "pass": true,
+        "group_rows": [
+          {
+            "group": "A",
+            "n": 1600,
+            "candidate_events": 27,
+            "baseline_events": 27,
+            "harm_count": 0,
+            "avoid_count": 0,
+            "risk_delta": 0.0,
+            "harm_upper": 0.0033059715560374574,
+            "avoid_lower": 0.0
+          },
+          {
+            "group": "B",
+            "n": 1600,
+            "candidate_events": 2,
+            "baseline_events": 2,
+            "harm_count": 0,
+            "avoid_count": 0,
+            "risk_delta": 0.0,
+            "harm_upper": 0.0033059715560374574,
+            "avoid_lower": 0.0
+          },
+          {
+            "group": "ordinary",
+            "n": 1600,
+            "candidate_events": 6,
+            "baseline_events": 6,
+            "harm_count": 0,
+            "avoid_count": 0,
+            "risk_delta": 0.0,
+            "harm_upper": 0.0033059715560374574,
+            "avoid_lower": 0.0
+          },
+          {
+            "group": "S",
+            "n": 1600,
+            "candidate_events": 124,
+            "baseline_events": 125,
+            "harm_count": 1,
+            "avoid_count": 2,
+            "risk_delta": -0.000625,
+            "harm_upper": 0.004634510735850063,
+            "avoid_lower": 6.470222180637946e-05
+          },
+          {
+            "group": "T",
+            "n": 1600,
+            "candidate_events": 125,
+            "baseline_events": 127,
+            "harm_count": 0,
+            "avoid_count": 2,
+            "risk_delta": -0.00125,
+            "harm_upper": 0.0033059715560374574,
+            "avoid_lower": 6.470222180637946e-05
+          }
+        ],
+        "binomial_tail_alpha": 0.005,
+        "zero_discordance_upper_at_this_n": 0.0033059715560374574
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.natural_transition"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 1,
+      "avoided_harm_roots": 4,
+      "risk_delta_probability": -0.000375
+    },
+    {
+      "id": "WM16-OUTPUT-ENRICHED_OLD-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 2.0058569777063218,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.04324548562253844,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.enriched_old"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": false,
+      "point_eligible": true
+    },
+    {
+      "id": "WM16-OUTPUT-ENRICHED_OLD-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.01990699022440493,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.01990699022440493,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.enriched_old.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-ENRICHED_OLD-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 282,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": -5,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.enriched_old"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 2,
+      "avoided_harm_roots": 7,
+      "risk_delta_probability": -0.000625
+    },
+    {
+      "id": "WM16-OUTPUT-ENRICHED_TRANSITION-RESPONSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE",
+      "value": 2.0055431354724216,
+      "units": "A",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 2.0491024633288606,
+      "difference": -0.04355932785643889,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200,
+        "equal_groups": [
+          "A",
+          "B",
+          "ordinary",
+          "S",
+          "T"
+        ],
+        "roots_per_group": 1600
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.enriched_transition"
+        }
+      ],
+      "caveats": [
+        "Response MAE uses the A/B response contrast, not factual four-command error.",
+        "Only natural_transition was the development-selected primary; other arms are ablations or controls."
+      ],
+      "primary": false,
+      "point_eligible": true
+    },
+    {
+      "id": "WM16-OUTPUT-ENRICHED_TRANSITION-MSE",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "factual_MSE_difference",
+      "value": -0.020014306235918617,
+      "units": "A^2",
+      "comparator": "raw HGB predictor",
+      "baseline_value": null,
+      "difference": -0.020014306235918617,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.enriched_transition.mse_delta_a2"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-ENRICHED_TRANSITION-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 282,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 287,
+      "difference": -5,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation"
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "points.enriched_transition"
+        }
+      ],
+      "caveats": [
+        "Tail event is any absolute error above 7 A across both worlds and all commands.",
+        "A smaller confirmation count does not erase a failed calibration gate."
+      ],
+      "added_harm_roots": 2,
+      "avoided_harm_roots": 7,
+      "risk_delta_probability": -0.000625
+    },
+    {
+      "id": "WM16-OUTPUT-PRIMARY-VS-FROZEN12",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE_difference",
+      "value": 0.021365684839898397,
+      "units": "A",
+      "comparator": "frozen12",
+      "baseline_value": 1.9844245315523628,
+      "difference": 0.021365684839898397,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200
+      },
+      "uncertainty": {
+        "type": "stratified paired root bootstrap",
+        "level": 0.95,
+        "lower": 0.015922539532555083,
+        "upper": 0.026875353895636382,
+        "draws": 20000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "response_minus_control.frozen12"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-PRIMARY-VS-FROZEN15",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE_difference",
+      "value": -0.004646550030595157,
+      "units": "A",
+      "comparator": "frozen15",
+      "baseline_value": 2.010436766422856,
+      "difference": -0.004646550030595157,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200
+      },
+      "uncertainty": {
+        "type": "stratified paired root bootstrap",
+        "level": 0.95,
+        "lower": -0.009547101185359504,
+        "upper": 0.0002313240226896576,
+        "draws": 20000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "response_minus_control.frozen15"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-PRIMARY-VS-FULL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "response_MAE_difference",
+      "value": 0.018868196662886652,
+      "units": "A",
+      "comparator": "full",
+      "baseline_value": 1.9869220197293744,
+      "difference": 0.018868196662886652,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 8000,
+        "role": "confirmation",
+        "response_endpoint_roots": 3200
+      },
+      "uncertainty": {
+        "type": "stratified paired root bootstrap",
+        "level": 0.95,
+        "lower": 0.013698191796500276,
+        "upper": 0.024024149564021956,
+        "draws": 20000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+          "pointer": "response_minus_control.full"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "id": "WM16-OUTPUT-CALIBRATION-TAIL",
+      "version": "v0.16.0",
+      "branch": "Physical output",
+      "metric": "tail_event_count",
+      "value": 70,
+      "units": "roots",
+      "comparator": "raw HGB predictor",
+      "baseline_value": 69,
+      "difference": 1,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 2000,
+        "role": "calibration",
+        "roots_per_group": 400
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/output/calibration.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/calibration.json",
+          "pointer": "points.natural_transition"
+        }
+      ],
+      "caveats": [],
+      "risk_delta_probability": 0.0005,
+      "added_harm_roots": 2,
+      "avoided_harm_roots": 1,
+      "eligible": false
+    },
+    {
+      "id": "WM16-TWIN-WIDE_20",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective",
+      "value": 16.73292690818574,
+      "units": "simulator objective units",
+      "comparator": "on_cost",
+      "baseline_value": 16.732511981340647,
+      "difference": 0.0004149268450901035,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "repeated_structure": "3 fixed checkpoints and 32 common futures per root"
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.0014561745602426936,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.wide_20"
+        }
+      ],
+      "caveats": [
+        "Lower is better.",
+        "The objective is not dollars or measured real energy savings.",
+        "Equal selected-future budget does not establish reduced simulator runtime."
+      ],
+      "checkpoint_deltas": [
+        0.00034917883915630554,
+        0.0002996089632050225,
+        0.0005959927329089824
+      ],
+      "improved_checkpoints": 0,
+      "primary": false,
+      "selected_margin": 0.005
+    },
+    {
+      "id": "WM16-TWIN-WIDE_36",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective",
+      "value": 16.73416773181847,
+      "units": "simulator objective units",
+      "comparator": "on_cost",
+      "baseline_value": 16.732511981340647,
+      "difference": 0.0016557504778244396,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "repeated_structure": "3 fixed checkpoints and 32 common futures per root"
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.004312648703234531,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.wide_36"
+        }
+      ],
+      "caveats": [
+        "Lower is better.",
+        "The objective is not dollars or measured real energy savings.",
+        "Equal selected-future budget does not establish reduced simulator runtime."
+      ],
+      "checkpoint_deltas": [
+        0.0007936305895690868,
+        0.002321809546916039,
+        0.0018518112969881928
+      ],
+      "improved_checkpoints": 0,
+      "primary": false,
+      "selected_margin": 0.001
+    },
+    {
+      "id": "WM16-TWIN-DEEP_20",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective",
+      "value": 16.73361961078586,
+      "units": "simulator objective units",
+      "comparator": "on_cost",
+      "baseline_value": 16.732511981340647,
+      "difference": 0.0011076294452086527,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "repeated_structure": "3 fixed checkpoints and 32 common futures per root"
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.003981446011118321,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.deep_20"
+        }
+      ],
+      "caveats": [
+        "Lower is better.",
+        "The objective is not dollars or measured real energy savings.",
+        "Equal selected-future budget does not establish reduced simulator runtime."
+      ],
+      "checkpoint_deltas": [
+        0.0004923591190466592,
+        0.0022194029243435462,
+        0.000611126292235753
+      ],
+      "improved_checkpoints": 0,
+      "primary": false,
+      "selected_margin": 0.0
+    },
+    {
+      "id": "WM16-TWIN-DEEP_36",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective",
+      "value": 16.73351202875277,
+      "units": "simulator objective units",
+      "comparator": "on_cost",
+      "baseline_value": 16.732511981340647,
+      "difference": 0.0010000474121240055,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "repeated_structure": "3 fixed checkpoints and 32 common futures per root"
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.004005796152972699,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.deep_36"
+        }
+      ],
+      "caveats": [
+        "Lower is better.",
+        "The objective is not dollars or measured real energy savings.",
+        "Equal selected-future budget does not establish reduced simulator runtime."
+      ],
+      "checkpoint_deltas": [
+        0.000563921533598799,
+        0.001638513226178806,
+        0.0007977074765944114
+      ],
+      "improved_checkpoints": 0,
+      "primary": false,
+      "selected_margin": 0.0005
+    },
+    {
+      "id": "WM16-TWIN-ADAPTIVE_20",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective",
+      "value": 16.733622161499753,
+      "units": "simulator objective units",
+      "comparator": "on_cost",
+      "baseline_value": 16.732511981340647,
+      "difference": 0.0011101801591055227,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "repeated_structure": "3 fixed checkpoints and 32 common futures per root"
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.0036404167566334174,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.adaptive_20"
+        }
+      ],
+      "caveats": [
+        "Lower is better.",
+        "The objective is not dollars or measured real energy savings.",
+        "Equal selected-future budget does not establish reduced simulator runtime."
+      ],
+      "checkpoint_deltas": [
+        0.0011295345848795213,
+        0.0009285320178525902,
+        0.0012724738745844566
+      ],
+      "improved_checkpoints": 0,
+      "primary": true,
+      "selected_margin": 0.0002
+    },
+    {
+      "id": "WM16-TWIN-ADAPTIVE_36",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective",
+      "value": 16.7332705030121,
+      "units": "simulator objective units",
+      "comparator": "on_cost",
+      "baseline_value": 16.732511981340647,
+      "difference": 0.0007585216714547741,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "repeated_structure": "3 fixed checkpoints and 32 common futures per root"
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.0029140647338217925,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.adaptive_36"
+        }
+      ],
+      "caveats": [
+        "Lower is better.",
+        "The objective is not dollars or measured real energy savings.",
+        "Equal selected-future budget does not establish reduced simulator runtime."
+      ],
+      "checkpoint_deltas": [
+        -0.0007714062228454018,
+        0.002855922605307981,
+        0.00019104863190174312
+      ],
+      "improved_checkpoints": 1,
+      "primary": false,
+      "selected_margin": 0.002
+    },
+    {
+      "id": "WM16-TWIN-PRIMARY-VS-NO_QUERY",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective_difference",
+      "value": -0.0008406966686302919,
+      "units": "simulator objective units",
+      "comparator": "no_query",
+      "baseline_value": 16.734462858168385,
+      "difference": -0.0008406966686302919,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "checkpoints": 3
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.002259364024098357,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.adaptive_20.contrasts.no_query"
+        }
+      ],
+      "caveats": [],
+      "improved_checkpoints": 2
+    },
+    {
+      "id": "WM16-TWIN-PRIMARY-VS-TEACHER",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "mean_objective_difference",
+      "value": 0.0007240055323425433,
+      "units": "simulator objective units",
+      "comparator": "teacher",
+      "baseline_value": 16.732898155967412,
+      "difference": 0.0007240055323425433,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "checkpoints": 3
+      },
+      "uncertainty": {
+        "type": "paired root bootstrap after checkpoint averaging",
+        "upper_quantile": 0.9916666666666667,
+        "upper": 0.0032299353326565292,
+        "draws": 4000,
+        "applies_to": "difference"
+      },
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "points.adaptive_20.contrasts.teacher"
+        }
+      ],
+      "caveats": [],
+      "improved_checkpoints": 0
+    },
+    {
+      "id": "WM16-TWIN-SYMMETRIC-OPTIMISM",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "symmetric_selection_optimism",
+      "value": 0.0030449461469441927,
+      "units": "simulator objective units",
+      "comparator": "practical improvement target",
+      "baseline_value": 0.001,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "checkpoints": 3,
+        "future_halves": [
+          16,
+          16
+        ]
+      },
+      "uncertainty": null,
+      "status": "derived_descriptive",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "derived_from_recorded_results",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/diagnostics.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+          "pointer": "twin_symmetric_optimism.confirmation"
+        }
+      ],
+      "caveats": [
+        "This differs from the raw one-direction oracle_optimism field, which includes half-specific loss-level shifts.",
+        "A diagnostic of simulator selection noise is not proof that noise is the only failure cause."
+      ]
+    },
+    {
+      "id": "WM16-TWIN-SPLIT-AGREEMENT",
+      "version": "v0.16.0",
+      "branch": "TwinResolve",
+      "metric": "split_future_oracle_action_agreement",
+      "value": 0.7673611111111112,
+      "units": "fraction",
+      "comparator": "two disjoint 16-future halves",
+      "baseline_value": null,
+      "difference": null,
+      "difference_convention": "candidate minus comparator unless metric explicitly says otherwise",
+      "sample": {
+        "independent_unit": "generator_root",
+        "independent_roots": 96,
+        "role": "confirmation",
+        "checkpoints": 3,
+        "compared_checkpoint_root_pairs": 288
+      },
+      "uncertainty": null,
+      "status": "recorded_result",
+      "overall_branch_decision": "retain_existing_baseline",
+      "evidence_type": "recorded_result",
+      "scope": "fixed inherited checkpoints and the registered synthetic generator; not fresh field validation",
+      "sources": [
+        {
+          "path": "study/results/twin/confirmation.json",
+          "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "pointer": "split_oracle_choice_agreement"
+        }
+      ],
+      "caveats": [
+        "The 288 checkpoint-root pairs are not 288 independent generator roots."
+      ]
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 # Evidence verification
 
-The workflow runs on every push, pull request and tag push. It can also be started manually. The job uses Ubuntu 24.04 and Python 3.12, with action revisions fixed to full commit hashes.
+The [evidence workflow](../.github/workflows/ci.yml) runs on every push, pull request and tag push. It can also be started manually. The job uses Ubuntu 24.04 and Python 3.12, with action revisions fixed to full commit hashes. [Workflow runs and their receipts](https://github.com/ReviveCoding/WorldMechanics/actions/workflows/ci.yml) are available in GitHub Actions.
 
 ## Local execution
 
-Run from the repository root with Python 3.12:
+Run from the repository root in a Python 3.12 environment. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md#2-recompute-the-saved-data-audit) for environment setup:
 
 ```sh
 python -m pip install -r requirements-ci.txt
 python tools/verify_evidence.py --study-dir study --report build/verification.json
+python tools/verify_publication.py --repo-dir . --report build/publication.json
 ```
 
 The verification dependencies are NumPy 2.3.5, SciPy 1.17.0 and threadpoolctl 3.6.0. A C compiler, GPU, simulator process and fitted-model loading are unnecessary for this verification.
@@ -21,7 +22,13 @@ Every study JSON file is parsed with duplicate keys and non-finite JSON constant
 
 The verifier copies the study into a temporary directory and executes `study/code/audit.py`. It supplies an empty baseline directory so historical seed checks use the bundled `historical_registry.npz`. The audit regenerates 223 named checks from the saved evaluation data, including decision outcomes, paired contrasts, bootstrap bounds, conditional binomial bounds, seed separation and allocation budgets. Its report must match the saved audit exactly, with every check true and no failures. The regenerated diagnostics must have the same structure and values as the saved diagnostics. Floating-point diagnostics use the audit's absolute and relative tolerance of `1e-10`; the receipt also records whether they match exactly.
 
-The source study is checked again after execution to confirm that its files have not changed. GitHub Actions retains the machine-readable verification receipt for 30 days.
+The source study is checked again after execution to confirm that its files have not changed. GitHub Actions retains the machine-readable evidence and publication receipts for 30 days.
+
+## Publication files and links
+
+The second command uses the Python standard library to verify `docs/reports/PUBLICATION_SHA256.json`. The manifest covers every report file except itself. Required formats are PDF, Word and Markdown for both the comprehensive technical report and the resume brief. The checker validates exact manifest coverage, SHA-256 digests, PDF signatures and Word archive integrity. It rejects unsafe paths and symbolic links.
+
+It also resolves relative Markdown file links in the repository README, release notes and current documentation. External web links and in-page fragments are outside that check. The receipt is written to `build/publication.json`, outside the report tree. These checks validate publication packaging; the methods and scientific interpretation are documented in the reports and underlying evidence.
 
 ## Interpretation
 

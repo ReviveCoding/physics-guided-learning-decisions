@@ -1,0 +1,1075 @@
+{
+  "schema_version": "1.0",
+  "evidence_commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "sources": {
+    "study/results/native/results.json": {
+      "source_path": "study/results/native/results.json",
+      "bytes": 8627,
+      "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+      "expected_sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json"
+    },
+    "study/results/output/results.json": {
+      "source_path": "study/results/output/results.json",
+      "bytes": 19639,
+      "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+      "expected_sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json"
+    },
+    "study/results/mapscale/results.json": {
+      "source_path": "study/results/mapscale/results.json",
+      "bytes": 24707,
+      "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+      "expected_sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json"
+    },
+    "study/results/map_guard/results.json": {
+      "source_path": "study/results/map_guard/results.json",
+      "bytes": 24856,
+      "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+      "expected_sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json"
+    },
+    "study/results/preplan/rep0.json": {
+      "source_path": "study/results/preplan/rep0.json",
+      "bytes": 7292,
+      "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+      "expected_sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json"
+    },
+    "study/results/preplan/rep1.json": {
+      "source_path": "study/results/preplan/rep1.json",
+      "bytes": 7192,
+      "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
+      "expected_sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json"
+    },
+    "study/results/preplan/rep2.json": {
+      "source_path": "study/results/preplan/rep2.json",
+      "bytes": 7252,
+      "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
+      "expected_sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json"
+    },
+    "study/results/diagnostics.json": {
+      "source_path": "study/results/diagnostics.json",
+      "bytes": 3644,
+      "sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
+      "expected_sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json"
+    },
+    "study/results/twin/confirmation.json": {
+      "source_path": "study/results/twin/confirmation.json",
+      "bytes": 11691,
+      "sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
+      "expected_sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json"
+    },
+    "preparation/latest_saved_cases.json": {
+      "source_path": "latest_saved_cases.json",
+      "bytes": 19332,
+      "sha256": "5d8fbd5eb2fe799ec0943eea166c68d906b291fdb03f975c0ff7a56402b13a69",
+      "expected_sha256": null,
+      "expected_hash_matched": null,
+      "immutable_url": null
+    },
+    "study/results/preplan/confirmation_0.npz": {
+      "source_path": "study/results/preplan/confirmation_0.npz",
+      "bytes": 74061,
+      "sha256": "ab8444860d197a07ea8b1805c532fcfbda2f61db169fddfac1cccbd741fe74c3",
+      "expected_sha256": "ab8444860d197a07ea8b1805c532fcfbda2f61db169fddfac1cccbd741fe74c3",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/confirmation_0.npz"
+    },
+    "study/results/twin/confirmation_bank.npz": {
+      "source_path": "study/results/twin/confirmation_bank.npz",
+      "bytes": 188446,
+      "sha256": "15072dc72549591f06f74be9eba532a72e7c8920ad25d62e727188b2f04b6dc4",
+      "expected_sha256": "15072dc72549591f06f74be9eba532a72e7c8920ad25d62e727188b2f04b6dc4",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation_bank.npz"
+    },
+    "WorldMechanics_v10_Experiments_2026-11-24.zip": {
+      "source_path": "WorldMechanics_v10_Experiments_2026-11-24.zip",
+      "bytes": 344455763,
+      "sha256": "6423596ea49a2596891857a4e2b00e8b4dfc9b40403cd35db675f96b51e9a750",
+      "expected_sha256": "6423596ea49a2596891857a4e2b00e8b4dfc9b40403cd35db675f96b51e9a750",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+    },
+    "WorldMechanics_v10_Experiments_2026-11-24.zip::project_methods_v10/mapscale/cost_results.json": {
+      "archive_source": "WorldMechanics_v10_Experiments_2026-11-24.zip",
+      "archive_member": "project_methods_v10/mapscale/cost_results.json",
+      "bytes": 2774,
+      "sha256": "2babeb3be9e767b56421517f223e83b9dd6ccf79e416fd70de779cd39c3642c9",
+      "immutable_url": null,
+      "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+    },
+    "WorldMechanics_v13_Experiments_2026-11-27.zip": {
+      "source_path": "WorldMechanics_v13_Experiments_2026-11-27.zip",
+      "bytes": 323120359,
+      "sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
+      "expected_sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
+      "expected_hash_matched": true,
+      "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+    },
+    "WorldMechanics_v13_Experiments_2026-11-27.zip::project_methods_v13/twinresolve/results/compute_only_results.json": {
+      "archive_source": "WorldMechanics_v13_Experiments_2026-11-27.zip",
+      "archive_member": "project_methods_v13/twinresolve/results/compute_only_results.json",
+      "bytes": 646,
+      "sha256": "47cfac0e7b784e632154dcff399f6dc5eebdd3cd68384070cc312bafe9671c9a",
+      "immutable_url": null,
+      "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json"
+    }
+  },
+  "figures": {
+    "F04": {
+      "title": "Native intervention effects and null protection",
+      "data": {
+        "rows": [
+          {
+            "policy": "hybrid",
+            "label": "Hybrid",
+            "effect_delta_a": -0.04782947545278435,
+            "effect_upper99_a": -0.020637852412765733,
+            "null_max_cell_mean_a": 0.08152196826864413,
+            "null_max_upper99_a": 0.1342993621002494,
+            "pass": false
+          },
+          {
+            "policy": "shrink",
+            "label": "Uniform shrink",
+            "effect_delta_a": 0.04911902836564256,
+            "effect_upper99_a": 0.07600690450494538,
+            "null_max_cell_mean_a": 0.07133172223506361,
+            "null_max_upper99_a": 0.11751194183771822,
+            "pass": false
+          },
+          {
+            "policy": "learned",
+            "label": "Learned guard",
+            "effect_delta_a": -0.0440583872649864,
+            "effect_upper99_a": -0.016910724057441078,
+            "null_max_cell_mean_a": 0.07395233056266613,
+            "null_max_upper99_a": 0.12623924754213747,
+            "pass": false
+          },
+          {
+            "policy": "simple",
+            "label": "Simple margin",
+            "effect_delta_a": -0.031386261797081406,
+            "effect_upper99_a": -0.0015316955443047363,
+            "null_max_cell_mean_a": 0.07455287940600669,
+            "null_max_upper99_a": 0.12893359061869306,
+            "pass": false
+          }
+        ],
+        "roots": 512,
+        "effect_gate_a": -0.02,
+        "null_gate_a": 0.1
+      },
+      "caption": "Native confirmation on 512 synthetic roots. Left: effect-MAE differences relative to the inherited output router. Right: maximum null-cell by command mean distortion. Circles are point estimates; lines terminate only at the saved one-sided 99% upper endpoint. The effect gate requires upper < -0.02 A, and the null gate requires upper <= 0.10 A. The null endpoint concerns the maximum of 16 cell-command means, not every individual root. No plotted policy passes both confirmation requirements.",
+      "caption_instructions": "Keep the two gate definitions and the maximum-of-cell-means interpretation. Do not label the whiskers two-sided confidence intervals or per-root safety guarantees.",
+      "sources": [
+        {
+          "source": "study/results/native/results.json",
+          "pointer": "/stages/confirmation/{hybrid,shrink,learned,simple}",
+          "citation_id": "S-NATIVE-RESULT"
+        },
+        {
+          "source": "study/results/native/results.json",
+          "pointer": "/roles/2/n",
+          "citation_id": "S-NATIVE-RESULT"
+        }
+      ],
+      "uncertainty": "Saved one-sided 99% bootstrap endpoints; no bootstrap performed for this figure.",
+      "scope": "Fixed fitted models and the registered synthetic generator; confirmation only.",
+      "artifacts": [
+        {
+          "filename": "F04.png",
+          "bytes": 170542,
+          "sha256": "184a7da64cd71042afbbb5615b84d4982632373cf839cf7101f5ae8c3a8f5d10"
+        },
+        {
+          "filename": "F04.pdf",
+          "bytes": 24374,
+          "sha256": "f60518598e403ea8da5e37cc04311d2c829166838086b8de6eda8e5fbf3185de"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.4
+        ],
+        "png_pixels": [
+          2100,
+          1320
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 19,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    },
+    "F05": {
+      "title": "Output correction: response and tail transitions",
+      "data": {
+        "primary": "natural_transition",
+        "response": [
+          {
+            "comparator": "raw",
+            "label": "Raw model",
+            "delta_a": -0.043312246936599276,
+            "ci95_a": [
+              -0.049290860197742016,
+              -0.03726990240700595
+            ]
+          },
+          {
+            "comparator": "frozen15",
+            "label": "Frozen v0.15",
+            "delta_a": -0.004646550030595157,
+            "ci95_a": [
+              -0.009547101185359504,
+              0.0002313240226896576
+            ]
+          },
+          {
+            "comparator": "frozen12",
+            "label": "Frozen v0.12",
+            "delta_a": 0.021365684839898397,
+            "ci95_a": [
+              0.015922539532555083,
+              0.026875353895636382
+            ]
+          }
+        ],
+        "response_roots": 3200,
+        "response_source_metadata_array_roots": 8000,
+        "tail": [
+          {
+            "stage": "development",
+            "label": "Development",
+            "roots": 800,
+            "new_events": 0,
+            "avoided_events": 1,
+            "baseline_events": 28,
+            "candidate_events": 27
+          },
+          {
+            "stage": "calibration",
+            "label": "Calibration",
+            "roots": 2000,
+            "new_events": 2,
+            "avoided_events": 1,
+            "baseline_events": 69,
+            "candidate_events": 70
+          },
+          {
+            "stage": "confirmation",
+            "label": "Confirmation",
+            "roots": 8000,
+            "new_events": 1,
+            "avoided_events": 4,
+            "baseline_events": 287,
+            "candidate_events": 284
+          }
+        ]
+      },
+      "caption": "The selected natural-transition output policy improves confirmation response MAE relative to raw output but is worse than frozen v0.12. Left: primary-minus-comparator response differences with the saved two-sided 95% intervals, based on separate A/B resampling over 3,200 response roots. The source metadata n_roots=8,000 denotes the whole input array, not the response subset. Right: paired counts of newly created and avoided events whose scenario maximum absolute error exceeds 7 A, on all 800/2,000/8,000 stage roots. Counts are not rates. Calibration has two new events and one avoidance; confirmation has one new event and four avoidances. The confirmation raw-relative pass does not resolve the earlier calibration or strong-comparator failures.",
+      "caption_instructions": "Retain different response and tail denominators. Call the response whiskers two-sided 95% intervals; the stored one_sided_upper is their 97.5th-percentile endpoint. Do not infer a zero-risk policy from the small event counts.",
+      "sources": [
+        {
+          "source": "study/results/output/results.json",
+          "pointer": "/stages/confirmation/inference/response_interval",
+          "citation_id": "S-OUTPUT-RESULT"
+        },
+        {
+          "source": "study/results/output/results.json",
+          "pointer": "/stages/confirmation/response_minus_control",
+          "citation_id": "S-OUTPUT-RESULT"
+        },
+        {
+          "source": "study/results/output/results.json",
+          "pointer": "/stages/{development,calibration,confirmation}/points/natural_transition",
+          "citation_id": "S-OUTPUT-RESULT"
+        }
+      ],
+      "uncertainty": "Two-sided 95% response intervals are read unchanged; tail counts have no plotted interval.",
+      "scope": "Response and tail are distinct endpoints on different subsets; no pooled axis.",
+      "artifacts": [
+        {
+          "filename": "F05.png",
+          "bytes": 203068,
+          "sha256": "a7be7eab76674484ed7b612c016c200ca8a5bca2d19587ccbd686adf37620d9e"
+        },
+        {
+          "filename": "F05.pdf",
+          "bytes": 23243,
+          "sha256": "09d83dedd9b1b93c5a38309cccf77d33f6691f50c0ee6bfe8f9657c4f0b3c3e8"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.6
+        ],
+        "png_pixels": [
+          2100,
+          1380
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 30,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    },
+    "F06": {
+      "title": "MAPSCALE: separate confirmation cohorts",
+      "data": {
+        "id": [
+          {
+            "cohort": "main",
+            "label": "Main",
+            "delta_pp": 0.21913064099635565,
+            "lower99_pp": 0.13120682088645746,
+            "roots": 80
+          },
+          {
+            "cohort": "followup",
+            "label": "Follow-up",
+            "delta_pp": 0.04985572422653824,
+            "lower99_pp": -0.08229473104503289,
+            "roots": 80
+          }
+        ],
+        "protection": [
+          {
+            "cohort": "main",
+            "condition": "legacy_clean",
+            "label": "Legacy clean\nvs repair",
+            "comparator": "repair",
+            "candidate_mean_f1": 0.9976040049087024,
+            "control_mean_f1": 0.9976040049087024,
+            "delta_pp": 0.0
+          },
+          {
+            "cohort": "main",
+            "condition": "legacy_noise",
+            "label": "Legacy noise\nvs repair",
+            "comparator": "repair",
+            "candidate_mean_f1": 0.9298604409995018,
+            "control_mean_f1": 0.9298604409995018,
+            "delta_pp": 0.0
+          },
+          {
+            "cohort": "main",
+            "condition": "periodic_ood_clean_high",
+            "label": "OOD clean high\nvs raw",
+            "comparator": "raw",
+            "candidate_mean_f1": 0.1788433586603849,
+            "control_mean_f1": 0.4255002089988286,
+            "delta_pp": -24.665685033844372
+          },
+          {
+            "cohort": "main",
+            "condition": "periodic_ood_clean_low",
+            "label": "OOD clean low\nvs raw",
+            "comparator": "raw",
+            "candidate_mean_f1": 0.11857810241590046,
+            "control_mean_f1": 0.4255002089988286,
+            "delta_pp": -30.69221065829282
+          },
+          {
+            "cohort": "followup",
+            "condition": "legacy_clean",
+            "label": "Legacy clean\nvs repair",
+            "comparator": "repair",
+            "candidate_mean_f1": 0.9681364642773331,
+            "control_mean_f1": 0.9973575294815413,
+            "delta_pp": -2.9221065204208196
+          },
+          {
+            "cohort": "followup",
+            "condition": "legacy_noise",
+            "label": "Legacy noise\nvs repair",
+            "comparator": "repair",
+            "candidate_mean_f1": 0.9209856092103331,
+            "control_mean_f1": 0.9277784638587405,
+            "delta_pp": -0.6792854648407398
+          },
+          {
+            "cohort": "followup",
+            "condition": "periodic_ood_clean_high",
+            "label": "OOD clean high\nvs raw",
+            "comparator": "raw",
+            "candidate_mean_f1": 0.4335537727913518,
+            "control_mean_f1": 0.4335537727913518,
+            "delta_pp": 0.0
+          },
+          {
+            "cohort": "followup",
+            "condition": "periodic_ood_clean_low",
+            "label": "OOD clean low\nvs raw",
+            "comparator": "raw",
+            "candidate_mean_f1": 0.4335537727913518,
+            "control_mean_f1": 0.4335537727913518,
+            "delta_pp": 0.0
+          }
+        ],
+        "protection_margin_pp": -0.1
+      },
+      "caption": "Main sparse selection and the later raw-fallback follow-up are evaluated on different confirmation cohorts of 80 roots each. Every contrast uses its own cohort's comparator. Left: mean ID8 F1 differences from the frozen 19-feature selector, in percentage points; whiskers extend only to the saved one-sided 99% lower endpoint. Right: point differences for legacy conditions versus repair and clean OOD conditions versus raw. The protection threshold is -0.1 percentage point. Main selection passes legacy protection but loses 24.666/30.692 points on the two clean OOD conditions. The follow-up restores raw OOD behavior but loses legacy performance and its ID8 lower bound against the 19-feature selector is negative. No absolute means are subtracted across cohorts.",
+      "caption_instructions": "Keep main and follow-up explicitly separated. The right panel has point changes only, not confidence intervals. Preserve the condition-specific comparator labels and percentage-point units.",
+      "sources": [
+        {
+          "source": "study/results/mapscale/results.json",
+          "pointer": "/confirmation/extra",
+          "citation_id": "S-MAP-RESULT"
+        },
+        {
+          "source": "study/results/mapscale/results.json",
+          "pointer": "/confirmation/{full19,repair,raw}",
+          "citation_id": "S-MAP-RESULT"
+        },
+        {
+          "source": "study/results/map_guard/results.json",
+          "pointer": "/stages/confirmation",
+          "citation_id": "S-GUARD-RESULT"
+        }
+      ],
+      "uncertainty": "ID8 one-sided 99% lower endpoints, read from each saved cohort. Condition protection is a point guard.",
+      "scope": "Synthetic F1, with ID8 conditions averaged within root; independent main and follow-up cohorts.",
+      "artifacts": [
+        {
+          "filename": "F06.png",
+          "bytes": 229499,
+          "sha256": "6049dd7c44f1ddc804fd0c2d8879d184b711b231813c6c15edb5ae39720a37e5"
+        },
+        {
+          "filename": "F06.pdf",
+          "bytes": 25462,
+          "sha256": "751cbb33fefab74b12f619234538614007072b113d5d09cde3e33873d3131ae3"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.8
+        ],
+        "png_pixels": [
+          2100,
+          1440
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 31,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    },
+    "F07": {
+      "title": "PrePlan confirmation by replica",
+      "data": {
+        "rows": [
+          {
+            "replica": 0,
+            "roots": 1536,
+            "opportunities": 101,
+            "adjacent_reachable": 98,
+            "captured": 10,
+            "new_unsafe": 1,
+            "changes": 11,
+            "learned_gain_m": 0.0859375,
+            "learned_ci95_m": [
+              0.0390625,
+              0.140625
+            ],
+            "simple_gain_m": 0.03125,
+            "simple_ci95_m": [
+              0.0078125,
+              0.0625
+            ]
+          },
+          {
+            "replica": 1,
+            "roots": 1536,
+            "opportunities": 74,
+            "adjacent_reachable": 67,
+            "captured": 0,
+            "new_unsafe": 0,
+            "changes": 0,
+            "learned_gain_m": 0.0,
+            "learned_ci95_m": [
+              0.0,
+              0.0
+            ],
+            "simple_gain_m": 0.01953125,
+            "simple_ci95_m": [
+              0.0,
+              0.046875
+            ]
+          },
+          {
+            "replica": 2,
+            "roots": 1536,
+            "opportunities": 95,
+            "adjacent_reachable": 90,
+            "captured": 1,
+            "new_unsafe": 1,
+            "changes": 2,
+            "learned_gain_m": 0.015625,
+            "learned_ci95_m": [
+              0.0,
+              0.0390625
+            ],
+            "simple_gain_m": 0.10546875,
+            "simple_ci95_m": [
+              0.0546875,
+              0.1640625
+            ]
+          }
+        ]
+      },
+      "caption": "Each replica has 1,536 independent synthetic confirmation roots and is reported separately. Left: roots with any safely faster action, roots whose adjacent faster action is safe, and safe opportunities captured by the learned one-step policy, all relative to the ordinary policy. The learned policy creates 1/0/1 new unsafe actions in replicas 0/1/2. Right: mean progress differences from ordinary for learned and matched simple-score policies, with saved two-sided 95% intervals. Progress includes distance gained by unsafe changes. Thus positive progress alone is not a safe-capture result. Replicas are not pooled into a single inferential sample.",
+      "caption_instructions": "Keep new-unsafe counts visible and retain the simple-score comparison. Do not treat all available faster actions as reachable by the one-step architecture or add the three replica counts as one confidence sample.",
+      "sources": [
+        {
+          "source": "study/results/preplan/rep0.json",
+          "pointer": "/confirmation/{learned,simple}",
+          "citation_id": "S-CLAIMS"
+        },
+        {
+          "source": "study/results/preplan/rep1.json",
+          "pointer": "/confirmation/{learned,simple}",
+          "citation_id": "S-CLAIMS"
+        },
+        {
+          "source": "study/results/preplan/rep2.json",
+          "pointer": "/confirmation/{learned,simple}",
+          "citation_id": "S-CLAIMS"
+        },
+        {
+          "source": "study/results/diagnostics.json",
+          "pointer": "/preplan/{0,1,2}/learned/adjacent_reachable",
+          "citation_id": "S-DIAGNOSTICS"
+        }
+      ],
+      "uncertainty": "Two-sided 95% progress intervals from saved results; no interval for opportunity/event counts.",
+      "scope": "Three separate replica cohorts; learned-policy opportunity/capture counts; same-replica simple policy comparator.",
+      "artifacts": [
+        {
+          "filename": "F07.png",
+          "bytes": 211583,
+          "sha256": "bb9e5d50bbffb9628ffb82f160b330429b5ffa43c76af553aa7d5e8b08366408"
+        },
+        {
+          "filename": "F07.pdf",
+          "bytes": 23965,
+          "sha256": "46ff525180fc5b99d58c1f1b1b52affa83b5d6d280b7e71b388120de6a8ccf24"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.8
+        ],
+        "png_pixels": [
+          2100,
+          1440
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 37,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    },
+    "F08": {
+      "title": "TwinResolve: six confirmation routers",
+      "data": {
+        "rows": [
+          {
+            "policy": "wide_20",
+            "label": "Wide20",
+            "delta": 0.0004149268450901035,
+            "upper": 0.0014561745602426936,
+            "mean": 16.73292690818574,
+            "improved_checkpoints": 0
+          },
+          {
+            "policy": "wide_36",
+            "label": "Wide36",
+            "delta": 0.0016557504778244396,
+            "upper": 0.004312648703234531,
+            "mean": 16.73416773181847,
+            "improved_checkpoints": 0
+          },
+          {
+            "policy": "deep_20",
+            "label": "Deep20",
+            "delta": 0.0011076294452086527,
+            "upper": 0.003981446011118321,
+            "mean": 16.73361961078586,
+            "improved_checkpoints": 0
+          },
+          {
+            "policy": "deep_36",
+            "label": "Deep36",
+            "delta": 0.0010000474121240055,
+            "upper": 0.004005796152972699,
+            "mean": 16.73351202875277,
+            "improved_checkpoints": 0
+          },
+          {
+            "policy": "adaptive_20",
+            "label": "Adaptive20 · primary",
+            "delta": 0.0011101801591055227,
+            "upper": 0.0036404167566334174,
+            "mean": 16.733622161499753,
+            "improved_checkpoints": 0
+          },
+          {
+            "policy": "adaptive_36",
+            "label": "Adaptive36",
+            "delta": 0.0007585216714547741,
+            "upper": 0.0029140647338217925,
+            "mean": 16.7332705030121,
+            "improved_checkpoints": 1
+          }
+        ],
+        "roots": 96,
+        "fixed_checkpoints": [
+          17,
+          43,
+          97
+        ],
+        "futures_per_root": 32,
+        "upper_quantile": 0.9916666666666667,
+        "practical_target": -0.001
+      },
+      "caption": "Confirmation objective differences from the fit-selected on_cost constant for all six routers, on 96 synthetic roots after averaging 32 common futures and three fixed checkpoints within root. Circles show candidate-minus-on_cost means; right caps show the saved adjusted one-sided upper endpoints at quantile 1-0.05/6. Adaptive20 is the development-selected primary. All point differences are unfavorable. The practical confirmation requirement is a primary mean below -0.001, together with the specified upper-bound and checkpoint-direction requirements against all constants and stages. Positive upper endpoints indicate failure to establish required superiority; they do not by themselves prove significant inferiority. The local adjustment does not establish a global simultaneous guarantee over the complete research history.",
+      "caption_instructions": "Do not draw a left confidence endpoint or call the line a two-sided interval. Retain objective units, the primary identity and the three-checkpoint dependence; no dollar-saving claim is supported.",
+      "sources": [
+        {
+          "source": "study/results/twin/confirmation.json",
+          "pointer": "/points/{wide_20,wide_36,deep_20,deep_36,adaptive_20,adaptive_36}/contrasts/on_cost",
+          "citation_id": "S-TWIN-CONF"
+        }
+      ],
+      "uncertainty": "One-sided upper endpoint at q=0.9916666666666667, from saved 4,000-draw root bootstrap.",
+      "scope": "Fixed checkpoints and p=5,c=0.01 ID simulator condition. Three checkpoints and 32 futures do not multiply independent N.",
+      "artifacts": [
+        {
+          "filename": "F08.png",
+          "bytes": 209183,
+          "sha256": "85d8412bbd317b02aeea662626aae37948309e844c15354c76a8ae006056d389"
+        },
+        {
+          "filename": "F08.pdf",
+          "bytes": 24470,
+          "sha256": "1c417be88f7df5ab4e120a7a6c7b08d844671d8fe17f36a8f685dac35a9e958e"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.5
+        ],
+        "png_pixels": [
+          2100,
+          1350
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 23,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    },
+    "F12": {
+      "title": "Two stored decisions with different outcomes",
+      "data": {
+        "preplan": {
+          "case_id": "PREPLAN_CONFIRM_R0_UNSAFE_553",
+          "root_seed": 2070776179,
+          "ordinary_margin_m": 3.222117846026722,
+          "learned_margin_m": -0.35674067132780585,
+          "ordinary_progress_m": 12.0,
+          "learned_progress_m": 24.0,
+          "score_m": -0.4344172905423358,
+          "cut_m": -0.47732388772426565
+        },
+        "twin": {
+          "case_id": "TWIN_CONFIRM_MEDIAN_BENEFICIAL_ROOT_84",
+          "seed_tuple": [
+            202611291605,
+            3,
+            84
+          ],
+          "checkpoints": [
+            17,
+            43,
+            97
+          ],
+          "deltas": [
+            0.00379524039489354,
+            -0.005988151509491502,
+            -0.01048299061212532
+          ],
+          "mean_delta": -0.004225300575574427,
+          "primary_Q": [
+            0,
+            0,
+            0
+          ],
+          "on_cost_Q": [
+            2,
+            1,
+            1
+          ]
+        }
+      },
+      "caption": "Left: PrePlan replica-0 root 553 (source seed 2070776179), the sole newly unsafe learned-policy case in that replica. The ordinary action has true margin +3.2221 m and 12 m progress; the selected faster action has margin -0.3567 m and 24 m progress. The learned score -0.4344 exceeds the frozen cut -0.4773 despite both being negative. Right: Twin confirmation root 84, seed tuple [202611291605,3,84]. The primary selects no-query at every checkpoint, with cost differences +0.003795,-0.005988,-0.010483 versus on_cost and mean -0.004225. Twin root 84 was selected after outcomes as the median of 27 beneficial roots; it does not overturn aggregate no-adoption. These are individual saved cases with no inferential intervals. No raw trajectory or seven-day history reconstruction is implied.",
+      "caption_instructions": "Keep independent panel units and case-selection rules. Do not render synthetic trajectories or invent scene details absent from the retained arrays. The Twin checkpoints are dependent versions of one root, not three independent successes.",
+      "sources": [
+        {
+          "source": "preparation/latest_saved_cases.json",
+          "pointer": "/cases/0",
+          "citation_id": "S-CASES"
+        },
+        {
+          "source": "preparation/latest_saved_cases.json",
+          "pointer": "/cases/1",
+          "citation_id": "S-CASES"
+        },
+        {
+          "source": "study/results/preplan/confirmation_0.npz",
+          "pointer": "truth[553,:]; ordinary[553]; learned[553]",
+          "citation_id": "S-CASES"
+        },
+        {
+          "source": "study/results/twin/confirmation_bank.npz",
+          "pointer": "loss[:,84,:,:]",
+          "citation_id": "S-CASES"
+        }
+      ],
+      "uncertainty": "No intervals; deterministic saved-case extraction with means checked against retained arrays.",
+      "scope": "One PrePlan failure and one post hoc Twin conditional success; no population estimate.",
+      "artifacts": [
+        {
+          "filename": "F12.png",
+          "bytes": 215003,
+          "sha256": "8c1df9289b1ff118c0c1edf1de1a9e46047089fc95048881146755efd1e46646"
+        },
+        {
+          "filename": "F12.pdf",
+          "bytes": 23519,
+          "sha256": "c9e3a1e9cb4c6cb6e24ef3ca657de09106feb85d904d8ccc9bc8798904c23cd6"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.7
+        ],
+        "png_pixels": [
+          2100,
+          1410
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 28,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    },
+    "F13": {
+      "title": "Execution measurements with separate scopes",
+      "data": {
+        "map": [
+          {
+            "policy": "original_fallback_eager",
+            "label": "Original eager",
+            "case_median_ms": 41.05429500123137,
+            "mean_direct_calls": 5.0,
+            "timing_replays": 120
+          },
+          {
+            "policy": "original_fallback_lazy",
+            "label": "Original lazy",
+            "case_median_ms": 13.108289000228979,
+            "mean_direct_calls": 1.25,
+            "timing_replays": 120
+          },
+          {
+            "policy": "repair_fallback_eager",
+            "label": "Repair eager",
+            "case_median_ms": 41.126135001832154,
+            "mean_direct_calls": 5.0,
+            "timing_replays": 120
+          },
+          {
+            "policy": "repair_fallback_lazy",
+            "label": "Repair lazy",
+            "case_median_ms": 29.750860503554577,
+            "mean_direct_calls": 2.5,
+            "timing_replays": 120
+          }
+        ],
+        "map_scope": {
+          "roots": "test roots0..9, all4 main conditions, 3 deterministic rotated-order repeats",
+          "implementations": [
+            "original_fallback_eager",
+            "original_fallback_lazy",
+            "repair_fallback_eager",
+            "repair_fallback_lazy",
+            "confidence_repair_lazy",
+            "v09_fullbank",
+            "learned_switch_if_fitted"
+          ],
+          "contract": "Input observed grayscale/probability frames plus already supplied reference; include observed pair preparation, seven cheap grayscale cost calculations when applicable, required model evaluation, and selector. Exclude data generation/I/O and external supplied-reference acquisition. Report end-to-end wall medians, p90, matched ratios, direct-model call counts, cold/warm scope and exact saved-mask replay. Cost is a local CPU1 diagnostic, not isolated production throughput.",
+          "early_exit": "Only skip direct-model scoring when existing fallback or fixed confidence rule already selects current expert. No expensive model for rejected warp candidates. Full-bank invariant feature control remains unchanged."
+        },
+        "twin": [
+          {
+            "policy": "teacher",
+            "label": "Teacher",
+            "median_ms": 18.157980000069074,
+            "runs": 144
+          },
+          {
+            "policy": "bounded",
+            "label": "Leaf bound",
+            "median_ms": 55.946436500107666,
+            "runs": 144
+          }
+        ],
+        "twin_early_stops": 0,
+        "twin_saved_tree_rows": 0.0,
+        "twin_certified_stops_after_evaluation": 14
+      },
+      "caption": "Left: MAPSCALE v0.10 medians across the saved 120 timing cases per implementation, using 10 test roots, four conditions, and three rotated-order repeats. These are case medians, not medians after averaging within root. Observed feature preparation, matching, required model execution and selection are included; data generation, file I/O and external reference acquisition are excluded. Original lazy is faster than repair lazy, so comparison with original eager alone would overstate the repair's efficiency. Right: a separate Twin v0.13 reachable-leaf-bound audit, with 144 comparisons on four roots. Median runtime rises from 18.158 to 55.946 ms with zero early stops that save tree evaluation and zero mean saved tree rows. Fourteen certified stop outcomes do not mean fourteen early computational exits. Both panels are descriptive shared-host CPU measurements, with different workloads and no plotted uncertainty interval or cross-project speedup.",
+      "caption_instructions": "Never combine these panels into a pooled speedup. Keep case-median wording for MAP and zero tree-saving exits for Twin. Do not substitute the different median-of-root-means summary or the original microsecond controller-kernel timing.",
+      "sources": [
+        {
+          "source": "WorldMechanics_v10_Experiments_2026-11-24.zip::project_methods_v10/mapscale/cost_results.json",
+          "pointer": "/summary/{original_fallback_eager,original_fallback_lazy,repair_fallback_eager,repair_fallback_lazy}",
+          "citation_id": "S-V10-MAP"
+        },
+        {
+          "source": "WorldMechanics_v10_Experiments_2026-11-24.zip::project_methods_v10/mapscale/cost_results.json",
+          "pointer": "/scope",
+          "citation_id": "S-V10-MAP"
+        },
+        {
+          "source": "WorldMechanics_v13_Experiments_2026-11-27.zip::project_methods_v13/twinresolve/results/compute_only_results.json",
+          "pointer": "/methods; /early_stops_with_tree_saving; /mean_tree_rows_saved; /certified_stops",
+          "citation_id": "S-V13-TWIN"
+        }
+      ],
+      "uncertainty": "Descriptive saved medians only; no interval and no new timing.",
+      "scope": "MAP v10 observed-input pipeline versus a separately scoped Twin v13 stopping audit.",
+      "artifacts": [
+        {
+          "filename": "F13.png",
+          "bytes": 212531,
+          "sha256": "4ddee4a52e7e05023c192db04db9dfd360716c3104be65a91b5aa69d22180602"
+        },
+        {
+          "filename": "F13.pdf",
+          "bytes": 22314,
+          "sha256": "5c29bec169c59381d6c14bb93a192a540739ce16dd0a11c05b804daf330fe2d3"
+        }
+      ],
+      "rendering": {
+        "size_inches": [
+          7.0,
+          4.5
+        ],
+        "png_pixels": [
+          2100,
+          1350
+        ],
+        "png_dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_vector": true,
+        "layout_check": {
+          "minimum_font_pt": 9.0,
+          "text_objects_checked": 26,
+          "clipped_text": [],
+          "text_overlap_warnings": [],
+          "method": "Agg renderer text geometry only; output images were not opened or visually previewed."
+        }
+      }
+    }
+  },
+  "source_numeric_checks": [
+    {
+      "id": "saved_cases_match_frozen_arrays",
+      "pass": true,
+      "new_experiment": false
+    },
+    {
+      "id": "native_contrast_and_endpoint_order",
+      "pass": true
+    },
+    {
+      "id": "output_response_contrast_and_paired_event_reconciliation",
+      "pass": true
+    },
+    {
+      "id": "map_within_cohort_pairing_and_gate_states",
+      "pass": true
+    },
+    {
+      "id": "preplan_opportunity_hierarchy_and_change_decomposition",
+      "pass": true
+    },
+    {
+      "id": "twin_six_differences_and_one_sided_endpoint_order",
+      "pass": true
+    },
+    {
+      "id": "runtime_scope_and_zero_computation_saving",
+      "pass": true
+    }
+  ],
+  "generation_boundary": "No fitting, simulation, bootstrap or new timing; source extraction and arithmetic only.",
+  "render_input_mode": "Frozen source files, pinned byte hashes, saved cases and exact archive members.",
+  "runtime": {
+    "python": "3.12.14",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "backend": "Agg"
+  },
+  "builder": {
+    "filename": "build_figures.py",
+    "sha256": "489524e8640329673f50931bb4909f6dccc58650d9a6dd54342e8816c95315ca"
+  },
+  "validation": {
+    "status": "PASS",
+    "figures": {
+      "F04": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1320
+        ],
+        "min_font_pt": 9.0
+      },
+      "F05": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1380
+        ],
+        "min_font_pt": 9.0
+      },
+      "F06": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1440
+        ],
+        "min_font_pt": 9.0
+      },
+      "F07": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1440
+        ],
+        "min_font_pt": 9.0
+      },
+      "F08": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1350
+        ],
+        "min_font_pt": 9.0
+      },
+      "F12": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1410
+        ],
+        "min_font_pt": 9.0
+      },
+      "F13": {
+        "source_numeric": "PASS",
+        "layout": "PASS",
+        "png_pixels": [
+          2100,
+          1350
+        ],
+        "min_font_pt": 9.0
+      }
+    },
+    "new_experiment": false,
+    "numeric_policy": "Retained source values, exact unit conversion, paired subtraction and saved-case means only."
+  }
+}

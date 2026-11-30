@@ -1,0 +1,500 @@
+{
+  "method": "read-only saved estimator metadata; no fit or predict calls",
+  "models": [
+    {
+      "model": "preplan_0",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 339,
+      "params": {
+        "loss": "quantile",
+        "learning_rate": 0.1,
+        "max_iter": 100,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 18,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": 0.07,
+        "random_state": 291600
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/preplan/model0.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/model0.joblib",
+        "sha256": "1dd6da52f28bc2ca37a79e8b29b7cda938b8498a275275f76779a6d70e266ff7",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py"
+    },
+    {
+      "model": "preplan_1",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 339,
+      "params": {
+        "loss": "quantile",
+        "learning_rate": 0.1,
+        "max_iter": 100,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 18,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": 0.07,
+        "random_state": 291601
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/preplan/model1.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/model1.joblib",
+        "sha256": "b947397a54a6d7f1a4c4dac09363d5b38773702a46f19362e38167c34dd82453",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py"
+    },
+    {
+      "model": "preplan_2",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 339,
+      "params": {
+        "loss": "quantile",
+        "learning_rate": 0.1,
+        "max_iter": 100,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 18,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": 0.07,
+        "random_state": 291602
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/preplan/model2.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/model2.joblib",
+        "sha256": "78be110fc164f56aa27cb0dafb1f1c0b8ed5facd8edc7e6a6fee2bbb3f67d292",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py"
+    },
+    {
+      "model": "native_guard",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 78,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.1,
+        "max_iter": 70,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 22,
+        "l2_regularization": 2,
+        "early_stopping": false,
+        "quantile": null,
+        "random_state": 291603
+      },
+      "n_iter": 70,
+      "artifact": {
+        "path": "study/results/native/model.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/model.joblib",
+        "sha256": "277e075ade09e9a0423d3dbdf77837f7176a5b47e4e662f01082fc9cecb25f0d",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py"
+    },
+    {
+      "model": "map_raw_pair",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 78,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.1,
+        "max_iter": 75,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 24,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": null,
+        "random_state": 291602
+      },
+      "n_iter": 75,
+      "artifact": {
+        "path": "study/results/mapscale/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/models.joblib",
+        "sha256": "eefbc3aaab42bc64acbbaee2dd308f399f18076258513a2fc74b41faa77aea02",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py"
+    },
+    {
+      "model": "map_extra_0",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 78,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.1,
+        "max_iter": 75,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 24,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": null,
+        "random_state": 291602
+      },
+      "n_iter": 75,
+      "artifact": {
+        "path": "study/results/mapscale/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/models.joblib",
+        "sha256": "eefbc3aaab42bc64acbbaee2dd308f399f18076258513a2fc74b41faa77aea02",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py"
+    },
+    {
+      "model": "map_extra_56",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 78,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.1,
+        "max_iter": 75,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 24,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": null,
+        "random_state": 291602
+      },
+      "n_iter": 75,
+      "artifact": {
+        "path": "study/results/mapscale/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/models.joblib",
+        "sha256": "eefbc3aaab42bc64acbbaee2dd308f399f18076258513a2fc74b41faa77aea02",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py"
+    },
+    {
+      "model": "map_extra_39",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 78,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.1,
+        "max_iter": 75,
+        "max_leaf_nodes": 9,
+        "min_samples_leaf": 24,
+        "l2_regularization": 2,
+        "early_stopping": "auto",
+        "quantile": null,
+        "random_state": 291602
+      },
+      "n_iter": 75,
+      "artifact": {
+        "path": "study/results/mapscale/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/models.joblib",
+        "sha256": "eefbc3aaab42bc64acbbaee2dd308f399f18076258513a2fc74b41faa77aea02",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py"
+    },
+    {
+      "model": "output_natural_benefit",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.05,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 50,
+        "l2_regularization": 2,
+        "early_stopping": false,
+        "quantile": null,
+        "random_state": 271540
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_natural_margin_q10",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "params": {
+        "loss": "quantile",
+        "learning_rate": 0.05,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 50,
+        "l2_regularization": 2,
+        "early_stopping": false,
+        "quantile": 0.1,
+        "random_state": 271541
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_natural_harm",
+      "class": "HistGradientBoostingClassifier",
+      "n_features_in": 16,
+      "params": {
+        "loss": "log_loss",
+        "learning_rate": 0.1,
+        "max_iter": 80,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 45,
+        "l2_regularization": 4,
+        "early_stopping": false,
+        "random_state": 291641
+      },
+      "n_iter": 80,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_natural_avoid",
+      "class": "HistGradientBoostingClassifier",
+      "n_features_in": 16,
+      "params": {
+        "loss": "log_loss",
+        "learning_rate": 0.1,
+        "max_iter": 80,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 45,
+        "l2_regularization": 4,
+        "early_stopping": false,
+        "random_state": 291641
+      },
+      "n_iter": 80,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_enriched_benefit",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "params": {
+        "loss": "squared_error",
+        "learning_rate": 0.05,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 50,
+        "l2_regularization": 2,
+        "early_stopping": false,
+        "quantile": null,
+        "random_state": 271540
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_enriched_margin_q10",
+      "class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "params": {
+        "loss": "quantile",
+        "learning_rate": 0.05,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 50,
+        "l2_regularization": 2,
+        "early_stopping": false,
+        "quantile": 0.1,
+        "random_state": 271541
+      },
+      "n_iter": 100,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_enriched_harm",
+      "class": "HistGradientBoostingClassifier",
+      "n_features_in": 16,
+      "params": {
+        "loss": "log_loss",
+        "learning_rate": 0.1,
+        "max_iter": 80,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 45,
+        "l2_regularization": 4,
+        "early_stopping": false,
+        "random_state": 291641
+      },
+      "n_iter": 80,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "output_enriched_avoid",
+      "class": "HistGradientBoostingClassifier",
+      "n_features_in": 16,
+      "params": {
+        "loss": "log_loss",
+        "learning_rate": 0.1,
+        "max_iter": 80,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 45,
+        "l2_regularization": 4,
+        "early_stopping": false,
+        "random_state": 291641
+      },
+      "n_iter": 80,
+      "artifact": {
+        "path": "study/results/output/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/models.joblib",
+        "sha256": "b96c2a4a6bd674f052de5810f81111cfea5747fba3fee6a472c46c2f8259800a",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py"
+    },
+    {
+      "model": "twin_wide_20",
+      "class": "Ridge",
+      "n_features_in": 84,
+      "params": {
+        "max_iter": null,
+        "random_state": null,
+        "alpha": 10.0,
+        "fit_intercept": false
+      },
+      "n_iter": null,
+      "artifact": {
+        "path": "study/results/twin/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/models.joblib",
+        "sha256": "b27140d2e357de325c383d3639fe2b4c7891523ea40999488adf155173834303",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py"
+    },
+    {
+      "model": "twin_wide_36",
+      "class": "Ridge",
+      "n_features_in": 148,
+      "params": {
+        "max_iter": null,
+        "random_state": null,
+        "alpha": 10.0,
+        "fit_intercept": false
+      },
+      "n_iter": null,
+      "artifact": {
+        "path": "study/results/twin/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/models.joblib",
+        "sha256": "b27140d2e357de325c383d3639fe2b4c7891523ea40999488adf155173834303",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py"
+    },
+    {
+      "model": "twin_deep_20",
+      "class": "Ridge",
+      "n_features_in": 84,
+      "params": {
+        "max_iter": null,
+        "random_state": null,
+        "alpha": 10.0,
+        "fit_intercept": false
+      },
+      "n_iter": null,
+      "artifact": {
+        "path": "study/results/twin/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/models.joblib",
+        "sha256": "b27140d2e357de325c383d3639fe2b4c7891523ea40999488adf155173834303",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py"
+    },
+    {
+      "model": "twin_deep_36",
+      "class": "Ridge",
+      "n_features_in": 148,
+      "params": {
+        "max_iter": null,
+        "random_state": null,
+        "alpha": 10.0,
+        "fit_intercept": false
+      },
+      "n_iter": null,
+      "artifact": {
+        "path": "study/results/twin/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/models.joblib",
+        "sha256": "b27140d2e357de325c383d3639fe2b4c7891523ea40999488adf155173834303",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py"
+    },
+    {
+      "model": "twin_adaptive_20",
+      "class": "Ridge",
+      "n_features_in": 84,
+      "params": {
+        "max_iter": null,
+        "random_state": null,
+        "alpha": 10.0,
+        "fit_intercept": false
+      },
+      "n_iter": null,
+      "artifact": {
+        "path": "study/results/twin/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/models.joblib",
+        "sha256": "b27140d2e357de325c383d3639fe2b4c7891523ea40999488adf155173834303",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py"
+    },
+    {
+      "model": "twin_adaptive_36",
+      "class": "Ridge",
+      "n_features_in": 148,
+      "params": {
+        "max_iter": null,
+        "random_state": null,
+        "alpha": 10.0,
+        "fit_intercept": false
+      },
+      "n_iter": null,
+      "artifact": {
+        "path": "study/results/twin/models.joblib",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/models.joblib",
+        "sha256": "b27140d2e357de325c383d3639fe2b4c7891523ea40999488adf155173834303",
+        "matches_frozen_commit": true
+      },
+      "implementation_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py"
+    }
+  ],
+  "evidence_commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7"
+}

@@ -1,5 +1,7 @@
 # Results and evidence scope
 
+[Samples](#samples-and-analysis-units) · [PrePlan](#preplan-riskfm) · [MAPSCALE](#mapscale) · [Native interventions](#physical-causal-interpretability-native-interventions) · [Output correction](#physical-causal-interpretability-output-correction) · [TwinResolve](#twinresolve) · [Research directions](#research-directions)
+
 ## Decision
 
 WorldMechanics v0.16 tested five primary candidates across four research projects. None met all criteria for replacing its baseline. The separate MAPSCALE follow-up also failed its complete replacement criteria. Positive average effects are retained alongside the controls, uncertainty estimates, and conditions that prevented promotion.

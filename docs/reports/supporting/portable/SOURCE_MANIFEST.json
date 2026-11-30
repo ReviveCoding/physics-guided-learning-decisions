@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "repository": "ReviveCoding/WorldMechanics",
+  "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "tag": "v0.16.0",
+  "bundle_path": "source/WorldMechanics-v0.16.0.bundle",
+  "files": [
+    {
+      "path": "source/WorldMechanics-v0.16.0.bundle",
+      "size_bytes": 17471687,
+      "sha256": "beb1053fdca34095a1f91a45254692a5468f056ef191857950c08427a32c0a80"
+    },
+    {
+      "path": "source/WorldMechanics-v0.16.0.zip",
+      "size_bytes": 17597694,
+      "sha256": "e52f2803da1a12ac3c8b38417344b240f5cc533bf57c59a947e23c2eddfc2fea"
+    }
+  ]
+}

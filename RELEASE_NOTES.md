@@ -1,3 +1,35 @@
+# WorldMechanics v0.16.1
+
+Documentation and reproducibility release dated 30 November 2026.
+
+## What this release adds
+
+1. An English comprehensive technical report connecting the four original projects with their versioned methods, experiments, results and implementation evidence.
+2. An English resume brief containing two representative statements, 18 additional contribution options, per-statement Keywords and 54 applied skills in nine categories.
+3. Publication-ready PDF, Word and Markdown editions, scientific figures, supporting evidence references and a complete report-file SHA-256 manifest.
+4. Recovery guidance aligned with the verified portable package, including its original archives, pinned Linux runtime and offline dependency wheels.
+5. Automated checks for the report files and their local links alongside the existing saved-data research audit.
+
+## Research checkpoint
+
+The experimental code, protocols, fitted estimators and recorded arrays retain their v0.16.0 identities. The five primary branch decisions and separate MAPSCALE follow-up remain documented in [RESULTS.md](docs/RESULTS.md). This patch adds documentation and distribution tooling to that checkpoint.
+
+## Read and verify
+
+Start with the [comprehensive technical report](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf), [resume brief](docs/reports/WorldMechanics_Resume_Brief_EN.pdf), [reproducibility guide](docs/REPRODUCIBILITY.md) or [portable recovery guide](docs/PORTABILITY.md).
+
+```bash
+python -m pip install -r requirements-ci.txt
+python tools/verify_evidence.py --study-dir study --report build/verification.json
+python tools/verify_publication.py --repo-dir . --report build/publication.json
+```
+
+GitHub Actions executes both verification commands on the checked-out commit. The evidence verifier validates 506 study files and reruns the 223-check saved-data audit. The publication verifier checks report-file integrity, required document formats and local document links. Release assets include the source snapshot, reports, verification receipts and SHA-256 checksums.
+
+The original research archives and portable runtime are distributed separately from the repository. See the recovery guide for their filenames, integrity checks and execution requirements.
+
+## Previous release
+
 # WorldMechanics v0.16.0
 
 Research checkpoint dated 30 November 2026, covering experiments recorded on 29 November 2026.

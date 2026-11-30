@@ -1,6 +1,10 @@
 # WorldMechanics
 
+[Technical report](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf) · [Resume brief](docs/reports/WorldMechanics_Resume_Brief_EN.pdf) · [Results](docs/RESULTS.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Recovery guide](docs/PORTABILITY.md) · [Releases](https://github.com/ReviveCoding/WorldMechanics/releases) · [CI runs](https://github.com/ReviveCoding/WorldMechanics/actions/workflows/ci.yml)
+
 WorldMechanics investigates how physical structure, causal interventions, and uncertainty estimates can improve predictions and decisions. It connects four research projects through explicit failure analysis, strong fixed controls, separate development and confirmation data, and executable checks of recorded evidence.
+
+Release v0.16.1 adds an English comprehensive technical report, a resume brief, source-linked report materials and current recovery guidance to the v0.16.0 research checkpoint. The reports connect the original projects, versioned experiments, implemented methods and measured results.
 
 The v0.16.0 research checkpoint contains five primary experimental branches and a separate MAPSCALE follow-up. None of the five primary candidates met every criterion for replacing its baseline. The release preserves the improvements, failed criteria, fitted models, evaluation arrays, protocols, and reproducibility records needed to inspect that conclusion. The follow-up also did not qualify for replacement. See [results](docs/RESULTS.md) and the [release notes](RELEASE_NOTES.md).
 
@@ -28,21 +32,31 @@ The project history includes research using field and public datasets. The addit
 
 Lower error and cost are better. MAPSCALE differences above are percentage points, not relative percentage changes. The MAPSCALE follow-up recovered raw performance in all four OOD views but still failed the legacy and full19 requirements. Complete denominators, controls, intervals, and evidence paths appear in [RESULTS.md](docs/RESULTS.md).
 
+## Reports
+
+| Document | Formats | Purpose |
+|---|---|---|
+| Comprehensive technical report | [PDF](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.pdf), [Word](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.docx), [Markdown](docs/reports/WorldMechanics_Comprehensive_Technical_Report_EN.md) | Problem definition, methods, implementation, experimental results, evidence scope and reproducibility. |
+| Resume brief | [PDF](docs/reports/WorldMechanics_Resume_Brief_EN.pdf), [Word](docs/reports/WorldMechanics_Resume_Brief_EN.docx), [Markdown](docs/reports/WorldMechanics_Resume_Brief_EN.md) | Representative contribution statements, alternative resume bullets, Keywords and applied technical skills. |
+
 ## Inspect the recorded evidence
 
-From the repository root, verify the study files with Python 3.11 or later:
+The commands below use Bash on Linux or WSL2, from the repository root. For transferring the original archives and setting up another computer, see [PORTABILITY.md](docs/PORTABILITY.md).
+
+Verify the study files with Python 3.11 or later:
 
 ```bash
-python study/code/verify_bundle.py
+python3 study/code/verify_bundle.py
 ```
 
 To run the release verification with Python 3.12, install the lightweight verification dependencies. The verifier checks manifest coverage, reads the structured evidence, and reruns the 223-check audit on a temporary copy.
 
 ```bash
-python -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-ci.txt
 python tools/verify_evidence.py --study-dir study --report build/verification.json
+python tools/verify_publication.py --repo-dir . --report build/publication.json
 ```
 
 This validation preserves the packaged study. It does not retrain models or regenerate simulated histories. Full regeneration additionally requires 15 original dependency archives and a compatible Linux environment. See [CI.md](docs/CI.md) for the precise verification scope and [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for full regeneration commands and limits.
@@ -68,8 +82,10 @@ These are receipts from the recorded study. A release CI run verifies the checks
 | `study/history/` | Earlier design and result documents from v0.01 through v0.15 |
 | `study/INPUT_SHA256.json` | Expected hashes for inherited dependencies |
 | `study/CONTENTS_SHA256.json` | File manifest for the packaged study |
+| `docs/reports/` | English reports, figures, source-linked supporting material and publication checksums |
 | `docs/RESULTS.md` | Quantitative results, failed criteria, limitations, and research directions |
 | `docs/REPRODUCIBILITY.md` | Saved-data validation and full experiment regeneration |
+| `docs/PORTABILITY.md` | Transfer verification, offline repository recovery, and setup on another computer |
 | `docs/PROVENANCE.md` | Source archive identity and the distinction between study receipts and release validation |
 | `tools/verify_evidence.py`, `docs/CI.md` | Current release verification command and its scope |
 

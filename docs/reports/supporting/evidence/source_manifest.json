@@ -1,0 +1,165 @@
+{
+  "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "sources": [
+    {
+      "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "absolute_path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "bytes": 938,
+      "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/PROTOCOL.md",
+      "absolute_path": "study/PROTOCOL.md",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+      "bytes": 5110,
+      "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/audit.py",
+      "absolute_path": "study/code/audit.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/audit.py",
+      "bytes": 10464,
+      "sha256": "a8b033668fa0fa208c68e78fb9dee83fdbbbc0d4ade6fda950e88c5075022fda",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/map_guard.py",
+      "absolute_path": "study/code/map_guard.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+      "bytes": 1915,
+      "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/mapscale.py",
+      "absolute_path": "study/code/mapscale.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+      "bytes": 6283,
+      "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/native.py",
+      "absolute_path": "study/code/native.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+      "bytes": 3903,
+      "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/output.py",
+      "absolute_path": "study/code/output.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+      "bytes": 5921,
+      "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/preplan.py",
+      "absolute_path": "study/code/preplan.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+      "bytes": 3740,
+      "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/twin.py",
+      "absolute_path": "study/code/twin.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+      "bytes": 5658,
+      "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/code/wm_common.py",
+      "absolute_path": "study/code/wm_common.py",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/wm_common.py",
+      "bytes": 1587,
+      "sha256": "135327c71c347033c9c446dbaf8bee74315b3f8eff06e00ef922e3c718f00ee5",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/diagnostics.json",
+      "absolute_path": "study/results/diagnostics.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+      "bytes": 3644,
+      "sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/map_guard/results.json",
+      "absolute_path": "study/results/map_guard/results.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+      "bytes": 24856,
+      "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/mapscale/results.json",
+      "absolute_path": "study/results/mapscale/results.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+      "bytes": 24707,
+      "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/native/results.json",
+      "absolute_path": "study/results/native/results.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+      "bytes": 8627,
+      "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/output/calibration.json",
+      "absolute_path": "study/results/output/calibration.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/calibration.json",
+      "bytes": 3326,
+      "sha256": "463cccddd936691284c954f3eb965370282f9ff26425e0c71755c2a57e0042f3",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/output/confirmation.json",
+      "absolute_path": "study/results/output/confirmation.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+      "bytes": 9142,
+      "sha256": "485a4c2d4d088e8ac4ea0f6663ce044da0a275c58902b0696bcf6883240d87f1",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/preplan/rep0.json",
+      "absolute_path": "study/results/preplan/rep0.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+      "bytes": 7292,
+      "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/preplan/rep1.json",
+      "absolute_path": "study/results/preplan/rep1.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+      "bytes": 7192,
+      "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/preplan/rep2.json",
+      "absolute_path": "study/results/preplan/rep2.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+      "bytes": 7252,
+      "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
+      "matches_frozen_commit": true
+    },
+    {
+      "path": "study/results/twin/confirmation.json",
+      "absolute_path": "study/results/twin/confirmation.json",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+      "bytes": 11691,
+      "sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
+      "matches_frozen_commit": true
+    }
+  ]
+}

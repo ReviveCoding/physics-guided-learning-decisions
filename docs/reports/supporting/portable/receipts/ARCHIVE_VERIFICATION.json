@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "operation": "archive_verification",
+  "started_utc": "2026-11-30T18:07:18.064499+00:00",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python": "3.12.14 (main, Sep 29 2026, 15:01:18) [Clang 22.1.3 ]",
+  "root": "payload",
+  "required_original_count": 16,
+  "required_dependency_count": 15,
+  "items": [
+    {
+      "name": "WorldMechanics_v08_Experiments_2026-11-24.zip",
+      "role": "required_dependency",
+      "expected_bytes": 179183580,
+      "expected_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+      "status": "passed",
+      "actual_bytes": 179183580,
+      "actual_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+      "zip_crc_passed": true,
+      "zip_members": 599,
+      "uncompressed_bytes": 189852132
+    },
+    {
+      "name": "WorldMechanics_v08_Frozen_References_2026-11-24.zip",
+      "role": "required_dependency",
+      "expected_bytes": 409114984,
+      "expected_sha256": "37728ab7ff647b792007705560f650b1ccf3dd35aaa3e1864c56ddccf38bedc6",
+      "status": "passed",
+      "actual_bytes": 409114984,
+      "actual_sha256": "37728ab7ff647b792007705560f650b1ccf3dd35aaa3e1864c56ddccf38bedc6",
+      "zip_crc_passed": true,
+      "zip_members": 853,
+      "uncompressed_bytes": 479659750
+    },
+    {
+      "name": "WorldMechanics_v09_Experiments_2026-11-24.zip",
+      "role": "required_dependency",
+      "expected_bytes": 160648046,
+      "expected_sha256": "f8cd241a5541935987267ee09a5ff4966a978f56fc3f6eb7f086d47a4d6a9341",
+      "status": "passed",
+      "actual_bytes": 160648046,
+      "actual_sha256": "f8cd241a5541935987267ee09a5ff4966a978f56fc3f6eb7f086d47a4d6a9341",
+      "zip_crc_passed": true,
+      "zip_members": 571,
+      "uncompressed_bytes": 176954040
+    },
+    {
+      "name": "WorldMechanics_v10_Experiments_2026-11-24.zip",
+      "role": "required_dependency",
+      "expected_bytes": 344455763,
+      "expected_sha256": "6423596ea49a2596891857a4e2b00e8b4dfc9b40403cd35db675f96b51e9a750",
+      "status": "passed",
+      "actual_bytes": 344455763,
+      "actual_sha256": "6423596ea49a2596891857a4e2b00e8b4dfc9b40403cd35db675f96b51e9a750",
+      "zip_crc_passed": true,
+      "zip_members": 1983,
+      "uncompressed_bytes": 351937910
+    },
+    {
+      "name": "WorldMechanics_v10_MAPSCALE_RawData_2026-11-24.zip",
+      "role": "required_dependency",
+      "expected_bytes": 357074143,
+      "expected_sha256": "c1131b8d4209a7b584ba9b1201ca273e922a44b581856c6be215097cae4744d9",
+      "status": "passed",
+      "actual_bytes": 357074143,
+      "actual_sha256": "c1131b8d4209a7b584ba9b1201ca273e922a44b581856c6be215097cae4744d9",
+      "zip_crc_passed": true,
+      "zip_members": 220,
+      "uncompressed_bytes": 357034961
+    },
+    {
+      "name": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+      "role": "required_dependency",
+      "expected_bytes": 130890701,
+      "expected_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+      "status": "passed",
+      "actual_bytes": 130890701,
+      "actual_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+      "zip_crc_passed": true,
+      "zip_members": 688,
+      "uncompressed_bytes": 140935656
+    },
+    {
+      "name": "WorldMechanics_v11_MAPSCALE_Training_Data_2026-11-26.zip",
+      "role": "required_dependency",
+      "expected_bytes": 427720256,
+      "expected_sha256": "86dafb21ec5b08527aa2d43f041658f75e9f6498c98664d69e329ff5036496ee",
+      "status": "passed",
+      "actual_bytes": 427720256,
+      "actual_sha256": "86dafb21ec5b08527aa2d43f041658f75e9f6498c98664d69e329ff5036496ee",
+      "zip_crc_passed": true,
+      "zip_members": 180,
+      "uncompressed_bytes": 427686994
+    },
+    {
+      "name": "WorldMechanics_v11_MAPSCALE_Confirmation_Data_2026-11-26.zip",
+      "role": "required_dependency",
+      "expected_bytes": 319078301,
+      "expected_sha256": "7a51b3dac2c692dccf9e2a1df53dc1d2a9ab7c35daf09dc39d1cb43eff857ea6",
+      "status": "passed",
+      "actual_bytes": 319078301,
+      "actual_sha256": "7a51b3dac2c692dccf9e2a1df53dc1d2a9ab7c35daf09dc39d1cb43eff857ea6",
+      "zip_crc_passed": true,
+      "zip_members": 100,
+      "uncompressed_bytes": 319059079
+    },
+    {
+      "name": "WorldMechanics_v12_MAPSCALE_TwinResolve_and_QA.zip",
+      "role": "required_dependency",
+      "expected_bytes": 18783769,
+      "expected_sha256": "5848011ff4d9d34cfc4b1259139b2895b5230378fcd9bb599fa200760c712dfb",
+      "status": "passed",
+      "actual_bytes": 18783769,
+      "actual_sha256": "5848011ff4d9d34cfc4b1259139b2895b5230378fcd9bb599fa200760c712dfb",
+      "zip_crc_passed": true,
+      "zip_members": 368,
+      "uncompressed_bytes": 38114402
+    },
+    {
+      "name": "WorldMechanics_v12_PhysicalCausal.zip",
+      "role": "required_dependency",
+      "expected_bytes": 15157618,
+      "expected_sha256": "969b9ac4eb1e35c8ef9f0812fee34e33a1432a4a771b65ac63ec31bb125b7ec5",
+      "status": "passed",
+      "actual_bytes": 15157618,
+      "actual_sha256": "969b9ac4eb1e35c8ef9f0812fee34e33a1432a4a771b65ac63ec31bb125b7ec5",
+      "zip_crc_passed": true,
+      "zip_members": 46,
+      "uncompressed_bytes": 15541494
+    },
+    {
+      "name": "WorldMechanics_v12_PrePlan.zip",
+      "role": "required_dependency",
+      "expected_bytes": 89151265,
+      "expected_sha256": "412e18b9e67015b4da726fbd7e77c409f40af084e43197c17424919adf49f1d4",
+      "status": "passed",
+      "actual_bytes": 89151265,
+      "actual_sha256": "412e18b9e67015b4da726fbd7e77c409f40af084e43197c17424919adf49f1d4",
+      "zip_crc_passed": true,
+      "zip_members": 70,
+      "uncompressed_bytes": 92496420
+    },
+    {
+      "name": "WorldMechanics_v13_Experiments_2026-11-27.zip",
+      "role": "required_dependency",
+      "expected_bytes": 323120359,
+      "expected_sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
+      "status": "passed",
+      "actual_bytes": 323120359,
+      "actual_sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
+      "zip_crc_passed": true,
+      "zip_members": 1193,
+      "uncompressed_bytes": 413344864
+    },
+    {
+      "name": "WorldMechanics_v14_Core_Experiments_2026-11-27.zip",
+      "role": "required_dependency",
+      "expected_bytes": 184294387,
+      "expected_sha256": "01ff58d379c0be4db24a51358656bca1cf9a3bd6602e77bfc15470d811546fbd",
+      "status": "passed",
+      "actual_bytes": 184294387,
+      "actual_sha256": "01ff58d379c0be4db24a51358656bca1cf9a3bd6602e77bfc15470d811546fbd",
+      "zip_crc_passed": true,
+      "zip_members": 994,
+      "uncompressed_bytes": 253662669
+    },
+    {
+      "name": "WorldMechanics_v14_PrePlan_Experiments_2026-11-27.zip",
+      "role": "required_dependency",
+      "expected_bytes": 325896705,
+      "expected_sha256": "79ac45bc9930a934e40a7f73e2ca23d0ce4ef4a9112e9c5689a9fd604de37c9e",
+      "status": "passed",
+      "actual_bytes": 325896705,
+      "actual_sha256": "79ac45bc9930a934e40a7f73e2ca23d0ce4ef4a9112e9c5689a9fd604de37c9e",
+      "zip_crc_passed": true,
+      "zip_members": 74,
+      "uncompressed_bytes": 329302823
+    },
+    {
+      "name": "WorldMechanics_v15_Experiments_2026-11-27.zip",
+      "role": "required_dependency",
+      "expected_bytes": 21527417,
+      "expected_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+      "status": "passed",
+      "actual_bytes": 21527417,
+      "actual_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+      "zip_crc_passed": true,
+      "zip_members": 164,
+      "uncompressed_bytes": 31939358
+    },
+    {
+      "name": "WorldMechanics_v016_Experiments_and_Evidence.zip",
+      "role": "latest_study_original",
+      "expected_bytes": 17525643,
+      "expected_sha256": "fa737831e43c116c06ceff6c97a59a988b44be6e932c029ccbdf2b1a1d7fa224",
+      "status": "passed",
+      "actual_bytes": 17525643,
+      "actual_sha256": "fa737831e43c116c06ceff6c97a59a988b44be6e932c029ccbdf2b1a1d7fa224",
+      "zip_crc_passed": true,
+      "zip_members": 507,
+      "uncompressed_bytes": 19264296
+    }
+  ],
+  "source_files": [
+    {
+      "path": "source/WorldMechanics-v0.16.0.bundle",
+      "sha256": "beb1053fdca34095a1f91a45254692a5468f056ef191857950c08427a32c0a80",
+      "status": "passed"
+    },
+    {
+      "path": "source/WorldMechanics-v0.16.0.zip",
+      "sha256": "e52f2803da1a12ac3c8b38417344b240f5cc533bf57c59a947e23c2eddfc2fea",
+      "status": "passed"
+    }
+  ],
+  "verified_count": 16,
+  "verified_total_bytes": 3323622937,
+  "status": "passed",
+  "finished_utc": "2026-11-30T18:07:32.432911+00:00",
+  "source_member_sha256_file": "ARCHIVE_VERIFICATION_MEMBER_SHA256.json",
+  "source_member_sha256_count": 8610
+}

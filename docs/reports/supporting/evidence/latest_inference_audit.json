@@ -1,0 +1,1030 @@
+{
+  "schema_version": "1.0",
+  "evidence_commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "independent_unit": "Generator root within the stated branch/role. Repeated commands, worlds, views, fixed checkpoints and futures are clustered.",
+  "workload_only": {
+    "new_roots_all_branches": 44368,
+    "confirmation_roots_all_branches": 13376,
+    "warning": "Workload accounting only, not a pooled hypothesis N.",
+    "components_new": {
+      "preplan": 23040,
+      "mapscale": 160,
+      "map_followup": 128,
+      "native": 1088,
+      "output": 19600,
+      "twin": 352
+    }
+  },
+  "uncertainty": [
+    {
+      "branch": "preplan",
+      "estimand": "Mean progress difference, candidate−comparator, m/root",
+      "unit": "root within one replica",
+      "confirmation_n": 1536,
+      "draws": 4000,
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "seed": 2916,
+      "family": "No multiplicity adjustment over policies or replicas in reported95% intervals.",
+      "gate_relation": "Intervals reported separately; explicit gate uses positive point gain, zero new unsafe, and headroom>=.05 per replica.",
+      "evidence": [
+        {
+          "source_id": "COMMON_CODE",
+          "path": "study/code/wm_common.py",
+          "sha256": "135327c71c347033c9c446dbaf8bee74315b3f8eff06e00ef922e3c718f00ee5",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/wm_common.py",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 26,
+              "end_line": 27
+            }
+          ]
+        },
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.assess",
+              "start_line": 44,
+              "end_line": 47
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch1"
+        }
+      ]
+    },
+    {
+      "branch": "mapscale and follow-up",
+      "estimand": "ID8 F1 candidate−comparator root means",
+      "unit": "root after averaging8condition differences",
+      "confirmation_n": 80,
+      "draws": 4000,
+      "quantiles": [
+        0.01
+      ],
+      "seed": 2916,
+      "family": "Registered per-comparison one-sided99% lower; no claimed omnibus95% family covering all methods, phases and versions.",
+      "gate_relation": "Legacy/OOD use point means and .001F1 tolerance, not this bound.",
+      "evidence": [
+        {
+          "source_id": "COMMON_CODE",
+          "path": "study/code/wm_common.py",
+          "sha256": "135327c71c347033c9c446dbaf8bee74315b3f8eff06e00ef922e3c718f00ee5",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/wm_common.py",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 26,
+              "end_line": 27
+            }
+          ]
+        },
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level contrasts"
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "native",
+      "estimand": "Root effect difference and maximum16null-cell×command means",
+      "unit": "root, preserving8cells×2worlds×4commands",
+      "confirmation_n": 512,
+      "draws": 2000,
+      "quantiles": [
+        0.99
+      ],
+      "seed_by_stage": {
+        "development": 291630,
+        "calibration": 291631,
+        "confirmation": 291632
+      },
+      "family": "Null bound bootstraps the maximum of16cell-command means; no per-root safety or simultaneous bound over every policy and phase.",
+      "gate_relation": "effect upper<−.02A and null upper<=.1A on calibration and confirmation.",
+      "evidence": [
+        {
+          "source_id": "PHY_V15",
+          "path": "WorldMechanics_v15_Experiments_2026-11-27.zip::project_methods_v15/physical_causal/run.py",
+          "sha256": "63b14fff8ad9a35eeb87f85479f8c3e6475af0ab9c875400920491e3e44033f8",
+          "immutable_url": null,
+          "archive_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v15_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "bootstrap_native",
+              "start_line": 132,
+              "end_line": 137
+            }
+          ]
+        },
+        {
+          "source_id": "AUDIT_CODE",
+          "path": "study/code/audit.py",
+          "sha256": "a8b033668fa0fa208c68e78fb9dee83fdbbbc0d4ade6fda950e88c5075022fda",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/audit.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "native branch"
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "output response and strong-control contrasts",
+      "estimand": "A/B equal-weight response-error difference",
+      "unit": "root, resampled separately within A and B",
+      "confirmation_total_input_n": 8000,
+      "confirmation_effective_n": 3200,
+      "stratum_n": 1600,
+      "draws": 20000,
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "upper_quantile": 0.975,
+      "seed": 880601,
+      "family": "Two-sided95% interval and its97.5% endpoint. Source key one_sided_upper does not make it a95% one-sided endpoint.",
+      "stored_metadata_issue": "n_roots=len(full input)=8000 even when only A/B strata are resampled.",
+      "evidence": [
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_RESULT",
+          "path": "study/results/output/results.json",
+          "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+          "json_pointer": "/stages/confirmation/inference/response_interval"
+        }
+      ]
+    },
+    {
+      "branch": "output factual MSE",
+      "estimand": "Equal-weight five-group root-average squared-error difference",
+      "unit": "root, stratified over A/B/ordinary/S/T",
+      "confirmation_n": 8000,
+      "draws": 20000,
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "upper_quantile": 0.975,
+      "seed": 880601,
+      "evidence": [
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "branch": "output cell guard",
+      "estimand": "20group×command factual mean absolute-error differences",
+      "unit": "root with two worlds averaged and four commands jointly resampled inside group",
+      "confirmation_n": 8000,
+      "draws": 20000,
+      "quantiles": [
+        0.975
+      ],
+      "seed": 880602,
+      "family": "Centered bootstrap one-sided common-maximum inflation added to all20point means, approximate97.5% simultaneous upper.",
+      "evidence": [
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_RESULT",
+          "path": "study/results/output/results.json",
+          "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+          "json_pointer": "/stages/confirmation/inference/cells"
+        }
+      ]
+    },
+    {
+      "branch": "output tail",
+      "estimand": "P(root-max error>7A) candidate−raw",
+      "unit": "root with event max over2worlds×4commands",
+      "confirmation_n": 8000,
+      "stratum_n": 1600,
+      "draws": 0,
+      "method": "Clopper-Pearson harm upper minus avoidance lower, equal average over5groups",
+      "binomial_one_tail_alpha": 0.005,
+      "family": ".05/(2×5) allocates10one-sided marginal bounds, conservative joint95% difference upper.",
+      "threshold_probability": 0.005,
+      "warning": "Passing tolerance is not tail superiority; zero discordances do not imply zero population risk.",
+      "evidence": [
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            },
+            {
+              "function": "cp_upper",
+              "start_line": 191,
+              "end_line": 192
+            },
+            {
+              "function": "cp_lower",
+              "start_line": 187,
+              "end_line": 188
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_RESULT",
+          "path": "study/results/output/results.json",
+          "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+          "json_pointer": "/stages/confirmation/inference/tail"
+        }
+      ]
+    },
+    {
+      "branch": "twin",
+      "estimand": "Objective candidate−constant, fixed-checkpoint-averaged root contrast",
+      "unit": "root after averaging32common futures and3fixed checkpoints",
+      "confirmation_n": 96,
+      "draws": 4000,
+      "quantiles": [
+        0.9916666666666667
+      ],
+      "seed": 291650,
+      "family": "Literal code rule q=1−.05/6. Not a global simultaneous95% statement for6arms×3comparators×3stages or adaptive version history.",
+      "warning": "Development is used for margin and primary selection, so its bounds are selection-stage diagnostics.",
+      "evidence": [
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ]
+        },
+        {
+          "source_id": "COMMON_CODE",
+          "path": "study/code/wm_common.py",
+          "sha256": "135327c71c347033c9c446dbaf8bee74315b3f8eff06e00ef922e3c718f00ee5",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/wm_common.py",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 26,
+              "end_line": 27
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leakage_and_selection_review": [
+    {
+      "id": "L01",
+      "subject": "New role/root separation",
+      "finding": "Recorded audit checks23040distinct PrePlan seeds and no historical overlap;288distinct MAP roots/seeds and no historical overlap;20688Physical IDs distinct across native/output;352Twin seed tuples distinct.",
+      "status": "recorded_saved_audit_pass",
+      "limit": "This is evidence for the recorded seed/ID registry, not universal proof against every prior exposure.",
+      "evidence": [
+        {
+          "source_id": "AUDIT_RESULT",
+          "path": "study/results/v16_audit.json",
+          "sha256": "9764feab9d2081e069a6e267044df390615baa764f64d770843e59d38247c459",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json",
+          "json_pointer": "/checks"
+        },
+        {
+          "source_id": "AUDIT_CODE",
+          "path": "study/code/audit.py",
+          "sha256": "a8b033668fa0fa208c68e78fb9dee83fdbbbc0d4ade6fda950e88c5075022fda",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/audit.py"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "subject": "Truth use",
+      "finding": "Truth is used for fit labels, candidate selection in fitting, development/calibration thresholds, and evaluation. It is not included in the inspected v16 inference feature expressions.",
+      "status": "static_code_review",
+      "limit": "No new poisoning run was executed. Inherited model contracts retain their prior limitations.",
+      "evidence": [
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.features",
+              "start_line": 21,
+              "end_line": 29
+            }
+          ]
+        },
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "observation",
+              "start_line": 8,
+              "end_line": 14
+            }
+          ]
+        },
+        {
+          "source_id": "NATIVE_CODE",
+          "path": "study/code/native.py",
+          "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+          "code_functions": [
+            {
+              "function": "prepare",
+              "start_line": 21,
+              "end_line": 36
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_functions": [
+            {
+              "function": "fit",
+              "start_line": 23,
+              "end_line": 50
+            },
+            {
+              "function": "pred",
+              "start_line": 77,
+              "end_line": 80
+            }
+          ]
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "simulate",
+              "start_line": 14,
+              "end_line": 30
+            },
+            {
+              "function": "choose",
+              "start_line": 55,
+              "end_line": 57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "subject": "MAP inherited periodic exposure",
+      "finding": "Periodic excluded from new fitting but not development ID8 or inherited specialist training.",
+      "status": "verified_scope_limit",
+      "limit": "Do not describe family-level zero-shot generalization.",
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "training",
+              "start_line": 33,
+              "end_line": 46
+            },
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "subject": "Follow-up adaptation",
+      "finding": "Guard protocol explicitly follows primary results and freezes a new rule before new follow-up roots.",
+      "status": "documented_separate_followup",
+      "limit": "Do not retroactively label it the original primary or compare unmatched absolute cohorts as paired effects.",
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "subject": "Native observable contract",
+      "finding": "Router features aggregate donor/recipient crossed bundles. This is available in the assay but is not a demonstrated single-field-history deployment input.",
+      "status": "verified_scope_limit",
+      "evidence": [
+        {
+          "source_id": "PHY_V15",
+          "path": "WorldMechanics_v15_Experiments_2026-11-27.zip::project_methods_v15/physical_causal/run.py",
+          "sha256": "63b14fff8ad9a35eeb87f85479f8c3e6475af0ab9c875400920491e3e44033f8",
+          "immutable_url": null,
+          "archive_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v15_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "native_root_command_base",
+              "start_line": 74,
+              "end_line": 82
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V13",
+          "path": "WorldMechanics_v13_Experiments_2026-11-27.zip::project_methods_v13/physical_causal/run.py",
+          "sha256": "e9796ca22dd7dc4c1ce69329e85e7f0399adf144127dca12646fa9f4edf9ccf9",
+          "immutable_url": null,
+          "archive_sha256": "c40d2e93cf9ce4046a2c82ed5c25c4285518321f11c09b9f922fb9828cce7d9e",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v13_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "nfeatures",
+              "start_line": 69,
+              "end_line": 71
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "subject": "Output group/selection",
+      "finding": "Group and paired truth influence fit target definition/enrichment and evaluation, but local inference has16observed/model-derived features only. Natural/enriched fits use different pools; old/transition share a pool and heads.",
+      "status": "static_code_review",
+      "limit": "Group-conditional targets mix units; score thresholds are not universal expected benefit inA.",
+      "evidence": [
+        {
+          "source_id": "PHY_V15",
+          "path": "WorldMechanics_v15_Experiments_2026-11-27.zip::project_methods_v15/physical_causal/run.py",
+          "sha256": "63b14fff8ad9a35eeb87f85479f8c3e6475af0ab9c875400920491e3e44033f8",
+          "immutable_url": null,
+          "archive_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v15_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "external_history_labels",
+              "start_line": 173,
+              "end_line": 183
+            },
+            {
+              "function": "fit_external_gate",
+              "start_line": 185,
+              "end_line": 189
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_functions": [
+            {
+              "function": "fit",
+              "start_line": 23,
+              "end_line": 50
+            },
+            {
+              "function": "pred",
+              "start_line": 77,
+              "end_line": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "subject": "Twin adaptive targets",
+      "finding": "First8pilot futures select extra allocation and also enter the fitted target. Independent development/calibration/confirmation roots keep evaluation separate.",
+      "status": "verified_design_limit",
+      "limit": "Do not label adaptive targets independent of allocation, or claim simulator time saving from used budget.",
+      "evidence": [
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "estimates",
+              "start_line": 43,
+              "end_line": 53
+            }
+          ]
+        },
+        {
+          "source_id": "TWIN_ALLOC",
+          "path": "study/results/twin/allocation.json",
+          "sha256": "9d994ccd0bd73291d60f6eb9b022b7d39ece6cc4de1c6505e222f366b45df72c",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json"
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "subject": "PrePlan uncertainty",
+      "finding": "Zero new unsafe in threshold-selection data and a7%quantile score are not a prospective population risk guarantee. Progress includes unsafe transitions.",
+      "status": "verified_interpretation_limit",
+      "evidence": [
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.select",
+              "start_line": 38,
+              "end_line": 43
+            },
+            {
+              "function": "case.assess",
+              "start_line": 44,
+              "end_line": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "subject": "Fixed models and selected history",
+      "finding": "All reported intervals condition on fixed fitted models/checkpoints and stated synthetic generator. Repeated adaptive research across versions is not covered by the local bootstrap confidence labels.",
+      "status": "scope_statement",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ]
+        },
+        {
+          "source_id": "COMMON_CODE",
+          "path": "study/code/wm_common.py",
+          "sha256": "135327c71c347033c9c446dbaf8bee74315b3f8eff06e00ef922e3c718f00ee5",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/wm_common.py",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 26,
+              "end_line": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "subject": "Confirmation use in the source audit",
+      "finding": "Only saved values, code and arrays were read. Two illustrative cases were selected after viewing outcomes, with deterministic documented rules.",
+      "status": "posthoc_description",
+      "limit": "Cases are not additional evidence, random examples, selection criteria, or new performance experiments."
+    }
+  ],
+  "protocol_implementation_notes": [
+    {
+      "id": "P01",
+      "topic": "PrePlan greatest-progress language",
+      "note": "Implemented cuts are a fixed quantile grid and infinity; first safe ascending cut maximizes the accepted nested set only within that grid. Gains are nonnegative because changes only go one action faster.",
+      "evidence": [
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.thresholds",
+              "start_line": 37,
+              "end_line": 37
+            },
+            {
+              "function": "case.select",
+              "start_line": 38,
+              "end_line": 43
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch1"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "topic": "Primary MAP OOD status",
+      "note": "Development/calibration contain no OOD. Their true flag is empty-all behavior, not successful OOD evidence. Confirmation includes four OOD views.",
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "MAP_RESULT",
+          "path": "study/results/mapscale/results.json",
+          "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+          "json_pointer": "/calibration/extra/ood_ok"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "topic": "Native fallback fit",
+      "note": "Protocol allowed fresh256root fit if archived features unavailable. Actual source_fit_roots=512 from inherited training; the fallback was not used.",
+      "evidence": [
+        {
+          "source_id": "NATIVE_RESULT",
+          "path": "study/results/native/results.json",
+          "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+          "json_pointer": "/source_fit_roots"
+        },
+        {
+          "source_id": "NATIVE_CODE",
+          "path": "study/code/native.py",
+          "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level fit"
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch3"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "topic": "Output calibration filter",
+      "note": "Protocol permits freeze or filter at calibration. Actual code freezes development model/margins and records failure, with no calibration refit or rescue filter.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch4"
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "stage loop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "topic": "Output early versus final tail conditions",
+      "note": "Early point eligibility requires tail_delta<=0. Final inferential tail permits conservative upper<=.005. These are distinct planned/inherited criteria, so final raw-relative pass cannot erase calibration failure.",
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "eligibility",
+              "start_line": 180,
+              "end_line": 181
+            },
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_RESULT",
+          "path": "study/results/output/results.json",
+          "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+          "json_pointer": "/stages/calibration/points/natural_transition"
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "topic": "Twin practical threshold",
+      "note": "All constants require upper<0 and>=2of3checkpoint directions in all stages. Only fit-preselected on_cost has the additional confirmation point margin<−.001.",
+      "evidence": [
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "topic": "Model output confidence labels",
+      "note": "PrePlan7%quantile, output10%quantile and learned null-risk score are fitted scores; they are not the bootstrap confidence bounds in the gate tables.",
+      "evidence": [
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case",
+              "start_line": 15,
+              "end_line": 59
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V15",
+          "path": "WorldMechanics_v15_Experiments_2026-11-27.zip::project_methods_v15/physical_causal/run.py",
+          "sha256": "63b14fff8ad9a35eeb87f85479f8c3e6475af0ab9c875400920491e3e44033f8",
+          "immutable_url": null,
+          "archive_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v15_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "fit_external_gate",
+              "start_line": 185,
+              "end_line": 189
+            }
+          ]
+        },
+        {
+          "source_id": "NATIVE_CODE",
+          "path": "study/code/native.py",
+          "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+          "code_functions": [
+            {
+              "function": "prepare",
+              "start_line": 21,
+              "end_line": 36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "topic": "Observed output group names",
+      "note": "Exact saved group key is ordinary, not none. Native no-op, output raw, ordinary group and no-query policy have different meanings.",
+      "evidence": [
+        {
+          "source_id": "OUTPUT_RESULT",
+          "path": "study/results/output/results.json",
+          "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+          "json_pointer": "/stages/confirmation/inference/cells/groups"
+        }
+      ]
+    }
+  ],
+  "verification_levels": {
+    "source_audit": "Static source reading, hash comparisons, recorded-JSON gate composition, and saved-array case arithmetic.",
+    "recorded_upstream_audit": {
+      "saved_checks": 223,
+      "passed": true,
+      "evidence": {
+        "source_id": "AUDIT_RESULT",
+        "path": "study/results/v16_audit.json",
+        "sha256": "9764feab9d2081e069a6e267044df390615baa764f64d770843e59d38247c459",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json"
+      }
+    },
+    "not_performed": [
+      "new training",
+      "new prediction",
+      "new generator draws",
+      "new bootstrap experiment",
+      "full restore",
+      "remote workflow run",
+      "independent field validation"
+    ]
+  }
+}

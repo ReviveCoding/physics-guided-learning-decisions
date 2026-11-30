@@ -1,0 +1,242 @@
+[
+  {
+    "claim_id": "H02-PRE-POINT",
+    "version": "v0.02",
+    "project": "PrePlan",
+    "claim": "History-only kinematic residual predictor reduced valid-timestamp ADE through eight seconds by 3.53% relative to quadratic history.",
+    "metric": "ADE",
+    "unit": "m",
+    "baseline": 2.141592,
+    "candidate": 2.066033,
+    "difference": -0.075559,
+    "relative_reduction_percent": 3.53,
+    "interval": [
+      -0.109766,
+      -0.043435
+    ],
+    "interval_type": "descriptive paired-scene 95% bootstrap difference",
+    "confirmation_roots": 256,
+    "data": "synthetic scenes",
+    "status": "point-forecast research signal",
+    "qualification": "The 90% simultaneous coverage target and meaningful planning gain were not established. This is not the historical WOMD/P77 result.",
+    "sources": [
+      {
+        "path": "study/history/v02/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v02/README_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H07-MAP-DIRECT",
+    "version": "v0.07",
+    "project": "MAPSCALE",
+    "claim": "With controlled frozen bins and three training draws, the direct ensemble exceeded the residual ensemble by 0.043420 F1 percentage points at locked thresholds.",
+    "metric": "root F1 difference",
+    "unit": "percentage points",
+    "difference": 0.04342,
+    "interval": [
+      0.030406,
+      0.056437
+    ],
+    "interval_type": "four-family adjusted paired-root interval",
+    "confirmation_roots": 200,
+    "data": "synthetic segmentation source",
+    "status": "bounded comparison improvement",
+    "qualification": "The mean score ensemble is the estimand. Temporal versus current-only benefit was larger at 1.500931 pp, and no general superiority of the model class was established.",
+    "sources": [
+      {
+        "path": "study/history/v07/DEVELOPMENT_REVIEW_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H09-MAP-CENTERED",
+    "version": "v0.09",
+    "project": "MAPSCALE",
+    "claim": "Invariant features and centered utility improved F1 over a simple fallback by 0.156575 percentage points.",
+    "metric": "root F1 difference",
+    "unit": "percentage points",
+    "difference": 0.156575,
+    "interval": [
+      0.030219,
+      0.285432
+    ],
+    "interval_type": "descriptive 95% paired-root interval",
+    "confirmation_roots": 80,
+    "data": "fresh synthetic roots; equal mixture of four conditions",
+    "status": "bounded pilot signal",
+    "qualification": "The gain was concentrated in clean-injected conditions; three other condition means were lower. Only one training draw was tested.",
+    "sources": [
+      {
+        "path": "study/history/v09/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v09/mapscale/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H10-MAP-REPAIR",
+    "version": "v0.10",
+    "project": "MAPSCALE",
+    "claim": "Photometric reference repair with the retained fallback improved F1 by 0.464794 percentage points over the original fallback.",
+    "metric": "root F1",
+    "unit": "fraction for absolute values; percentage points for difference",
+    "baseline": 0.959851097,
+    "candidate": 0.964499042,
+    "difference_pp": 0.464794,
+    "interval_pp": [
+      0.401119,
+      0.52258
+    ],
+    "confirmation_roots": 80,
+    "data": "fresh synthetic main test roots",
+    "status": "same-cohort controlled improvement",
+    "qualification": "No new model fitting. The learned v0.09 selector was worse than this stronger comparator on the same test roots.",
+    "sources": [
+      {
+        "path": "study/history/v10/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H11-MAP-ROUTER",
+    "version": "v0.11",
+    "project": "MAPSCALE",
+    "claim": "A 19-feature observable raw/repair router improved F1 over fixed repair in four periodic stress conditions while retaining identical masks in the four main conditions.",
+    "metric": "root F1",
+    "unit": "fraction for absolute values; percentage points for difference",
+    "confirmation_roots": 100,
+    "data": "synthetic; eight dependent condition views per root",
+    "status": "defined research gate passed",
+    "conditions": [
+      {
+        "condition": "periodic_id",
+        "baseline": 0.187124378,
+        "candidate": 0.430152095,
+        "difference_pp": 24.302772,
+        "adjusted_lower_pp": 22.461805,
+        "negative_roots": 0
+      },
+      {
+        "condition": "periodic_noise_id",
+        "baseline": 0.202611349,
+        "candidate": 0.42980106,
+        "difference_pp": 22.718971,
+        "adjusted_lower_pp": 21.693034,
+        "negative_roots": 0
+      },
+      {
+        "condition": "periodic_ood",
+        "baseline": 0.199507538,
+        "candidate": 0.43034887,
+        "difference_pp": 23.084133,
+        "adjusted_lower_pp": 21.022356,
+        "negative_roots": 1
+      },
+      {
+        "condition": "periodic_noise_ood",
+        "baseline": 0.201024361,
+        "candidate": 0.426916317,
+        "difference_pp": 22.589196,
+        "adjusted_lower_pp": 21.318929,
+        "negative_roots": 0
+      }
+    ],
+    "interval_type": "20,000 stratified paired-root bootstrap; one-sided alpha 0.05/8",
+    "main_unchanged_root_condition_views": 400,
+    "qualification": "The unchanged views are 100 roots times four conditions, not 400 independent roots. The parameter holdout concerns wavelengths 3/5 versus 2/4; it is not a new corruption family or field evaluation. Raw-route availability and learned selection were assessed together.",
+    "sources": [
+      {
+        "path": "study/history/v11/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H11-NATIVE-CONTROLS",
+    "version": "v0.11",
+    "project": "Physical native",
+    "claim": "A selected frozen factual checkpoint and weighted subspace passed the specified effect and mean-identity criteria in calibration and confirmation.",
+    "metric": "effect MAE difference and identity MAE",
+    "unit": "A",
+    "checkpoint": 97,
+    "alpha": 0.1,
+    "rank": 2,
+    "effect_mae": 2.717142,
+    "identity_mae": 0.03878,
+    "effect_roots": 512,
+    "identity_roots": 256,
+    "confirmation_roots_total": 768,
+    "comparisons": [
+      {
+        "control": "no-op",
+        "effect_difference": -0.235204,
+        "adjusted_upper": -0.215944
+      },
+      {
+        "control": "same-alpha random subspace",
+        "effect_difference": -0.305175,
+        "adjusted_upper": -0.28206
+      },
+      {
+        "control": "same-alpha orthogonal subspace",
+        "effect_difference": -0.188432,
+        "adjusted_upper": -0.173837
+      }
+    ],
+    "interval_type": "one-sided bootstrap quantile 1-0.05/12 across six endpoints and two representations",
+    "status": "selected-checkpoint research gate passed",
+    "qualification": "No encoder, adapter, or subspace was newly learned in this version. Controls match alpha, not achieved distortion. Mean protection is not per-root protection; 27/256 identity-root means exceeded 0.1 A.",
+    "sources": [
+      {
+        "path": "study/history/v11/physical_causal/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H12-NATIVE-OUTPUT",
+    "version": "v0.12",
+    "project": "Physical native",
+    "claim": "The stronger matched-output comparison did not establish the prescribed native advantage.",
+    "metric": "effect MAE",
+    "unit": "A",
+    "baseline": 2.764414002,
+    "candidate": 2.741013147,
+    "difference": -0.023400855,
+    "adjusted_upper": -0.015322172,
+    "required_upper_below": -0.02,
+    "status": "replacement criterion failed",
+    "qualification": "This later result does not erase the v0.11 same-alpha comparisons; it answers a stronger comparator question on a new cohort.",
+    "sources": [
+      {
+        "path": "study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md"
+      }
+    ]
+  },
+  {
+    "claim_id": "H13-NATIVE-ROTATION",
+    "version": "v0.13",
+    "project": "Physical native",
+    "claim": "A conditional 34-parameter hidden rotation reduced effect MAE relative to an equal-input, equal-parameter output comparator on diagnostic 16/24 A confirmation.",
+    "metric": "effect MAE",
+    "unit": "A",
+    "baseline": 1.627005,
+    "candidate": 1.483341,
+    "difference": -0.143664,
+    "adjusted_upper": -0.109109,
+    "bootstrap_quantile": 0.9975,
+    "confirmation_roots": 768,
+    "data": "new diagnostic synthetic confirmation roots; commands 16/24 A",
+    "status": "condition-specific diagnostic improvement; not adopted",
+    "qualification": "Earlier development and calibration failed. Confirmation null upper 0.110818 A exceeded 0.1 A although its maximum mean point estimate 0.087614 A did not. These commands had prior adapter exposure. Equal parameter count does not prove identical function class or computation.",
+    "sources": [
+      {
+        "path": "study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md"
+      }
+    ]
+  }
+]

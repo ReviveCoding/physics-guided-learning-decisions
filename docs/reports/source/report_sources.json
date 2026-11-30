@@ -1,0 +1,1164 @@
+{
+  "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "references": [
+    {
+      "number": 1,
+      "source_id": "S-HCLAIMS",
+      "id": "S-HCLAIMS",
+      "url_or_package_path": "supporting/evidence/historical_claims.json",
+      "title": "WorldMechanics historical performance claim ledger"
+    },
+    {
+      "number": 2,
+      "source_id": "S-CLAIMS",
+      "id": "S-CLAIMS",
+      "url_or_package_path": "supporting/evidence/claim_ledger.json",
+      "title": "WorldMechanics v0.16 quantitative claim ledger"
+    },
+    {
+      "number": 3,
+      "source_id": "S-RESULTS",
+      "id": "S-RESULTS",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md",
+      "path": "docs/RESULTS.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 17423,
+      "sha256": "07ebb4331038eaa2d99551a53a9ae929d0e2df468c613eb86c2b4f8ec404eb26",
+      "title": "WorldMechanics v0.16 results and decisions"
+    },
+    {
+      "number": 4,
+      "source_id": "S-PROTOCOL",
+      "id": "S-PROTOCOL",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+      "path": "study/PROTOCOL.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 5110,
+      "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+      "title": "WorldMechanics v0.16 primary experiment protocol"
+    },
+    {
+      "number": 5,
+      "source_id": "S-FOLLOWUP",
+      "id": "S-FOLLOWUP",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 938,
+      "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+      "title": "MAPSCALE follow-up protocol"
+    },
+    {
+      "number": 6,
+      "source_id": "S-PC",
+      "id": "S-PC",
+      "title": "Physical-Causal Interpretability Interim Technical Report audited English edition",
+      "url_or_package_path": "supporting/archived_sources.md"
+    },
+    {
+      "number": 7,
+      "source_id": "S-TWIN",
+      "id": "S-TWIN",
+      "title": "TwinResolve Final Technical Report",
+      "url_or_package_path": "supporting/archived_sources.md"
+    },
+    {
+      "number": 8,
+      "source_id": "S-MAP",
+      "id": "S-MAP",
+      "title": "MAPSCALE Segmentation Refinement Interim Technical Report",
+      "url_or_package_path": "supporting/archived_sources.md"
+    },
+    {
+      "number": 9,
+      "source_id": "S-PRE",
+      "id": "S-PRE",
+      "title": "PrePlan-RiskFM Interim Research Report",
+      "url_or_package_path": "supporting/archived_sources.md"
+    },
+    {
+      "number": 10,
+      "source_id": "S-PLAN",
+      "id": "S-PLAN",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md",
+      "path": "study/history/v01/DEVELOPMENT_PLAN_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 11412,
+      "sha256": "aec0296a93cf80996be6aac9c61126eaa1304e2db89d0f144757ace836f32cb8",
+      "title": "WorldMechanics initial development plan"
+    },
+    {
+      "number": 11,
+      "source_id": "S-CONTRACTS",
+      "id": "S-CONTRACTS",
+      "url_or_package_path": "supporting/evidence/latest_contracts.json",
+      "title": "WorldMechanics implementation and evaluation contracts"
+    },
+    {
+      "number": 12,
+      "source_id": "S-MODELS",
+      "id": "S-MODELS",
+      "url_or_package_path": "supporting/evidence/model_inventory.json",
+      "title": "WorldMechanics fitted estimator inventory"
+    },
+    {
+      "number": 13,
+      "source_id": "S-AUDIT",
+      "id": "S-AUDIT",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json",
+      "path": "study/results/v16_audit.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 11524,
+      "sha256": "9764feab9d2081e069a6e267044df390615baa764f64d770843e59d38247c459",
+      "title": "WorldMechanics v0.16 saved-data audit receipt"
+    },
+    {
+      "number": 14,
+      "source_id": "S-REPLAY",
+      "id": "S-REPLAY",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/full_replay.json",
+      "path": "study/results/full_replay.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 103,
+      "sha256": "7c8ddbd84c7b770bdd5ff99f273fbcb14b644663eb70013763106b90322cde80",
+      "title": "Recorded complete replay comparison"
+    },
+    {
+      "number": 15,
+      "source_id": "S-RESTORE",
+      "id": "S-RESTORE",
+      "url_or_package_path": "supporting/portable/receipts/RESTORE_VERIFICATION.json",
+      "title": "Portable dependency restoration verification receipt"
+    },
+    {
+      "number": 16,
+      "source_id": "S-NATIVE-CODE",
+      "id": "S-NATIVE-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+      "path": "study/code/native.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 3903,
+      "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+      "title": "Physical Representation v0.16 implementation"
+    },
+    {
+      "number": 17,
+      "source_id": "S-OUTPUT-CODE",
+      "id": "S-OUTPUT-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+      "path": "study/code/output.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 5921,
+      "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+      "title": "Physical Output v0.16 implementation"
+    },
+    {
+      "number": 18,
+      "source_id": "S-ORIGINAL-SYNTHESIS",
+      "id": "S-ORIGINAL-SYNTHESIS",
+      "url_or_package_path": "supporting/evidence/original_design_register.json",
+      "title": "Original-project design and evidence synthesis"
+    },
+    {
+      "number": 19,
+      "source_id": "S-DOS",
+      "id": "S-DOS",
+      "title": "WorldMechanics integrated knowledge dossier",
+      "url_or_package_path": "supporting/archived_sources.md"
+    },
+    {
+      "number": 20,
+      "source_id": "S-PROVENANCE",
+      "id": "S-PROVENANCE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/PROVENANCE.md",
+      "path": "docs/PROVENANCE.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 3747,
+      "sha256": "bd76c97ddfc41a5920af49b4f4bd378c6e3a1447a6cd01aa499d6ad0709d6858",
+      "title": "WorldMechanics source provenance"
+    },
+    {
+      "number": 21,
+      "source_id": "S-REPRO",
+      "id": "S-REPRO",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md",
+      "path": "docs/REPRODUCIBILITY.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 5886,
+      "sha256": "30cc3d0cef0f7a7376643386b21a82710b0a2eb7589eed0b78e69a78cf3b01b5",
+      "title": "WorldMechanics reproduction instructions"
+    },
+    {
+      "number": 22,
+      "source_id": "S-VERIFY-CODE",
+      "id": "S-VERIFY-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/tools/verify_evidence.py",
+      "path": "tools/verify_evidence.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 10435,
+      "sha256": "321a0e4511a56bbf1e5d554d01cf6fa9553054ef568532d21b72a952ab239019",
+      "title": "Packaged evidence verifier"
+    },
+    {
+      "number": 23,
+      "source_id": "S-TWIN-CODE",
+      "id": "S-TWIN-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+      "path": "study/code/twin.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 5658,
+      "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+      "title": "TwinResolve v0.16 implementation"
+    },
+    {
+      "number": 24,
+      "source_id": "R-IIT",
+      "id": "R-IIT",
+      "kind": "paper",
+      "title": "Inducing Causal Structure for Interpretable Neural Networks",
+      "authors": [
+        "Atticus Geiger",
+        "Zhengxuan Wu",
+        "Hanson Lu",
+        "Josh Rozner",
+        "Elisa Kreiss",
+        "Thomas Icard",
+        "Noah Goodman",
+        "Christopher Potts"
+      ],
+      "year": 2022,
+      "publication": "ICML; PMLR 162:7324-7338",
+      "url": "https://proceedings.mlr.press/v162/geiger22a.html",
+      "other_urls": [
+        "https://arxiv.org/abs/2112.00826"
+      ],
+      "verified": "IIT aligns causal variables with neural representations and trains interchange counterfactual behavior; the abstract states a zero-loss causal-abstraction result.",
+      "classification": [
+        "borrowed_principle",
+        "adapted_implementation",
+        "custom_evaluation"
+      ],
+      "connection": "Physical donor/activation interventions, effect/identity objectives and v06 adapter 2x2.",
+      "project_evidence": [
+        "dossier:5.4.4",
+        "study/history/v06/physical_causal/RESULTS_KO.md"
+      ],
+      "limits": [
+        "Not a reproduction of original benchmark experiments.",
+        "No verified zero-loss causal abstraction for this project."
+      ],
+      "year_note": "arXiv first submitted 2021-12-01; formal publication 2022.",
+      "url_or_package_path": "https://proceedings.mlr.press/v162/geiger22a.html"
+    },
+    {
+      "number": 25,
+      "source_id": "R-DAS",
+      "id": "R-DAS",
+      "kind": "paper",
+      "title": "Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations",
+      "authors": [
+        "Atticus Geiger",
+        "Zhengxuan Wu",
+        "Christopher Potts",
+        "Thomas Icard",
+        "Noah Goodman"
+      ],
+      "year": 2024,
+      "publication": "CLeaR; PMLR 236:160-187",
+      "url": "https://proceedings.mlr.press/v236/geiger24a.html",
+      "other_urls": [
+        "https://arxiv.org/abs/2303.02536"
+      ],
+      "verified": "DAS uses gradient search and non-standard representation bases to discover distributed alignments.",
+      "classification": [
+        "borrowed_principle",
+        "adapted_implementation"
+      ],
+      "connection": "Physical rank1/2 orthonormal patches, bounded strength and conditional rotation with output controls.",
+      "project_evidence": [
+        "dossier:5.3.2",
+        "dossier:5.4.4",
+        "dossier:5.5.4-5.6"
+      ],
+      "limits": [
+        "Low-rank local implementation is not verified as an exact reproduction of DAS.",
+        "Patch effect does not by itself establish physical identifiability."
+      ],
+      "year_note": "arXiv first submitted 2023-03-05; formal publication 2024.",
+      "url_or_package_path": "https://proceedings.mlr.press/v236/geiger24a.html"
+    },
+    {
+      "number": 26,
+      "source_id": "R-IDENT",
+      "id": "R-IDENT",
+      "kind": "paper",
+      "title": "On the Identifiability of Causal Abstractions",
+      "authors": [
+        "Xiusi Li",
+        "Sekou-Oumar Kaba",
+        "Siamak Ravanbakhsh"
+      ],
+      "year": 2025,
+      "publication": "AISTATS; PMLR 258:3241-3249",
+      "url": "https://proceedings.mlr.press/v258/li25g.html",
+      "other_urls": [],
+      "verified": "Theoretical identifiability granularity depends on available subsets of latent interventions in contrastive observations.",
+      "classification": [
+        "related_only"
+      ],
+      "connection": "Interpretation of Physical observation-equivalent latent states, charging-law witnesses and sensor ablations.",
+      "project_evidence": [
+        "dossier:5.1.3",
+        "dossier:5.2.6",
+        "dossier:5.8"
+      ],
+      "limits": [
+        "No proof mapping all paper assumptions to the charging system.",
+        "Project witnesses are model-specific, not a new general identifiability theorem."
+      ],
+      "url_or_package_path": "https://proceedings.mlr.press/v258/li25g.html"
+    },
+    {
+      "number": 27,
+      "source_id": "R-LTT",
+      "id": "R-LTT",
+      "kind": "paper",
+      "title": "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates",
+        "Emmanuel J. Candes",
+        "Michael I. Jordan",
+        "Lihua Lei"
+      ],
+      "year": 2021,
+      "publication": "arXiv:2110.01052; v5 2022-09-29",
+      "url": "https://arxiv.org/abs/2110.01052",
+      "other_urls": [
+        "https://arxiv.org/html/2110.01052v5"
+      ],
+      "verified": "Risk control via valid p-values and FWER procedures, including Bonferroni; iid calibration is explicit in section 1.1.",
+      "classification": [
+        "borrowed_method",
+        "adapted_guard"
+      ],
+      "connection": "WM v04 PrePlan guard: 1024 scenes, four fixed policies, risk tolerance 1%, familywise delta 0.05, binomial p-values.",
+      "project_evidence": [
+        "study/history/v04/preplan/RESULTS_KO.md:7-8",
+        "dossier:7.4-7.6"
+      ],
+      "limits": [
+        "Do not attach LTT guarantees to all v16 empirical zero-new-unsafe thresholds.",
+        "No driving-safety or distribution-shift certification."
+      ],
+      "year_note": "Use arXiv submission/version history; do not use the dynamic HTML rendering date as publication year.",
+      "url_or_package_path": "https://arxiv.org/abs/2110.01052"
+    },
+    {
+      "number": 28,
+      "source_id": "R-E2E",
+      "id": "R-E2E",
+      "kind": "paper",
+      "title": "End-to-End Conformal Calibration for Optimization Under Uncertainty",
+      "authors": [
+        "Christopher Yeh",
+        "Nicolas Christianson",
+        "Alan Wu",
+        "Adam Wierman",
+        "Yisong Yue"
+      ],
+      "year": 2025,
+      "publication": "Transactions on Machine Learning Research, December 2025",
+      "url": "https://arxiv.org/abs/2409.20534",
+      "other_urls": [],
+      "verified": "Learns conformal uncertainty sets for downstream conditional robust optimization; partially input-convex networks; energy storage and portfolio examples.",
+      "classification": [
+        "related_only",
+        "objective_level_adaptation"
+      ],
+      "connection": "PrePlan v11-v14 own-q decision-aware objectives, bounded residual and hard-policy evaluation.",
+      "project_evidence": [
+        "study/history/v11/preplan/RESULTS_KO.md",
+        "study/history/v12/preplan/RESULTS_KO.md",
+        "dossier:7.6"
+      ],
+      "limits": [
+        "No exact reproduction of the paper's neural/convex uncertainty-set algorithm.",
+        "Paper guarantees and external results do not transfer automatically."
+      ],
+      "year_note": "arXiv first 2024-09-30; current v2 2026-02-01; journal metadata December 2025. Version used during original project development is not established here.",
+      "url_or_package_path": "https://arxiv.org/abs/2409.20534"
+    },
+    {
+      "number": 29,
+      "source_id": "R-COMPUTE",
+      "id": "R-COMPUTE",
+      "kind": "paper",
+      "title": "Selecting Computations: Theory and Applications",
+      "authors": [
+        "Nicholas Hay",
+        "Stuart Russell",
+        "David Tolpin",
+        "Solomon Eyal Shimony"
+      ],
+      "year": 2012,
+      "publication": "UAI 2012; arXiv:1207.5879",
+      "url": "https://arxiv.org/abs/1207.5879",
+      "other_urls": [],
+      "verified": "Metalevel computation selection based on expected improvement in subsequent decisions; Bayesian selection analysis and sampling results.",
+      "classification": [
+        "related_principle",
+        "adapted_problem",
+        "custom_implementation"
+      ],
+      "connection": "TwinResolve acquisition costs, signed adaptation/reallocation and matched future budgets.",
+      "project_evidence": [
+        "dossier:8.2-8.4",
+        "dossier:8.6"
+      ],
+      "limits": [
+        "No verified implementation of the paper's optimal metalevel policy or bound.",
+        "Exact DP solves the specified predicted-utility allocation problem only."
+      ],
+      "url_or_package_path": "https://arxiv.org/abs/1207.5879"
+    },
+    {
+      "number": 30,
+      "source_id": "R-DEFER",
+      "id": "R-DEFER",
+      "kind": "paper",
+      "title": "Mastering Multiple-Expert Routing: Realizable H-Consistency and Strong Guarantees for Learning to Defer",
+      "authors": [
+        "Anqi Mao",
+        "Mehryar Mohri",
+        "Yutao Zhong"
+      ],
+      "year": 2025,
+      "publication": "ICML; PMLR 267:43035-43066",
+      "url": "https://proceedings.mlr.press/v267/mao25c.html",
+      "other_urls": [],
+      "verified": "Single/two-stage expert-deferral surrogates with consistency guarantees under stated settings and assumptions.",
+      "classification": [
+        "related_only"
+      ],
+      "connection": "Conceptual comparison for Twin fixed-expert routing and MAPSCALE fallback.",
+      "project_evidence": [
+        "dossier:6.11",
+        "dossier:8.3-8.4"
+      ],
+      "limits": [
+        "Current Ridge/HGB relative-loss regressors are not established as the paper's surrogates.",
+        "No project-level H-consistency or Bayes-consistency claim."
+      ],
+      "url_or_package_path": "https://proceedings.mlr.press/v267/mao25c.html"
+    },
+    {
+      "number": 31,
+      "source_id": "S-TWIN-ALLOCATION",
+      "id": "S-TWIN-ALLOCATION",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json",
+      "path": "study/results/twin/allocation.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 3681,
+      "sha256": "9d994ccd0bd73291d60f6eb9b022b7d39ece6cc4de1c6505e222f366b45df72c",
+      "title": "TwinResolve simulation-allocation record"
+    },
+    {
+      "number": 32,
+      "source_id": "S-RELATED",
+      "id": "S-RELATED",
+      "url_or_package_path": "supporting/evidence/related_sources.json",
+      "title": "Related-work and external-data review"
+    },
+    {
+      "number": 33,
+      "source_id": "D-ACN",
+      "id": "D-ACN",
+      "kind": "dataset_documentation",
+      "title": "ACN-Data: Analysis and Applications of an Open EV Charging Dataset / official data portal",
+      "authors": [
+        "Zachary J. Lee",
+        "Tongxin Li",
+        "Steven H. Low"
+      ],
+      "year": 2019,
+      "url": "https://ev.caltech.edu/dataset",
+      "other_urls": [
+        "https://ev.caltech.edu/register"
+      ],
+      "verified": "Official session fields, sites, web/REST/Python access; API registration token; registration condition educational and research use.",
+      "usage_status": "used_in_original_Physical_and_Twin",
+      "project_evidence": [
+        "OriginalPhysical:3-15",
+        "OriginalTwin:3-5,13,17,25-26",
+        "dossier:5.2.1",
+        "dossier:8.1.1"
+      ],
+      "license_or_access": "Educational and research purpose restriction observed at registration; no blanket CC/BSD dataset license established.",
+      "limits": [
+        "ACN-Sim software license is not the dataset license.",
+        "Official pre-2019-10-10 Web Interface timezone advisory is a provenance check, not an established project error."
+      ],
+      "url_or_package_path": "https://ev.caltech.edu/dataset"
+    },
+    {
+      "number": 34,
+      "source_id": "D-ACN-REGISTER",
+      "id": "D-ACN-REGISTER",
+      "kind": "access_terms",
+      "title": "Register for the ACN Portal",
+      "year": null,
+      "year_note": "Web page does not state a publication year.",
+      "url": "https://ev.caltech.edu/register",
+      "other_urls": [],
+      "verified": "Registration states education and research use only.",
+      "usage_status": "terms_reference_only",
+      "license_or_access": "Access/use condition; did not register or accept terms.",
+      "url_or_package_path": "https://ev.caltech.edu/register"
+    },
+    {
+      "number": 35,
+      "source_id": "D-ACNSIM-PAPER",
+      "id": "D-ACNSIM-PAPER",
+      "kind": "paper",
+      "title": "ACN-Sim: An Open-Source Simulator for Data-Driven Electric Vehicle Charging Research",
+      "authors": [
+        "Zachary J. Lee",
+        "Sunash Sharma",
+        "Daniel Johansson",
+        "Steven H. Low"
+      ],
+      "year": 2021,
+      "publication": "IEEE Transactions on Smart Grid 12(6):5113-5123; DOI 10.1109/TSG.2021.3103156",
+      "url": "https://authors.library.caltech.edu/records/s94ac-pr864",
+      "other_urls": [
+        "https://arxiv.org/abs/2012.02809",
+        "https://ev.caltech.edu/assets/pub/ACN_Sim_Open_Source_Simulator.pdf"
+      ],
+      "verified": "Modular battery/three-phase EV charging simulation and ACN-Data integration; Caltech repository records journal 2021 and article CC BY 4.0.",
+      "usage_status": "used_in_original_simulator_cross_checks_and_intervention_studies",
+      "project_evidence": [
+        "OriginalPhysical:ACN-Sim cross-check section",
+        "OriginalTwin:battery-state intervention section",
+        "dossier:5.2.3",
+        "dossier:8.1.2"
+      ],
+      "limits": [
+        "The older six-page official PDF is an earlier version with a different author list; prefer the 2021 journal record for bibliography.",
+        "Simulator comparison is not field deployment."
+      ],
+      "license_or_access": "Article license differs from software and data.",
+      "url_or_package_path": "https://authors.library.caltech.edu/records/s94ac-pr864"
+    },
+    {
+      "number": 36,
+      "source_id": "D-ACNSIM-CODE",
+      "id": "D-ACNSIM-CODE",
+      "kind": "software",
+      "title": "ACN Portal / ACN-Sim source repository and BSD-3-Clause license",
+      "year": 2019,
+      "year_note": "LICENSE copyright year 2019; repository is a current live source, not the project's pinned commit.",
+      "url": "https://github.com/zach401/acnportal",
+      "other_urls": [
+        "https://github.com/zach401/acnportal/blob/main/LICENSE.txt"
+      ],
+      "verified": "BSD-3-Clause text: source/binary notice retention, no endorsement without permission, disclaimer.",
+      "usage_status": "used_software_family_original_studies",
+      "project_evidence": [
+        "OriginalPhysical:ACNSIM bibliography",
+        "OriginalTwin:source catalogue"
+      ],
+      "license_or_access": "BSD-3-Clause for code, not ACN data.",
+      "limits": [
+        "Current default branch main; earlier attempted master license URLs returned DisabledError.",
+        "Exact original version remains governed by retained project manifest."
+      ],
+      "url_or_package_path": "https://github.com/zach401/acnportal"
+    },
+    {
+      "number": 37,
+      "source_id": "D-UK",
+      "id": "D-UK",
+      "kind": "dataset",
+      "title": "Electric Nation",
+      "publisher": "National Grid Electricity Distribution",
+      "year": 2021,
+      "year_note": "Official record creation date 2021-04-23; last update shown 2026-01-16.",
+      "url": "https://connecteddata.nationalgrid.co.uk/dataset/electric-nation",
+      "other_urls": [
+        "https://commercial.nationalgrid.co.uk/electric-nation-data"
+      ],
+      "verified": "Official individual record identifies Electric Nation, CrowdCharge/GreenFlux resources, Data Classification Open and Rights NGED Open Data Licence.",
+      "usage_status": "used_in_original_Physical",
+      "project_evidence": [
+        "OriginalPhysical:6-11",
+        "dossier:5.2.1,5.2.4-5.2.6"
+      ],
+      "license_or_access": "NGED Open Data Licence linked from the specific dataset record.",
+      "limits": [
+        "Full public trial scale is not the project's evaluated subset N.",
+        "Project field periods are retrospective rather than prospective new deployments."
+      ],
+      "url_or_package_path": "https://connecteddata.nationalgrid.co.uk/dataset/electric-nation"
+    },
+    {
+      "number": 38,
+      "source_id": "D-UK-FIELDS",
+      "id": "D-UK-FIELDS",
+      "kind": "data_dictionary",
+      "title": "Data Explanation – Meter Value and Allocation Data",
+      "publisher": "Electric Nation / National Grid Electricity Distribution",
+      "year": null,
+      "year_note": "Undated two-page provider document.",
+      "url": "https://commercial.nationalgrid.co.uk/downloads/81670",
+      "other_urls": [],
+      "verified": "MaxAmpsUsed current, charger-interpreted AmpsAllocated, back-office CC_Amps_Allocated; changed idle reporting frequency; UTC versus adjusted local timestamps.",
+      "usage_status": "field_definition_reference",
+      "project_evidence": [
+        "dossier:5.2.1,5.2.6"
+      ],
+      "limits": [
+        "Not a command issue/receive/apply timestamp ground truth.",
+        "GreenFlux allocation caveat differs from CrowdCharge definitions."
+      ],
+      "url_or_package_path": "https://commercial.nationalgrid.co.uk/downloads/81670"
+    },
+    {
+      "number": 39,
+      "source_id": "D-KIT",
+      "id": "D-KIT",
+      "kind": "dataset",
+      "title": "Open-source data set for characterizing the charging behavior of electric vehicles",
+      "authors": [
+        "Sebastian Beichter",
+        "Marius Dettki",
+        "Maximilian Beichter",
+        "Johannes Galenzowski",
+        "Jan Martin Reckel",
+        "Janik Pinter",
+        "Alexander Stein",
+        "David Abel",
+        "Richard Jumar",
+        "Friedrich Wiegel",
+        "Simon Waczowicz",
+        "Ralf Mikut",
+        "Veit Hagenmeyer"
+      ],
+      "year": 2026,
+      "version": "1.0.0",
+      "url": "https://zenodo.org/records/17866847",
+      "other_urls": [
+        "https://doi.org/10.5281/zenodo.17866847",
+        "https://publikationen.bibliothek.kit.edu/1000190660"
+      ],
+      "verified": "Published 2026-02-09, 18 records / 16 vehicles / 12 manufacturers, measured 2025-10-28 through 2025-12-02, LF/HF resources, CC BY 4.0.",
+      "usage_status": "used_in_original_Physical",
+      "project_evidence": [
+        "OriginalPhysical:10-11,15,26-27",
+        "dossier:5.2.1,5.2.6"
+      ],
+      "license_or_access": "Creative Commons Attribution 4.0 International, public files.",
+      "limits": [
+        "Project aggregations and observed seconds differ from all raw HF observations.",
+        "Seconds/measurements are not independent vehicles."
+      ],
+      "url_or_package_path": "https://zenodo.org/records/17866847"
+    },
+    {
+      "number": 40,
+      "source_id": "D-ETH",
+      "id": "D-ETH",
+      "kind": "dataset_documentation",
+      "title": "BIWI Walking Pedestrians dataset / ETH Computer Vision Lab datasets",
+      "publisher": "ETH Zurich Computer Vision Lab",
+      "year": 2009,
+      "year_note": "Official listing links the ICCV09 study; webpage publication date not supplied.",
+      "url": "https://vision.ee.ethz.ch/datsets.html",
+      "other_urls": [],
+      "verified": "Official annotation/video listing; page-wide research-only default unless stated otherwise, with author attribution.",
+      "usage_status": "original_source_of_PrePlan_ETH_data_via_mirror",
+      "project_evidence": [
+        "OriginalPrePlan:3,7-8,11-12",
+        "dossier:7.1"
+      ],
+      "license_or_access": "Research use default observed; no blanket MIT/CC0 assertion.",
+      "limits": [
+        "Dataset portal does not establish exact mirror bytes or project split."
+      ],
+      "url_or_package_path": "https://vision.ee.ethz.ch/datsets.html"
+    },
+    {
+      "number": 41,
+      "source_id": "D-UCY",
+      "id": "D-UCY",
+      "kind": "dataset_documentation",
+      "title": "Crowds Data / UCY Graphics portfolio",
+      "publisher": "University of Cyprus Graphics and Virtual Reality Research Laboratory",
+      "year": 2015,
+      "year_note": "Official search result displays Crowds Data 01 Jun 2015; underlying datasets may predate this entry.",
+      "url": "https://graphics.cs.ucy.ac.cy/portfolio",
+      "other_urls": [
+        "https://graphics.cs.ucy.ac.cy/research/downloads/crowd-data"
+      ],
+      "verified": "Official indexed portfolio describes publicly accessible crowd videos/vsp/csv.",
+      "verification_status": "partial_official_search_result_direct_open_timeout",
+      "usage_status": "original_source_of_PrePlan_UCY_data_via_mirror",
+      "project_evidence": [
+        "OriginalPrePlan:3,7-8,11-12",
+        "dossier:7.1"
+      ],
+      "license_or_access": "Explicit original data license not established in this inspection.",
+      "limits": [
+        "Direct legacy download URL and portfolio timed out.",
+        "Do not inherit a mirror repository's MIT or a third-party reupload's CC0 as original UCY license."
+      ],
+      "url_or_package_path": "https://graphics.cs.ucy.ac.cy/portfolio"
+    },
+    {
+      "number": 42,
+      "source_id": "D-ETHUCY-MIRROR",
+      "id": "D-ETHUCY-MIRROR",
+      "kind": "software_and_data_mirror",
+      "title": "Social-STGCNN: A Social Spatio-Temporal Graph Convolutional Neural Network for Human Trajectory Prediction",
+      "authors": [
+        "Abduallah Mohamed",
+        "Kun Qian",
+        "Mohamed Elhoseiny",
+        "Christian Claudel"
+      ],
+      "year": 2020,
+      "publication": "CVPR 2020 code repository",
+      "url": "https://github.com/abduallahmohamed/Social-STGCNN",
+      "other_urls": [
+        "https://openaccess.thecvf.com/content_CVPR_2020/html/Mohamed_Social-STGCNN_A_Social_Spatio-Temporal_Graph_Convolutional_Neural_Network_for_Human_CVPR_2020_paper.html"
+      ],
+      "verified": "Official research repository has datasets directory and MIT license designation.",
+      "usage_status": "actual_raw_text_access_path_recorded_in_OriginalPrePlan",
+      "project_evidence": [
+        "OriginalPrePlan:3,7,11",
+        "dossier:7.1"
+      ],
+      "license_or_access": "Repo MIT designation verified; original ETH/UCY data rights remain separately identified.",
+      "limits": [
+        "Project uses raw texts, not a confirmed Social-STGCNN model reproduction.",
+        "The paper's SOTA numbers are not this project's performance."
+      ],
+      "url_or_package_path": "https://github.com/abduallahmohamed/Social-STGCNN"
+    },
+    {
+      "number": 43,
+      "source_id": "D-WAYMO-TERMS",
+      "id": "D-WAYMO-TERMS",
+      "kind": "license_and_access",
+      "title": "Waymo Dataset License Agreement for Non-Commercial Use",
+      "publisher": "Waymo",
+      "year": 2025,
+      "year_note": "Official terms show March 2025.",
+      "url": "https://waymo.com/open/terms/",
+      "other_urls": [],
+      "verified": "Sign-in and license acceptance for access; non-commercial purpose, attribution, registered-community dataset sharing, derived model distribution conditions.",
+      "usage_status": "terms_reference_only",
+      "license_or_access": "Waymo non-commercial dataset/derivative terms; not the code repository license.",
+      "limits": [
+        "No new download or agreement acceptance performed.",
+        "Do not treat WOD-derived weights/data as unrestricted by an unrelated code license."
+      ],
+      "url_or_package_path": "https://waymo.com/open/terms/"
+    },
+    {
+      "number": 44,
+      "source_id": "P-WAYMAX",
+      "id": "P-WAYMAX",
+      "kind": "prospective_simulator",
+      "title": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research",
+      "publisher": "Waymo Research",
+      "year": 2023,
+      "publication": "NeurIPS 2023, Datasets and Benchmarks",
+      "url": "https://waymo.com/research/waymax/",
+      "other_urls": [],
+      "verified": "WOMD object/box-based simulation; state control or bicycle model; playback and IDM-based sim agents.",
+      "usage_status": "prospective_not_current_performance_evidence",
+      "project_evidence": [
+        "OriginalPrePlan:10,13",
+        "dossier:13,16.3"
+      ],
+      "limits": [
+        "Project toy planning is not a Waymax closed-loop result.",
+        "No fresh Waymax run or software/data license audit performed here."
+      ],
+      "url_or_package_path": "https://waymo.com/research/waymax/"
+    },
+    {
+      "number": 45,
+      "source_id": "P-MOVI",
+      "id": "P-MOVI",
+      "kind": "prospective_dataset",
+      "title": "Multi-Object Video (MOVi) datasets",
+      "publisher": "Google Research / Kubric",
+      "year": null,
+      "year_note": "README inspected does not provide one publication date.",
+      "url": "https://github.com/google-research/kubric/blob/main/challenges/movi/README.md",
+      "other_urls": [],
+      "verified": "MOVi A-E complexity series of rigid-body object scenes with rich annotations.",
+      "usage_status": "prospective_not_used_in_current_results",
+      "project_evidence": [
+        "dossier:13.3,16.3"
+      ],
+      "license_or_access": "Not established in the inspected README; no license claim made.",
+      "limits": [
+        "Not the project's current synthetic lane sequence generator.",
+        "No downloads or evaluation performed."
+      ],
+      "url_or_package_path": "https://github.com/google-research/kubric/blob/main/challenges/movi/README.md"
+    },
+    {
+      "number": 46,
+      "source_id": "P-AV2",
+      "id": "P-AV2",
+      "kind": "prospective_dataset",
+      "title": "Argoverse 2",
+      "publisher": "Argoverse",
+      "year": null,
+      "year_note": "Living official web page; publication year not assigned by this inspection.",
+      "url": "https://www.argoverse.org/av2.html",
+      "other_urls": [],
+      "verified": "Official AV2 page separates datasets and API/code; download section gives dataset CC BY-NC-SA 4.0 and code/API MIT.",
+      "usage_status": "adapter_fixture_and_prospective_only",
+      "project_evidence": [
+        "OriginalPrePlan:10,13",
+        "dossier:7.1,7.8"
+      ],
+      "license_or_access": "Dataset CC BY-NC-SA 4.0; code/API MIT per official page.",
+      "limits": [
+        "No project real AV2 benchmark completed according to retained report.",
+        "Fixture passing does not demonstrate dataset performance."
+      ],
+      "url_or_package_path": "https://www.argoverse.org/av2.html"
+    },
+    {
+      "number": 47,
+      "source_id": "S-MAP-CODE",
+      "id": "S-MAP-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+      "path": "study/code/mapscale.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 6283,
+      "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+      "title": "MAPSCALE v0.16 implementation"
+    },
+    {
+      "number": 48,
+      "source_id": "S-PRE-CODE",
+      "id": "S-PRE-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+      "path": "study/code/preplan.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 3740,
+      "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+      "title": "PrePlan v0.16 implementation"
+    },
+    {
+      "number": 49,
+      "source_id": "S-SUPPLEMENT",
+      "id": "S-SUPPLEMENT",
+      "url_or_package_path": "supporting/evidence/supplemental_claims.json",
+      "title": "Original-project quantitative claim ledger and source identities"
+    },
+    {
+      "number": 50,
+      "source_id": "S-HISTORY",
+      "id": "S-HISTORY",
+      "url_or_package_path": "supporting/evidence/version_timeline.json",
+      "title": "WorldMechanics version timeline v0.01 through v0.16"
+    },
+    {
+      "number": 51,
+      "source_id": "S-BASELINE-QA",
+      "id": "S-BASELINE-QA",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/baseline_replay/INTEGRATED_QA.json",
+      "path": "study/results/baseline_replay/INTEGRATED_QA.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 5569,
+      "sha256": "e8f832f57a54d2a5a05b8b21448ffd56d1adb09f6cbd32ab56854c99379344b8",
+      "title": "Integrated inherited-baseline numerical verification"
+    },
+    {
+      "number": 52,
+      "source_id": "S-OUTPUT-RESULT",
+      "id": "S-OUTPUT-RESULT",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+      "path": "study/results/output/results.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 19639,
+      "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+      "title": "Physical Output v0.16 result file"
+    },
+    {
+      "number": 53,
+      "source_id": "S-V13-PC",
+      "id": "S-V13-PC",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/physical_causal/RESULTS_KO.md",
+      "path": "study/history/v13/physical_causal/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 14179,
+      "sha256": "8afe1d75fbfd05fee31742858e99ce27eab720211f95aa2d5b264bf4f6d49e7f",
+      "title": "WorldMechanics v0.13 PC"
+    },
+    {
+      "number": 54,
+      "source_id": "S-V12-PC",
+      "id": "S-V12-PC",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/physical_causal/RESULTS_KO.md",
+      "path": "study/history/v12/physical_causal/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 7086,
+      "sha256": "fddaef5f91eb4f6f5b76a4a82804cd659e5d21b9f42f4001dc461867561670de",
+      "title": "WorldMechanics v0.12 PC"
+    },
+    {
+      "number": 55,
+      "source_id": "S-V08-PC",
+      "id": "S-V08-PC",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/physical_causal/RESULTS_KO.md",
+      "path": "study/history/v08/physical_causal/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 9340,
+      "sha256": "d35dd99d0daf0726cf012cadca86cb53d92933d4f70e3d2b6b8fec09654869e3",
+      "title": "WorldMechanics v0.08 PC"
+    },
+    {
+      "number": 56,
+      "source_id": "S-V11-PC",
+      "id": "S-V11-PC",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md",
+      "path": "study/history/v11/physical_causal/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 9728,
+      "sha256": "7ae1d45ebfaadbedb70f396be5488bc1f87e5d36fafdf2f4bf1ef00c5f9c84f1",
+      "title": "WorldMechanics v0.11 PC"
+    },
+    {
+      "number": 57,
+      "source_id": "S-V14-PC",
+      "id": "S-V14-PC",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v14/physical_causal/RESULTS_KO.md",
+      "path": "study/history/v14/physical_causal/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 12905,
+      "sha256": "7cf5d82d90260a9017a657648e73581d59bcabfb906b48215d6d45969acc8c31",
+      "title": "WorldMechanics v0.14 PC"
+    },
+    {
+      "number": 58,
+      "source_id": "S-NATIVE-RESULT",
+      "id": "S-NATIVE-RESULT",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+      "path": "study/results/native/results.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 8627,
+      "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+      "title": "Physical Representation v0.16 result file"
+    },
+    {
+      "number": 59,
+      "source_id": "S-DIAGNOSTICS",
+      "id": "S-DIAGNOSTICS",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+      "path": "study/results/diagnostics.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 3644,
+      "sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
+      "title": "WorldMechanics saved-result diagnostics"
+    },
+    {
+      "number": 60,
+      "source_id": "S-V07-MAP",
+      "id": "S-V07-MAP",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md",
+      "path": "study/history/v07/DEVELOPMENT_REVIEW_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 28031,
+      "sha256": "d7ed9f088d7dc6063017506a796429d60951e2f0ce4065921097cf7898c6cfda",
+      "title": "WorldMechanics v0.07 MAP"
+    },
+    {
+      "number": 61,
+      "source_id": "S-V10-MAP",
+      "id": "S-V10-MAP",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md",
+      "path": "study/history/v10/mapscale/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 11218,
+      "sha256": "e9577e15f3db103c58089c4d733ef39d3fa84d73a0e8fa2b432aa932296f303f",
+      "title": "WorldMechanics v0.10 MAP"
+    },
+    {
+      "number": 62,
+      "source_id": "S-V11-MAP",
+      "id": "S-V11-MAP",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md",
+      "path": "study/history/v11/mapscale/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 9492,
+      "sha256": "2c6c7ea0ef27d91c03b48661475f23ae1b6e2e32aecdb89abbe6ec43596fcd9d",
+      "title": "WorldMechanics v0.11 MAP"
+    },
+    {
+      "number": 63,
+      "source_id": "S-MAP-RESULT",
+      "id": "S-MAP-RESULT",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+      "path": "study/results/mapscale/results.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 24707,
+      "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+      "title": "MAPSCALE v0.16 main result file"
+    },
+    {
+      "number": 64,
+      "source_id": "S-GUARD-RESULT",
+      "id": "S-GUARD-RESULT",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+      "path": "study/results/map_guard/results.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 24856,
+      "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+      "title": "MAPSCALE follow-up result file"
+    },
+    {
+      "number": 65,
+      "source_id": "S-CASES",
+      "id": "S-CASES",
+      "url_or_package_path": "supporting/evidence/latest_saved_cases.json",
+      "title": "WorldMechanics stored illustrative cases and exact array locators"
+    },
+    {
+      "number": 66,
+      "source_id": "S-TWIN-CONF",
+      "id": "S-TWIN-CONF",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+      "path": "study/results/twin/confirmation.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 11691,
+      "sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
+      "title": "TwinResolve v0.16 confirmation results"
+    },
+    {
+      "number": 67,
+      "source_id": "S-V13-TWIN",
+      "id": "S-V13-TWIN",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/twinresolve/RESULTS_KO.md",
+      "path": "study/history/v13/twinresolve/RESULTS_KO.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 13029,
+      "sha256": "0ee972b66e89bc71eec352ef004800fdeb2fb54d0b23c076d8c475177a69f4bd",
+      "title": "WorldMechanics v0.13 TWIN"
+    },
+    {
+      "number": 68,
+      "source_id": "S-README",
+      "id": "S-README",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/README.md",
+      "path": "README.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 7637,
+      "sha256": "a2c0c19cb50df38420a730c40e0c076407e00c0f129e3b5aba12f4066c338efb",
+      "title": "WorldMechanics repository overview"
+    },
+    {
+      "number": 69,
+      "source_id": "S-RUN-CODE",
+      "id": "S-RUN-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/reproduce.py",
+      "path": "study/code/reproduce.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 1428,
+      "sha256": "d9c2ef9e5968ef8c337187773bafa71044549646b03811341506a6e851ca4aae",
+      "title": "Full experiment regeneration runner"
+    },
+    {
+      "number": 70,
+      "source_id": "S-REQUIREMENTS",
+      "id": "S-REQUIREMENTS",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/requirements.txt",
+      "path": "study/requirements.txt",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 130,
+      "sha256": "f4c8616bbc08b57db8a7e43199597fd4b75efab80bb5539a6c0c6986759f683c",
+      "title": "Recorded full experiment dependencies"
+    },
+    {
+      "number": 71,
+      "source_id": "S-RESTORE-CODE",
+      "id": "S-RESTORE-CODE",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/restore.py",
+      "path": "study/code/restore.py",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 1443,
+      "sha256": "9f959f778c2b55f48c9cdb70736110701d12cc714362e4ea99f324f355ba6dec",
+      "title": "Dependency restoration implementation"
+    },
+    {
+      "number": 72,
+      "source_id": "S-CI",
+      "id": "S-CI",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/CI.md",
+      "path": "docs/CI.md",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 2712,
+      "sha256": "e4ba34a1739651cd076c7323f27511f8434aefe66ef6e473b58739b88c3da5e4",
+      "title": "Evidence verification scope and continuous integration"
+    },
+    {
+      "number": 73,
+      "source_id": "S-INPUTS",
+      "id": "S-INPUTS",
+      "url_or_package_path": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+      "path": "study/INPUT_SHA256.json",
+      "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "bytes": 1827,
+      "sha256": "d0918232e0f2f5a68255aed08f47b65078364ffb02f3facdc77f05224565c12d",
+      "title": "Original dependency archive hash manifest"
+    },
+    {
+      "number": 74,
+      "source_id": "S-PAYLOAD",
+      "id": "S-PAYLOAD",
+      "url_or_package_path": "supporting/portable/PAYLOAD_MANIFEST.json",
+      "title": "Portable payload manifest"
+    },
+    {
+      "number": 75,
+      "source_id": "S-ARCHIVE",
+      "id": "S-ARCHIVE",
+      "url_or_package_path": "supporting/portable/receipts/ARCHIVE_VERIFICATION.json",
+      "title": "Original archive verification receipt"
+    },
+    {
+      "number": 76,
+      "source_id": "D-UK-LICENSE",
+      "id": "D-UK-LICENSE",
+      "kind": "license",
+      "title": "NGED Open Data Licence",
+      "publisher": "National Grid Electricity Distribution",
+      "year": 2020,
+      "year_note": "Official page says latest version December 2020.",
+      "url": "https://commercial.nationalgrid.co.uk/open-data-licence",
+      "other_urls": [],
+      "verified": "OGL v3-based terms apply to datasets marked Open; reuse/adaptation permitted subject to conditions, including NGED acknowledgement and no endorsement.",
+      "usage_status": "license_reference",
+      "license_or_access": "Specific applicability established by D-UK record.",
+      "limits": [
+        "Do not infer blanket coverage of third-party rights or personal data."
+      ],
+      "url_or_package_path": "https://commercial.nationalgrid.co.uk/open-data-licence"
+    },
+    {
+      "number": 77,
+      "source_id": "S-RELEASE",
+      "id": "S-RELEASE",
+      "url_or_package_path": "supporting/release_verification.json",
+      "title": "WorldMechanics release verification receipt"
+    }
+  ]
+}

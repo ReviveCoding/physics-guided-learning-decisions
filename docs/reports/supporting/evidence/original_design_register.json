@@ -1,0 +1,602 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Original-project design and contribution map across twelve research topics.",
+  "evidence_policy": "Document-verified designs and historically reported execution. No new experiment or original-array replay.",
+  "scope_index": [
+    {
+      "number": 1,
+      "name": "프로젝트 정의·개발 동기",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-TW-01",
+        "OD-TW-02",
+        "OD-MAP-01",
+        "OD-PRE-03",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "목적·목표·요구사항",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-PC-04",
+        "OD-TW-01",
+        "OD-TW-03",
+        "OD-MAP-02",
+        "OD-PRE-03"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "관련 연구·핵심 기여",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-PC-02",
+        "OD-PC-03",
+        "OD-TW-02",
+        "OD-MAP-01",
+        "OD-PRE-02",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "데이터·품질",
+      "design_ids": [
+        "OD-TW-01",
+        "OD-TW-04",
+        "OD-MAP-01",
+        "OD-MAP-03",
+        "OD-PRE-01"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "모델링·방법론·설계 선택",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-PC-02",
+        "OD-PC-03",
+        "OD-PC-04",
+        "OD-TW-01",
+        "OD-TW-02",
+        "OD-TW-03",
+        "OD-MAP-01",
+        "OD-MAP-02",
+        "OD-PRE-02",
+        "OD-PRE-03"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "모델 구조·구성요소",
+      "design_ids": [
+        "OD-PC-02",
+        "OD-PC-03",
+        "OD-TW-02",
+        "OD-MAP-01",
+        "OD-PRE-02"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "기술·구현·역량",
+      "design_ids": [
+        "OD-PC-03",
+        "OD-PC-04",
+        "OD-TW-01",
+        "OD-MAP-01",
+        "OD-MAP-02",
+        "OD-MAP-03",
+        "OD-PRE-01",
+        "OD-PRE-02",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "실험 설계·평가방법·타당성",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-PC-02",
+        "OD-PC-03",
+        "OD-PC-04",
+        "OD-TW-01",
+        "OD-TW-02",
+        "OD-TW-03",
+        "OD-TW-04",
+        "OD-MAP-01",
+        "OD-MAP-02",
+        "OD-MAP-03",
+        "OD-PRE-01",
+        "OD-PRE-02",
+        "OD-PRE-03",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "결과·정량 성과",
+      "design_ids": [
+        "OD-PC-02",
+        "OD-PC-04",
+        "OD-TW-02",
+        "OD-TW-03",
+        "OD-TW-04",
+        "OD-MAP-02",
+        "OD-PRE-03",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "해석·현재 상태·검증 수준·한계",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-PC-02",
+        "OD-PC-03",
+        "OD-PC-04",
+        "OD-TW-02",
+        "OD-TW-03",
+        "OD-TW-04",
+        "OD-MAP-02",
+        "OD-MAP-03",
+        "OD-PRE-01",
+        "OD-PRE-02",
+        "OD-PRE-03",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "재현성·근거 추적",
+      "design_ids": [
+        "OD-TW-01",
+        "OD-TW-04",
+        "OD-MAP-03",
+        "OD-PRE-01",
+        "OD-PRE-02",
+        "OD-WM-01"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "향후 개선·확장",
+      "design_ids": [
+        "OD-PC-01",
+        "OD-PC-04",
+        "OD-TW-03",
+        "OD-PRE-03"
+      ]
+    }
+  ],
+  "design_contributions": [
+    {
+      "id": "OD-PC-01",
+      "project": "Physical-Causal Interpretability",
+      "type": "constructive_information_limit",
+      "contribution": "Two physically distinct states produce the same observed history but opposite effects of the same P intervention. Under the stated equal prior, a history-only sign rule cannot exceed 50% on that pair.",
+      "report_scope_numbers": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "source": {
+        "source_id": "ORIG-PC",
+        "pages": [
+          6,
+          7,
+          10,
+          11,
+          24
+        ],
+        "sections": [],
+        "sha256": "f61ac4771dd5853dc3ceef7aa9206f436a414a8172a3ddc4d4d93c9e4640d129"
+      },
+      "limits": "A finite constructed witness. It is not an estimate of field prevalence and not a theorem forbidding all alternative observations.",
+      "later_relevance": "Motivates explicit sensor/probing contracts and prevents attributing information absence solely to model capacity."
+    },
+    {
+      "id": "OD-PC-02",
+      "project": "Physical-Causal Interpretability",
+      "type": "physical_model_and_controlled_architecture",
+      "contribution": "A shared candidate-state distribution feeds factual prediction and intervention through a specified physical decoder; a 2x2 shared/parallel and edge/swap design isolates parts of the modeling choice.",
+      "report_scope_numbers": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "source": {
+        "source_id": "ORIG-PC",
+        "pages": [
+          12,
+          13,
+          22,
+          23
+        ],
+        "sections": [],
+        "sha256": "f61ac4771dd5853dc3ceef7aa9206f436a414a8172a3ddc4d4d93c9e4640d129"
+      },
+      "limits": "Equal-update gains do not establish equal-CPU advantage or superiority over matched untrained physics. Identity substitution is weaker than nuisance-null protection.",
+      "later_relevance": "Connects original F/J positives to later output projection and stronger native controls."
+    },
+    {
+      "id": "OD-PC-03",
+      "project": "Physical-Causal Interpretability",
+      "type": "mechanism_test_design",
+      "contribution": "Separate discovery, selection, calibration, adapter training and final roots; compare erasure/rescue and targeted, generic, wrong, random and direct-output corrections with matched ranks and parameter counts.",
+      "report_scope_numbers": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "source": {
+        "source_id": "ORIG-PC",
+        "pages": [
+          14,
+          15,
+          20,
+          23
+        ],
+        "sections": [],
+        "sha256": "f61ac4771dd5853dc3ceef7aa9206f436a414a8172a3ddc4d4d93c9e4640d129"
+      },
+      "limits": "Four primary composite claims fail in R6; probe accuracy and native-relative correction gains do not establish unique causal necessity.",
+      "later_relevance": "Explains why v0.11 selected-checkpoint success and later matched-output failures answer different questions."
+    },
+    {
+      "id": "OD-PC-04",
+      "project": "Physical-Causal Interpretability",
+      "type": "cost_and_target_contract",
+      "contribution": "Distinguish label acquisition proxies from actual batch retraining gain, and report fixed updates, reusable-scorer time and first-use scorer-development cost separately.",
+      "report_scope_numbers": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "source": {
+        "source_id": "ORIG-PC",
+        "pages": [
+          8,
+          9,
+          11,
+          19,
+          25
+        ],
+        "sections": [],
+        "sha256": "f61ac4771dd5853dc3ceef7aa9206f436a414a8172a3ddc4d4d93c9e4640d129"
+      },
+      "limits": "Six evaluation pools limit uncertainty. Amortized benefit is not a first-use efficiency guarantee.",
+      "later_relevance": "Supports the later insistence on actual generated versus used budgets and measured cost scope."
+    },
+    {
+      "id": "OD-TW-01",
+      "project": "TwinResolve",
+      "type": "information_and_budget_contract",
+      "contribution": "Hide unpurchased observations, enforce event-time availability, match correction/update budgets, and score alternatives on common futures with panel-level pairing.",
+      "report_scope_numbers": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        11
+      ],
+      "source": {
+        "source_id": "ORIG-TWIN",
+        "pages": [
+          3,
+          4,
+          5,
+          8,
+          10
+        ],
+        "sections": [],
+        "sha256": "2542cc9cd8c9a0ebe04ed037f0984be967b3941242eac07377065f900d3ec301"
+      },
+      "limits": "Simulated potential outcomes and empirical calibration do not imply real logged policies provide all counterfactual outcomes.",
+      "later_relevance": "WM query routing inherits the observation and fixed-controller boundaries."
+    },
+    {
+      "id": "OD-TW-02",
+      "project": "TwinResolve",
+      "type": "censored_measurement_model",
+      "contribution": "Treat command-limited current as a censored observation of latent acceptance rather than an exact latent-state label, and separate censoring from clock representation.",
+      "report_scope_numbers": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "source": {
+        "source_id": "ORIG-TWIN",
+        "pages": [
+          14,
+          16
+        ],
+        "sections": [],
+        "sha256": "2542cc9cd8c9a0ebe04ed037f0984be967b3941242eac07377065f900d3ec301"
+      },
+      "limits": "The approximately 69% synthetic gain belongs to censoring; the opportunity clock has nearly identical MAE to wall time. Simple EM is stronger than the separately tested small LSTM.",
+      "related_performance_claims": [
+        "OTW-10",
+        "OTW-11"
+      ]
+    },
+    {
+      "id": "OD-TW-03",
+      "project": "TwinResolve",
+      "type": "constrained_reallocation_design",
+      "contribution": "An original study limits extra control to at most two daily exchanges and evaluates both energy improvement and worst-decile loss on distinct training, development, calibration and holdout days.",
+      "report_scope_numbers": [
+        2,
+        5,
+        8,
+        9,
+        10,
+        12
+      ],
+      "source": {
+        "source_id": "ORIG-TWIN",
+        "pages": [
+          16
+        ],
+        "sections": [],
+        "sha256": "2542cc9cd8c9a0ebe04ed037f0984be967b3941242eac07377065f900d3ec301"
+      },
+      "limits": "The documented study requirements pass for 6-8 Wh/vehicle gains with small added cost. This does not assert the direction-specific estimator beats every matched score or that all later controllers pass.",
+      "related_performance_claims": [
+        "OTW-16"
+      ],
+      "later_relevance": "Its outcome is separate from v0.16 selection among no_query/teacher/on_cost on fresh simulator roots."
+    },
+    {
+      "id": "OD-TW-04",
+      "project": "TwinResolve",
+      "type": "signed_harm_and_source_correction",
+      "contribution": "Report gross gains, losses, protected references, cost and individual harm alongside mean unmet energy; preserve corrected harm reconstructed from demand and delivered energy.",
+      "report_scope_numbers": [
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source": {
+        "source_id": "ORIG-TWIN",
+        "pages": [
+          23,
+          25,
+          27,
+          28
+        ],
+        "sections": [],
+        "sha256": "2542cc9cd8c9a0ebe04ed037f0984be967b3941242eac07377065f900d3ec301"
+      },
+      "limits": "Large session-position counts do not replace independent panels; corrected harm still exceeds the registered cap for FULL.",
+      "related_performance_claims": [
+        "OTW-18"
+      ]
+    },
+    {
+      "id": "OD-MAP-01",
+      "project": "MAPSCALE Segmentation Refinement",
+      "type": "candidate_support_and_attribution",
+      "contribution": "Separate original masks, near dilation rings and new candidates; remove overlap in support and keep source attribution so recovered pixels are not double counted.",
+      "report_scope_numbers": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source": {
+        "source_id": "ORIG-MAP",
+        "pages": [
+          4,
+          5,
+          6
+        ],
+        "sections": [],
+        "sha256": "fd297e9f671d1d6c712506e5cbbed9a93845fcf8c3af285892e247caf5e7af6a"
+      },
+      "limits": "Semantic connected regions are not tracked objects; geometric support expansion alone does not prove broad recovery of fully missed lanes.",
+      "later_relevance": "Connects original candidate availability to later raw/repair menu and selector experiments."
+    },
+    {
+      "id": "OD-MAP-02",
+      "project": "MAPSCALE Segmentation Refinement",
+      "type": "location_identity_preservation",
+      "contribution": "Use exact true-positive pixel identity under RECOVERY_A0 and STRICT_R2; new true positives cannot offset loss of protected positions.",
+      "report_scope_numbers": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source": {
+        "source_id": "ORIG-MAP",
+        "pages": [
+          23
+        ],
+        "sections": [],
+        "sha256": "fd297e9f671d1d6c712506e5cbbed9a93845fcf8c3af285892e247caf5e7af6a"
+      },
+      "limits": "Profiles protect different references and are not mandatory filters for retrospective headline maxima. The three-seed cleanup comparison is a separate constrained estimand.",
+      "related_performance_claims": [
+        "OMP-04"
+      ]
+    },
+    {
+      "id": "OD-MAP-03",
+      "project": "MAPSCALE Segmentation Refinement",
+      "type": "execution_and_resource_accounting",
+      "contribution": "Retain all 180 registered arm-model statuses, 123 completed fits, 1826 policy/cohort rows, metric availability, source hashes and incomplete resource observations.",
+      "report_scope_numbers": [
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "source": {
+        "source_id": "ORIG-MAP",
+        "pages": [
+          2,
+          24,
+          25,
+          28
+        ],
+        "sections": [],
+        "sha256": "fd297e9f671d1d6c712506e5cbbed9a93845fcf8c3af285892e247caf5e7af6a"
+      },
+      "limits": "Independent evaluations remain zero; active compute and checkpoint times overlap and cannot be summed as elapsed wall time. 319 software tests do not establish independent generalization.",
+      "later_relevance": "Supports a complete research ledger without counting unexecuted or ineligible arms as successful results."
+    },
+    {
+      "id": "OD-PRE-01",
+      "project": "PrePlan-RiskFM",
+      "type": "scene_and_person_unit_control",
+      "contribution": "Separate scenario/person groups, restore low-speed windows, compare scene-macro and window-weighted metrics, and explicitly mark previously inspected scenes exploratory.",
+      "report_scope_numbers": [
+        4,
+        7,
+        8,
+        10,
+        11
+      ],
+      "source": {
+        "source_id": "ORIG-PRE",
+        "pages": [],
+        "sections": [
+          "§3",
+          "§7",
+          "§8 E1/E2",
+          "§12"
+        ],
+        "sha256": "05676dc125c209702d09cfe00d677ca6a690838d1b99247b3e12559823c92241"
+      },
+      "limits": "Five scenes provide little top-level uncertainty information; 4419 overlapping windows are not independent holdout scenes.",
+      "related_performance_claims": [
+        "OPR-02",
+        "OPR-05"
+      ]
+    },
+    {
+      "id": "OD-PRE-02",
+      "project": "PrePlan-RiskFM",
+      "type": "ground_truth_free_selection_correction",
+      "contribution": "Discard the initial GT-error-based gate and keep the final gate using only observed speed and disagreement between CV and residual predictions.",
+      "report_scope_numbers": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "source": {
+        "source_id": "ORIG-PRE",
+        "pages": [],
+        "sections": [
+          "§4.4",
+          "§8 E4/E7/E8",
+          "§10",
+          "§11"
+        ],
+        "sha256": "05676dc125c209702d09cfe00d677ca6a690838d1b99247b3e12559823c92241"
+      },
+      "limits": "The corrected gate has no demonstrated independent field superiority; its small five-scene CI includes zero.",
+      "related_performance_claims": [
+        "OPR-02"
+      ]
+    },
+    {
+      "id": "OD-PRE-03",
+      "project": "PrePlan-RiskFM",
+      "type": "prediction_calibration_decision_separation",
+      "contribution": "Measure point error, nominal radial coverage, envelope size, false-greenlight proxy and progress separately, exposing that risk reduction can cost progress and calibration can fail under scene shift.",
+      "report_scope_numbers": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12
+      ],
+      "source": {
+        "source_id": "ORIG-PRE",
+        "pages": [],
+        "sections": [
+          "§1",
+          "§4.3",
+          "§4.5",
+          "§8 E6",
+          "§9"
+        ],
+        "sha256": "05676dc125c209702d09cfe00d677ca6a690838d1b99247b3e12559823c92241"
+      },
+      "limits": "Circle geometry and straight-line toy actions do not establish collision safety, road-feasible motion or reactive closed-loop driving.",
+      "related_performance_claims": [
+        "OPR-03",
+        "OPR-05"
+      ]
+    },
+    {
+      "id": "OD-WM-01",
+      "project": "WorldMechanics continuation",
+      "type": "historical_bridge",
+      "contribution": "The version timeline preserves evaluator construction, learning, matched controls, fresh confirmation, stronger comparators and stopped branches as different achievements.",
+      "report_scope_numbers": [
+        1,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source": {
+        "urls": [
+          "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md",
+          "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v03/twinresolve/METHOD_KO.md",
+          "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/twinresolve/RESULTS_KO.md",
+          "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/docs/Implementation_and_Results_KO.md",
+          "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md"
+        ]
+      },
+      "limits": "v0.01 is not new training; early Twin repeated futures are not fresh support; later failure does not erase earlier comparator-specific gains.",
+      "later_relevance": "Reuse the existing 16-version timeline and 8 historical quantitative anchors rather than rewriting them."
+    }
+  ],
+  "original_vs_new_goal_columns": [
+    "stated_original_requirement",
+    "observed_original_status",
+    "proposed_next_requirement"
+  ]
+}

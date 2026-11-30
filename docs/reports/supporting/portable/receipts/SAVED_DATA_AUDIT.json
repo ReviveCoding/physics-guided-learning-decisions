@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "python": "3.12.14",
+  "git_commit": null,
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "manifest": {
+    "files_verified": 506,
+    "manifest_sha256": "85579ac9f1f789d9e785ebdf20e4640d87c8c9d652aa7474b940f8e88cf084e8",
+    "complete_coverage": true
+  },
+  "formats": {
+    "json_files": 36,
+    "npz_files": 328,
+    "npz_arrays": 2633,
+    "result_npz_files": 327,
+    "result_npz_arrays": 2631,
+    "study_python_files_compiled": 13,
+    "verification_script_compiled": true,
+    "pickle_loading": false
+  },
+  "audit": {
+    "checks_passed": 223,
+    "audit_matches_saved": true,
+    "diagnostics_match_saved": true,
+    "diagnostics_identical": true,
+    "numeric_relative_tolerance": 1e-10,
+    "numeric_absolute_tolerance": 1e-10,
+    "elapsed_seconds": 3.138,
+    "stdout": "v16 audit 223 / 223 []",
+    "historical_seed_source": "historical_registry.npz",
+    "execution_directory": "temporary copy",
+    "full_training_repeated": false
+  },
+  "source_unchanged": true
+}

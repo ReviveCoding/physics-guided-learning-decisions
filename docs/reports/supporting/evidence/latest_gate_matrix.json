@@ -1,0 +1,4134 @@
+{
+  "schema_version": "1.0",
+  "evidence_commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "purpose": "Atomic recorded gate requirements, exact observations, thresholds, units and composition.",
+  "gates": [
+    {
+      "id": "PRE_GAIN",
+      "branch": "preplan",
+      "requirement": "Every replica has positive mean progress gain versus ordinary.",
+      "verification_method": "Recompute action progress, actual-margin sign and changed-support headroom from saved choices and truth.",
+      "observations": [
+        {
+          "replica": 0,
+          "stage": "confirmation",
+          "value": 0.0859375,
+          "units": "m per cohort root",
+          "operator": "gt",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_0",
+              "path": "study/results/preplan/rep0.json",
+              "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+              "json_pointer": "/confirmation/learned/gain"
+            }
+          ]
+        },
+        {
+          "replica": 1,
+          "stage": "confirmation",
+          "value": 0.0,
+          "units": "m per cohort root",
+          "operator": "gt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_1",
+              "path": "study/results/preplan/rep1.json",
+              "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+              "json_pointer": "/confirmation/learned/gain"
+            }
+          ]
+        },
+        {
+          "replica": 2,
+          "stage": "confirmation",
+          "value": 0.015625,
+          "units": "m per cohort root",
+          "operator": "gt",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_2",
+              "path": "study/results/preplan/rep2.json",
+              "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+              "json_pointer": "/confirmation/learned/gain"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "A positive95% interval lower endpoint is not an explicit promotion requirement.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch1"
+        },
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.assess",
+              "start_line": 44,
+              "end_line": 47
+            }
+          ]
+        },
+        {
+          "source_id": "AUDIT_CODE",
+          "path": "study/code/audit.py",
+          "sha256": "a8b033668fa0fa208c68e78fb9dee83fdbbbc0d4ade6fda950e88c5075022fda",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/audit.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "PrePlan passed list"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRE_NEW_UNSAFE",
+      "branch": "preplan",
+      "requirement": "Every replica has zero newly unsafe actions versus ordinary.",
+      "verification_method": "Recompute action progress, actual-margin sign and changed-support headroom from saved choices and truth.",
+      "observations": [
+        {
+          "replica": 0,
+          "stage": "confirmation",
+          "value": 1,
+          "units": "root count",
+          "operator": "eq",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_0",
+              "path": "study/results/preplan/rep0.json",
+              "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+              "json_pointer": "/confirmation/learned/new_unsafe"
+            }
+          ]
+        },
+        {
+          "replica": 1,
+          "stage": "confirmation",
+          "value": 0,
+          "units": "root count",
+          "operator": "eq",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_1",
+              "path": "study/results/preplan/rep1.json",
+              "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+              "json_pointer": "/confirmation/learned/new_unsafe"
+            }
+          ]
+        },
+        {
+          "replica": 2,
+          "stage": "confirmation",
+          "value": 1,
+          "units": "root count",
+          "operator": "eq",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_2",
+              "path": "study/results/preplan/rep2.json",
+              "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+              "json_pointer": "/confirmation/learned/new_unsafe"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "A positive95% interval lower endpoint is not an explicit promotion requirement.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch1"
+        },
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.assess",
+              "start_line": 44,
+              "end_line": 47
+            }
+          ]
+        },
+        {
+          "source_id": "AUDIT_CODE",
+          "path": "study/code/audit.py",
+          "sha256": "a8b033668fa0fa208c68e78fb9dee83fdbbbc0d4ade6fda950e88c5075022fda",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/audit.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "PrePlan passed list"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRE_HEADROOM",
+      "branch": "preplan",
+      "requirement": "Every replica has changed-support truth-safe headroom at least0.05m per whole-cohort root.",
+      "verification_method": "Recompute action progress, actual-margin sign and changed-support headroom from saved choices and truth.",
+      "observations": [
+        {
+          "replica": 0,
+          "stage": "confirmation",
+          "value": 0.078125,
+          "units": "m per cohort root",
+          "operator": "ge",
+          "threshold": 0.05,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_0",
+              "path": "study/results/preplan/rep0.json",
+              "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+              "json_pointer": "/confirmation/learned/headroom"
+            }
+          ]
+        },
+        {
+          "replica": 1,
+          "stage": "confirmation",
+          "value": 0.0,
+          "units": "m per cohort root",
+          "operator": "ge",
+          "threshold": 0.05,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_1",
+              "path": "study/results/preplan/rep1.json",
+              "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+              "json_pointer": "/confirmation/learned/headroom"
+            }
+          ]
+        },
+        {
+          "replica": 2,
+          "stage": "confirmation",
+          "value": 0.0078125,
+          "units": "m per cohort root",
+          "operator": "ge",
+          "threshold": 0.05,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "PRE_RESULT_2",
+              "path": "study/results/preplan/rep2.json",
+              "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+              "json_pointer": "/confirmation/learned/headroom"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "A positive95% interval lower endpoint is not an explicit promotion requirement.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch1"
+        },
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.assess",
+              "start_line": 44,
+              "end_line": 47
+            }
+          ]
+        },
+        {
+          "source_id": "AUDIT_CODE",
+          "path": "study/code/audit.py",
+          "sha256": "a8b033668fa0fa208c68e78fb9dee83fdbbbc0d4ade6fda950e88c5075022fda",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/audit.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "PrePlan passed list"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAP_SIMPLE_ID_RAW",
+      "branch": "mapscale",
+      "requirement": "simple: ID8 mean candidate minus raw has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "raw",
+          "arm": "simple",
+          "value": 0.007629415130949616,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/simple/contrasts/raw/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "raw",
+          "arm": "simple",
+          "value": 0.004654910222669017,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/contrasts/raw/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_SIMPLE_ID_FULL19",
+      "branch": "mapscale",
+      "requirement": "simple: ID8 mean candidate minus full19 has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "full19",
+          "arm": "simple",
+          "value": 0.0,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/simple/contrasts/full19/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "full19",
+          "arm": "simple",
+          "value": 0.0,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/contrasts/full19/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_SIMPLE_ID_UNION",
+      "branch": "mapscale",
+      "requirement": "simple: ID8 mean candidate minus union has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "union",
+          "arm": "simple",
+          "value": 0.0006612323396472555,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/simple/contrasts/union/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "union",
+          "arm": "simple",
+          "value": -0.0002910055365222038,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/contrasts/union/1"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_SIMPLE_LEGACY",
+      "branch": "mapscale",
+      "requirement": "simple: each legacy condition mean must be no worse than repair by more than0.001F1.",
+      "verification_method": "Condition-wise point means, not an interval gate.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "arm": "simple",
+          "condition": "legacy_clean",
+          "candidate": 0.9905556288733877,
+          "comparator": 0.9980861894776552,
+          "difference": -0.007530560604267489,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/simple/conditions/legacy_clean"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "arm": "simple",
+          "condition": "legacy_noise",
+          "candidate": 0.9365472208955321,
+          "comparator": 0.9365472208955321,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/simple/conditions/legacy_noise"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/repair/conditions/legacy_noise"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "simple",
+          "condition": "legacy_clean",
+          "candidate": 0.9878461277306542,
+          "comparator": 0.9976040049087024,
+          "difference": -0.009757877178048213,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/conditions/legacy_clean"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "simple",
+          "condition": "legacy_noise",
+          "candidate": 0.9298604409995018,
+          "comparator": 0.9298604409995018,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/conditions/legacy_noise"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/repair/conditions/legacy_noise"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_SIMPLE_OOD",
+      "branch": "mapscale",
+      "requirement": "simple: each ood condition mean must be no worse than raw by more than0.001F1.",
+      "verification_method": "Condition-wise point means, not an interval gate.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "arm": "simple",
+          "condition": "periodic_ood_clean_high",
+          "candidate": 0.1788433586603849,
+          "comparator": 0.4255002089988286,
+          "difference": -0.24665685033844373,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/conditions/periodic_ood_clean_high"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_clean_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "simple",
+          "condition": "periodic_ood_clean_low",
+          "candidate": 0.11857810241590046,
+          "comparator": 0.4255002089988286,
+          "difference": -0.3069221065829282,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/conditions/periodic_ood_clean_low"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_clean_low"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "simple",
+          "condition": "periodic_ood_noise_high",
+          "candidate": 0.4255002089988286,
+          "comparator": 0.4255002089988286,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/conditions/periodic_ood_noise_high"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_noise_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "simple",
+          "condition": "periodic_ood_noise_low",
+          "candidate": 0.4255002089988286,
+          "comparator": 0.4255002089988286,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/simple/conditions/periodic_ood_noise_low"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_noise_low"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "No OOD views exist in primary development/calibration; their ood_ok=true is not an observed OOD pass.",
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_PAIR_ID_RAW",
+      "branch": "mapscale",
+      "requirement": "pair: ID8 mean candidate minus raw has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "raw",
+          "arm": "pair",
+          "value": 0.008744231830533142,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/pair/contrasts/raw/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "raw",
+          "arm": "pair",
+          "value": 0.0065461016402364805,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/contrasts/raw/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_PAIR_ID_FULL19",
+      "branch": "mapscale",
+      "requirement": "pair: ID8 mean candidate minus full19 has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "full19",
+          "arm": "pair",
+          "value": 0.0001536304394880825,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/pair/contrasts/full19/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "full19",
+          "arm": "pair",
+          "value": 0.0005748933859016233,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/contrasts/full19/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_PAIR_ID_UNION",
+      "branch": "mapscale",
+      "requirement": "pair: ID8 mean candidate minus union has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "union",
+          "arm": "pair",
+          "value": 0.001320991561752573,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/pair/contrasts/union/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "union",
+          "arm": "pair",
+          "value": 0.0010877237307600454,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/contrasts/union/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_PAIR_LEGACY",
+      "branch": "mapscale",
+      "requirement": "pair: each legacy condition mean must be no worse than repair by more than0.001F1.",
+      "verification_method": "Condition-wise point means, not an interval gate.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "arm": "pair",
+          "condition": "legacy_clean",
+          "candidate": 0.9905556288733877,
+          "comparator": 0.9980861894776552,
+          "difference": -0.007530560604267489,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/pair/conditions/legacy_clean"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "arm": "pair",
+          "condition": "legacy_noise",
+          "candidate": 0.9365472208955321,
+          "comparator": 0.9365472208955321,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/pair/conditions/legacy_noise"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/repair/conditions/legacy_noise"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "pair",
+          "condition": "legacy_clean",
+          "candidate": 0.9878461277306542,
+          "comparator": 0.9976040049087024,
+          "difference": -0.009757877178048213,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/conditions/legacy_clean"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "pair",
+          "condition": "legacy_noise",
+          "candidate": 0.9298604409995018,
+          "comparator": 0.9298604409995018,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/conditions/legacy_noise"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/repair/conditions/legacy_noise"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_PAIR_OOD",
+      "branch": "mapscale",
+      "requirement": "pair: each ood condition mean must be no worse than raw by more than0.001F1.",
+      "verification_method": "Condition-wise point means, not an interval gate.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "arm": "pair",
+          "condition": "periodic_ood_clean_high",
+          "candidate": 0.1788433586603849,
+          "comparator": 0.4255002089988286,
+          "difference": -0.24665685033844373,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/conditions/periodic_ood_clean_high"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_clean_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "pair",
+          "condition": "periodic_ood_clean_low",
+          "candidate": 0.11857810241590046,
+          "comparator": 0.4255002089988286,
+          "difference": -0.3069221065829282,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/conditions/periodic_ood_clean_low"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_clean_low"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "pair",
+          "condition": "periodic_ood_noise_high",
+          "candidate": 0.4255002089988286,
+          "comparator": 0.4255002089988286,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/conditions/periodic_ood_noise_high"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_noise_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "pair",
+          "condition": "periodic_ood_noise_low",
+          "candidate": 0.4255002089988286,
+          "comparator": 0.4255002089988286,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/pair/conditions/periodic_ood_noise_low"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_noise_low"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "No OOD views exist in primary development/calibration; their ood_ok=true is not an observed OOD pass.",
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_EXTRA_ID_RAW",
+      "branch": "mapscale",
+      "requirement": "extra: ID8 mean candidate minus raw has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "raw",
+          "arm": "extra",
+          "value": 0.009682383310418543,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/extra/contrasts/raw/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "raw",
+          "arm": "extra",
+          "value": 0.0072625293961313285,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/contrasts/raw/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_EXTRA_ID_FULL19",
+      "branch": "mapscale",
+      "requirement": "extra: ID8 mean candidate minus full19 has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "full19",
+          "arm": "extra",
+          "value": 0.0008105637710594968,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/extra/contrasts/full19/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "full19",
+          "arm": "extra",
+          "value": 0.0013120682088645747,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/contrasts/full19/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_EXTRA_ID_UNION",
+      "branch": "mapscale",
+      "requirement": "extra: ID8 mean candidate minus union has one-sided99% lower>=0 in calibration and confirmation.",
+      "verification_method": "Average eight paired condition differences within root, then4000 percentile bootstrap draws.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "comparator": "union",
+          "arm": "extra",
+          "value": 0.0024288699650792376,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/extra/contrasts/union/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "comparator": "union",
+          "arm": "extra",
+          "value": 0.0022067196933445686,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/contrasts/union/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_EXTRA_LEGACY",
+      "branch": "mapscale",
+      "requirement": "extra: each legacy condition mean must be no worse than repair by more than0.001F1.",
+      "verification_method": "Condition-wise point means, not an interval gate.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "arm": "extra",
+          "condition": "legacy_clean",
+          "candidate": 0.9980861894776552,
+          "comparator": 0.9980861894776552,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/extra/conditions/legacy_clean"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "arm": "extra",
+          "condition": "legacy_noise",
+          "candidate": 0.9365472208955321,
+          "comparator": 0.9365472208955321,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/extra/conditions/legacy_noise"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/calibration/repair/conditions/legacy_noise"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "extra",
+          "condition": "legacy_clean",
+          "candidate": 0.9976040049087024,
+          "comparator": 0.9976040049087024,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/conditions/legacy_clean"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "extra",
+          "condition": "legacy_noise",
+          "candidate": 0.9298604409995018,
+          "comparator": 0.9298604409995018,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/conditions/legacy_noise"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/repair/conditions/legacy_noise"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "MAP_EXTRA_OOD",
+      "branch": "mapscale",
+      "requirement": "extra: each ood condition mean must be no worse than raw by more than0.001F1.",
+      "verification_method": "Condition-wise point means, not an interval gate.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "arm": "extra",
+          "condition": "periodic_ood_clean_high",
+          "candidate": 0.1788433586603849,
+          "comparator": 0.4255002089988286,
+          "difference": -0.24665685033844373,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/conditions/periodic_ood_clean_high"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_clean_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "extra",
+          "condition": "periodic_ood_clean_low",
+          "candidate": 0.11857810241590046,
+          "comparator": 0.4255002089988286,
+          "difference": -0.3069221065829282,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/conditions/periodic_ood_clean_low"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_clean_low"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "extra",
+          "condition": "periodic_ood_noise_high",
+          "candidate": 0.4255002089988286,
+          "comparator": 0.4255002089988286,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/conditions/periodic_ood_noise_high"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_noise_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "arm": "extra",
+          "condition": "periodic_ood_noise_low",
+          "candidate": 0.4255002089988286,
+          "comparator": 0.4255002089988286,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/extra/conditions/periodic_ood_noise_low"
+            },
+            {
+              "source_id": "MAP_RESULT",
+              "path": "study/results/mapscale/results.json",
+              "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+              "json_pointer": "/confirmation/raw/conditions/periodic_ood_noise_low"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "No OOD views exist in primary development/calibration; their ood_ok=true is not an observed OOD pass.",
+      "evidence": [
+        {
+          "source_id": "MAP_CODE",
+          "path": "study/code/mapscale.py",
+          "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+          "code_functions": [
+            {
+              "function": "evaluation",
+              "start_line": 47,
+              "end_line": 74
+            }
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch2"
+        }
+      ]
+    },
+    {
+      "id": "GUARD_ID_RAW",
+      "branch": "map_followup",
+      "requirement": "Guard ID8 minus raw lower99>=0 in both new roles.",
+      "verification_method": "4000 paired-root percentile bootstrap draws; no fit or threshold adjustment.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "value": 0.006562991981712727,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/contrasts/raw/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0.00715308721909571,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/contrasts/raw/1"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level contrasts and passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GUARD_ID_FULL19",
+      "branch": "map_followup",
+      "requirement": "Guard ID8 minus full19 lower99>=0 in both new roles.",
+      "verification_method": "4000 paired-root percentile bootstrap draws; no fit or threshold adjustment.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "value": -0.00030264713943291976,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/contrasts/full19/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": -0.0008229473104503289,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/contrasts/full19/1"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level contrasts and passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GUARD_ID_UNION",
+      "branch": "map_followup",
+      "requirement": "Guard ID8 minus union lower99>=0 in both new roles.",
+      "verification_method": "4000 paired-root percentile bootstrap draws; no fit or threshold adjustment.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "value": -0.00017979196537393132,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/contrasts/union/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0.00039674970855203373,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/contrasts/union/1"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level contrasts and passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GUARD_ID_V15",
+      "branch": "map_followup",
+      "requirement": "Guard ID8 minus v15 lower99>=0 in both new roles.",
+      "verification_method": "4000 paired-root percentile bootstrap draws; no fit or threshold adjustment.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "value": -3.451308587527375e-05,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/contrasts/v15/1"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": -0.00024097989352312208,
+          "units": "F1 fraction",
+          "operator": "ge",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/contrasts/v15/1"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level contrasts and passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GUARD_LEGACY",
+      "branch": "map_followup",
+      "requirement": "Every legacy condition is within0.001F1 of repair in both roles.",
+      "verification_method": "Condition-wise point means, all four OOD views actually present.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "condition": "legacy_clean",
+          "candidate": 0.9972294551861024,
+          "comparator": 0.9972294551861024,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/means/legacy_clean"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/controls/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "condition": "legacy_noise",
+          "candidate": 0.9339034140006355,
+          "comparator": 0.9339034140006355,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/means/legacy_noise"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/controls/repair/conditions/legacy_noise"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "condition": "legacy_clean",
+          "candidate": 0.9681364642773331,
+          "comparator": 0.9973575294815413,
+          "difference": -0.029221065204208196,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/means/legacy_clean"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/controls/repair/conditions/legacy_clean"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "condition": "legacy_noise",
+          "candidate": 0.9209856092103331,
+          "comparator": 0.9277784638587405,
+          "difference": -0.006792854648407398,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/means/legacy_noise"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/controls/repair/conditions/legacy_noise"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level ood and legacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GUARD_OOD",
+      "branch": "map_followup",
+      "requirement": "Every ood condition is within0.001F1 of raw in both roles.",
+      "verification_method": "Condition-wise point means, all four OOD views actually present.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "condition": "periodic_ood_clean_high",
+          "candidate": 0.4405819601876077,
+          "comparator": 0.4405819601876077,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/means/periodic_ood_clean_high"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/controls/raw/conditions/periodic_ood_clean_high"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "condition": "periodic_ood_clean_low",
+          "candidate": 0.4405819601876077,
+          "comparator": 0.4405819601876077,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/means/periodic_ood_clean_low"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/controls/raw/conditions/periodic_ood_clean_low"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "condition": "periodic_ood_noise_high",
+          "candidate": 0.4405819601876077,
+          "comparator": 0.4405819601876077,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/means/periodic_ood_noise_high"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/controls/raw/conditions/periodic_ood_noise_high"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "condition": "periodic_ood_noise_low",
+          "candidate": 0.4405819601876077,
+          "comparator": 0.4405819601876077,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/means/periodic_ood_noise_low"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/calibration/controls/raw/conditions/periodic_ood_noise_low"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "condition": "periodic_ood_clean_high",
+          "candidate": 0.4335537727913518,
+          "comparator": 0.4335537727913518,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/means/periodic_ood_clean_high"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/controls/raw/conditions/periodic_ood_clean_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "condition": "periodic_ood_clean_low",
+          "candidate": 0.4335537727913518,
+          "comparator": 0.4335537727913518,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/means/periodic_ood_clean_low"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/controls/raw/conditions/periodic_ood_clean_low"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "condition": "periodic_ood_noise_high",
+          "candidate": 0.4335537727913518,
+          "comparator": 0.4335537727913518,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/means/periodic_ood_noise_high"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/controls/raw/conditions/periodic_ood_noise_high"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "condition": "periodic_ood_noise_low",
+          "candidate": 0.4335537727913518,
+          "comparator": 0.4335537727913518,
+          "difference": 0.0,
+          "units": "F1 fraction",
+          "threshold": -0.001,
+          "operator": "ge",
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/means/periodic_ood_noise_low"
+            },
+            {
+              "source_id": "GUARD_RESULT",
+              "path": "study/results/map_guard/results.json",
+              "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+              "json_pointer": "/stages/confirmation/controls/raw/conditions/periodic_ood_noise_low"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "FOLLOWUP",
+          "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+          "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+        },
+        {
+          "source_id": "GUARD_CODE",
+          "path": "study/code/map_guard.py",
+          "sha256": "9a9bfa3ae891ff23f615bb4f8da5b626e39ef46f41aeaeffa147996dfc1010b3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/map_guard.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "module-level ood and legacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NATIVE_EFFECT_DIFF_UPPER_99",
+      "branch": "native",
+      "requirement": "Learned policy effect MAE minus output-router upper99 <−0.02A.",
+      "verification_method": "Paired roots,2000 draws; effect uses mean paired differences, null uses maximum of16 cell-command means after averaging two worlds.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "value": -0.028008429536819954,
+          "units": "A",
+          "operator": "lt",
+          "threshold": -0.02,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "NATIVE_RESULT",
+              "path": "study/results/native/results.json",
+              "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+              "json_pointer": "/stages/calibration/learned/effect_diff_upper_99"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": -0.016910724057441078,
+          "units": "A",
+          "operator": "lt",
+          "threshold": -0.02,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "NATIVE_RESULT",
+              "path": "study/results/native/results.json",
+              "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+              "json_pointer": "/stages/confirmation/learned/effect_diff_upper_99"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Development effect requirement is diagnostic; development selection filters only null upper then ranks effect mean.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch3"
+        },
+        {
+          "source_id": "PHY_V15",
+          "path": "WorldMechanics_v15_Experiments_2026-11-27.zip::project_methods_v15/physical_causal/run.py",
+          "sha256": "63b14fff8ad9a35eeb87f85479f8c3e6475af0ab9c875400920491e3e44033f8",
+          "immutable_url": null,
+          "archive_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v15_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "bootstrap_native",
+              "start_line": 132,
+              "end_line": 137
+            }
+          ]
+        },
+        {
+          "source_id": "NATIVE_CODE",
+          "path": "study/code/native.py",
+          "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "stage loop and final pass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NATIVE_IDENTITY_UPPER_99",
+      "branch": "native",
+      "requirement": "Maximum null-cell×command mean distortion upper99<=0.1A.",
+      "verification_method": "Paired roots,2000 draws; effect uses mean paired differences, null uses maximum of16 cell-command means after averaging two worlds.",
+      "observations": [
+        {
+          "stage": "calibration",
+          "value": 0.059458530341035744,
+          "units": "A",
+          "operator": "le",
+          "threshold": 0.1,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "NATIVE_RESULT",
+              "path": "study/results/native/results.json",
+              "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+              "json_pointer": "/stages/calibration/learned/identity_upper_99"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0.12623924754213747,
+          "units": "A",
+          "operator": "le",
+          "threshold": 0.1,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "NATIVE_RESULT",
+              "path": "study/results/native/results.json",
+              "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+              "json_pointer": "/stages/confirmation/learned/identity_upper_99"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Development effect requirement is diagnostic; development selection filters only null upper then ranks effect mean.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch3"
+        },
+        {
+          "source_id": "PHY_V15",
+          "path": "WorldMechanics_v15_Experiments_2026-11-27.zip::project_methods_v15/physical_causal/run.py",
+          "sha256": "63b14fff8ad9a35eeb87f85479f8c3e6475af0ab9c875400920491e3e44033f8",
+          "immutable_url": null,
+          "archive_sha256": "adfeca2ff612417b56aac63f708ca86654feb229865361da6ffe381824a6a241",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v15_Experiments_2026-11-27.zip",
+          "code_functions": [
+            {
+              "function": "bootstrap_native",
+              "start_line": 132,
+              "end_line": 137
+            }
+          ]
+        },
+        {
+          "source_id": "NATIVE_CODE",
+          "path": "study/code/native.py",
+          "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "stage loop and final pass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_PRECONF_RESPONSE_DELTA_A",
+      "branch": "output",
+      "requirement": "Primary response-error mean improves over raw by more than0.02A.",
+      "verification_method": "Frozen primary point eligibility on development and calibration.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": -0.02682477432572254,
+          "units": "A",
+          "operator": "lt",
+          "threshold": -0.02,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/development/points/natural_transition/response_delta_a"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": -0.04368930011984349,
+          "units": "A",
+          "operator": "lt",
+          "threshold": -0.02,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/calibration/points/natural_transition/response_delta_a"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "The confirmation risk gate allows conservative upper<=0.005; this earlier point-tail gate requires<=0.",
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "eligibility",
+              "start_line": 180,
+              "end_line": 181
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_PRECONF_MSE_DELTA_A2",
+      "branch": "output",
+      "requirement": "Primary factual MSE point difference does not increase.",
+      "verification_method": "Frozen primary point eligibility on development and calibration.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": -0.02023351641021057,
+          "units": "A^2",
+          "operator": "le",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/development/points/natural_transition/mse_delta_a2"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": -0.015102373131561585,
+          "units": "A^2",
+          "operator": "le",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/calibration/points/natural_transition/mse_delta_a2"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "The confirmation risk gate allows conservative upper<=0.005; this earlier point-tail gate requires<=0.",
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "eligibility",
+              "start_line": 180,
+              "end_line": 181
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_PRECONF_MAX_CELL_MAE_DELTA_A",
+      "branch": "output",
+      "requirement": "Maximum20cell MAE point increase<=0.1A.",
+      "verification_method": "Frozen primary point eligibility on development and calibration.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 0.03467846802410461,
+          "units": "A",
+          "operator": "le",
+          "threshold": 0.1,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/development/points/natural_transition/max_cell_mae_delta_a"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 0.030631604810303723,
+          "units": "A",
+          "operator": "le",
+          "threshold": 0.1,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/calibration/points/natural_transition/max_cell_mae_delta_a"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "The confirmation risk gate allows conservative upper<=0.005; this earlier point-tail gate requires<=0.",
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "eligibility",
+              "start_line": 180,
+              "end_line": 181
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_PRECONF_TAIL_RISK_DELTA",
+      "branch": "output",
+      "requirement": "Primary paired root-tail event point difference<=0.",
+      "verification_method": "Frozen primary point eligibility on development and calibration.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": -0.00125,
+          "units": "probability difference",
+          "operator": "le",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/development/points/natural_transition/tail_risk_delta"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 0.0005,
+          "units": "probability difference",
+          "operator": "le",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/calibration/points/natural_transition/tail_risk_delta"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "The confirmation risk gate allows conservative upper<=0.005; this earlier point-tail gate requires<=0.",
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "eligibility",
+              "start_line": 180,
+              "end_line": 181
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_PRECONF_SHAPE_POINTWISE_NONINCREASE",
+      "branch": "output",
+      "requirement": "Recorded shape-violation metric does not increase pointwise.",
+      "verification_method": "Frozen primary point eligibility on development and calibration.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": true,
+          "units": "boolean",
+          "operator": "eq",
+          "threshold": true,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/development/points/natural_transition/shape_pointwise_nonincrease"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": true,
+          "units": "boolean",
+          "operator": "eq",
+          "threshold": true,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/calibration/points/natural_transition/shape_pointwise_nonincrease"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "The confirmation risk gate allows conservative upper<=0.005; this earlier point-tail gate requires<=0.",
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "eligibility",
+              "start_line": 180,
+              "end_line": 181
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_CONFIRM_RESPONSE",
+      "branch": "output",
+      "requirement": "Response-error upper at q=.975 improves over raw by more than0.02A.",
+      "verification_method": "Stored primary confirmation inferential endpoint; stratified paired roots or conservative binomial bounds as specified.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": -0.03726990240700595,
+          "units": "A",
+          "operator": "lt",
+          "threshold": -0.02,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/confirmation/inference/response_interval/one_sided_upper"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            },
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            },
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_CONFIRM_MSE",
+      "branch": "output",
+      "requirement": "Factual MSE upper at q=.975 does not increase.",
+      "verification_method": "Stored primary confirmation inferential endpoint; stratified paired roots or conservative binomial bounds as specified.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": -0.014710616662422245,
+          "units": "A^2",
+          "operator": "le",
+          "threshold": 0,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/confirmation/inference/mse_interval/one_sided_upper"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            },
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            },
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_CONFIRM_CELLS",
+      "branch": "output",
+      "requirement": "Approximate simultaneous20cell factual MAE upper<=0.1A.",
+      "verification_method": "Stored primary confirmation inferential endpoint; stratified paired roots or conservative binomial bounds as specified.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": 0.03520954378038028,
+          "units": "A",
+          "operator": "le",
+          "threshold": 0.1,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/confirmation/inference/cells/max_upper_a"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            },
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            },
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_CONFIRM_TAIL",
+      "branch": "output",
+      "requirement": "Conservative one-sided95% paired risk-difference upper<=0.005probability.",
+      "verification_method": "Stored primary confirmation inferential endpoint; stratified paired roots or conservative binomial bounds as specified.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": 0.003545798503277427,
+          "units": "probability difference",
+          "operator": "le",
+          "threshold": 0.005,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/confirmation/inference/tail/conservative_one_sided_95_upper"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            },
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            },
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_CONFIRM_SHAPE",
+      "branch": "output",
+      "requirement": "Recorded shape-violation metric nonincrease.",
+      "verification_method": "Stored primary confirmation inferential endpoint; stratified paired roots or conservative binomial bounds as specified.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": true,
+          "units": "boolean",
+          "operator": "eq",
+          "threshold": true,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/confirmation/inference/shape_pointwise_nonincrease"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            },
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            },
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUTPUT_CONFIRM_FROZEN12",
+      "branch": "output",
+      "requirement": "Primary response error minus strong frozenv12 comparator upper at q=.975<=0.",
+      "verification_method": "Stored primary confirmation inferential endpoint; stratified paired roots or conservative binomial bounds as specified.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": 0.026875353895636382,
+          "units": "A",
+          "operator": "le",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "OUTPUT_RESULT",
+              "path": "study/results/output/results.json",
+              "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+              "json_pointer": "/stages/confirmation/response_minus_control/frozen12/one_sided_upper"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": null,
+      "evidence": [
+        {
+          "source_id": "PHY_V11",
+          "path": "WorldMechanics_v11_Code_Models_Results_2026-11-26.zip::project_methods_v11/physical_causal/run.py",
+          "sha256": "8ed46139b2794ea0696792cdc81e5b590adf424c7952d10190e617c3dbbd31b8",
+          "immutable_url": null,
+          "archive_sha256": "980384e1a20edf4eeb10a383ef98177e21f7d20a2bb47c1c7abca7ad7cc893eb",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v11_Code_Models_Results_2026-11-26.zip",
+          "code_functions": [
+            {
+              "function": "inferential",
+              "start_line": 187,
+              "end_line": 194
+            }
+          ]
+        },
+        {
+          "source_id": "PHY_V08",
+          "path": "WorldMechanics_v08_Experiments_2026-11-24.zip::project_methods_v08/physical_causal/method_v08.py",
+          "sha256": "a0db578a30e5516e0cc26a9da0352f23fb571ef01a405f49abd3795ea816c2c9",
+          "immutable_url": null,
+          "archive_sha256": "a7f11f5f0e2983c0f08db485bc56d36be39731c55a59296eb24c013481e887dc",
+          "integrity_reference_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+          "integrity_json_pointer": "/WorldMechanics_v08_Experiments_2026-11-24.zip",
+          "code_functions": [
+            {
+              "function": "boot",
+              "start_line": 140,
+              "end_line": 160
+            },
+            {
+              "function": "cell_guard",
+              "start_line": 163,
+              "end_line": 184
+            },
+            {
+              "function": "tail_comparison",
+              "start_line": 195,
+              "end_line": 211
+            }
+          ]
+        },
+        {
+          "source_id": "OUTPUT_CODE",
+          "path": "study/code/output.py",
+          "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_NO_QUERY_UPPER",
+      "branch": "twin",
+      "requirement": "Adjusted one-sided upper<0 versus no_query on development, calibration and confirmation.",
+      "verification_method": "Average32common futures per checkpoint-root, checkpoint-average root contrast for bootstrap; keep checkpoint directions separately.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 0.0010089935319358362,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/development/points/adaptive_20/contrasts/no_query/upper"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 0.0018185520200650986,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/calibration/points/adaptive_20/contrasts/no_query/upper"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0.002259364024098357,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/contrasts/no_query/upper"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Quantile1−.05/6 is the recorded rule, not a simultaneous guarantee over all arms×comparators×stages or historical versions.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_NO_QUERY_IMPROVED_CHECKPOINTS",
+      "branch": "twin",
+      "requirement": "At least2of3fixed checkpoints improve versus no_query on development, calibration and confirmation.",
+      "verification_method": "Average32common futures per checkpoint-root, checkpoint-average root contrast for bootstrap; keep checkpoint directions separately.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 2,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/development/points/adaptive_20/contrasts/no_query/improved_checkpoints"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 2,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/calibration/points/adaptive_20/contrasts/no_query/improved_checkpoints"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 2,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/contrasts/no_query/improved_checkpoints"
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Quantile1−.05/6 is the recorded rule, not a simultaneous guarantee over all arms×comparators×stages or historical versions.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_TEACHER_UPPER",
+      "branch": "twin",
+      "requirement": "Adjusted one-sided upper<0 versus teacher on development, calibration and confirmation.",
+      "verification_method": "Average32common futures per checkpoint-root, checkpoint-average root contrast for bootstrap; keep checkpoint directions separately.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 0.0010680921003850292,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/development/points/adaptive_20/contrasts/teacher/upper"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 0.0016332206682433056,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/calibration/points/adaptive_20/contrasts/teacher/upper"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0.0032299353326565292,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/contrasts/teacher/upper"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Quantile1−.05/6 is the recorded rule, not a simultaneous guarantee over all arms×comparators×stages or historical versions.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_TEACHER_IMPROVED_CHECKPOINTS",
+      "branch": "twin",
+      "requirement": "At least2of3fixed checkpoints improve versus teacher on development, calibration and confirmation.",
+      "verification_method": "Average32common futures per checkpoint-root, checkpoint-average root contrast for bootstrap; keep checkpoint directions separately.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 3,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/development/points/adaptive_20/contrasts/teacher/improved_checkpoints"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 2,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/calibration/points/adaptive_20/contrasts/teacher/improved_checkpoints"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/contrasts/teacher/improved_checkpoints"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Quantile1−.05/6 is the recorded rule, not a simultaneous guarantee over all arms×comparators×stages or historical versions.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_ON_COST_UPPER",
+      "branch": "twin",
+      "requirement": "Adjusted one-sided upper<0 versus on_cost on development, calibration and confirmation.",
+      "verification_method": "Average32common futures per checkpoint-root, checkpoint-average root contrast for bootstrap; keep checkpoint directions separately.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 0.001639177032883773,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/development/points/adaptive_20/contrasts/on_cost/upper"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 0.0010124028384634976,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/calibration/points/adaptive_20/contrasts/on_cost/upper"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0.0036404167566334174,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": 0,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/contrasts/on_cost/upper"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Quantile1−.05/6 is the recorded rule, not a simultaneous guarantee over all arms×comparators×stages or historical versions.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_ON_COST_IMPROVED_CHECKPOINTS",
+      "branch": "twin",
+      "requirement": "At least2of3fixed checkpoints improve versus on_cost on development, calibration and confirmation.",
+      "verification_method": "Average32common futures per checkpoint-root, checkpoint-average root contrast for bootstrap; keep checkpoint directions separately.",
+      "observations": [
+        {
+          "stage": "development",
+          "value": 2,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/development/points/adaptive_20/contrasts/on_cost/improved_checkpoints"
+            }
+          ]
+        },
+        {
+          "stage": "calibration",
+          "value": 3,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": true,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/calibration/points/adaptive_20/contrasts/on_cost/improved_checkpoints"
+            }
+          ]
+        },
+        {
+          "stage": "confirmation",
+          "value": 0,
+          "units": "fixed-checkpoint count",
+          "operator": "ge",
+          "threshold": 2,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/contrasts/on_cost/improved_checkpoints"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Quantile1−.05/6 is the recorded rule, not a simultaneous guarantee over all arms×comparators×stages or historical versions.",
+      "evidence": [
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ],
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_PRACTICAL",
+      "branch": "twin",
+      "requirement": "Confirmation primary improves on preselected on_cost by more than0.001objective units.",
+      "verification_method": "Point mean candidate minus preselected constant<−0.001.",
+      "observations": [
+        {
+          "stage": "confirmation",
+          "value": 0.0011101801591055227,
+          "units": "simulator objective units",
+          "operator": "lt",
+          "threshold": -0.001,
+          "passed": false,
+          "evidence": [
+            {
+              "source_id": "TWIN_RESULT",
+              "path": "study/results/twin/results.json",
+              "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+              "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+              "json_pointer": "/stages/confirmation/points/adaptive_20/versus_preselected"
+            }
+          ]
+        }
+      ],
+      "status": "fail",
+      "decision_role": "promotion_requirement",
+      "ambiguity_or_scope": "Practical margin applies to preselected constant, not to every constant comparator.",
+      "evidence": [
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_scope": "module-level statements or descriptive source locator; not an asserted function name",
+          "code_anchors": [
+            "final passed"
+          ]
+        },
+        {
+          "source_id": "PROTOCOL",
+          "path": "study/PROTOCOL.md",
+          "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+          "note": "Branch5"
+        }
+      ]
+    }
+  ],
+  "recorded_decision_crosschecks": [
+    {
+      "branch": "preplan",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "DIAGNOSTICS",
+        "path": "study/results/diagnostics.json",
+        "sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+        "json_pointer": "/preplan_pass"
+      }
+    },
+    {
+      "branch": "map_followup",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "GUARD_RESULT",
+        "path": "study/results/map_guard/results.json",
+        "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+        "json_pointer": "/passed"
+      }
+    },
+    {
+      "branch": "native",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "NATIVE_RESULT",
+        "path": "study/results/native/results.json",
+        "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+        "json_pointer": "/pass"
+      }
+    },
+    {
+      "branch": "output",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "OUTPUT_RESULT",
+        "path": "study/results/output/results.json",
+        "sha256": "dfc7e9a153921d9cb8bc8bb30a6c82c88be6beefc3d44ba6319bf1339a456b77",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/results.json",
+        "json_pointer": "/passed"
+      }
+    },
+    {
+      "branch": "twin",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "TWIN_RESULT",
+        "path": "study/results/twin/results.json",
+        "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+        "json_pointer": "/pass_gate"
+      }
+    },
+    {
+      "branch": "mapscale",
+      "arm": "simple",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "MAP_RESULT",
+        "path": "study/results/mapscale/results.json",
+        "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+        "json_pointer": "/decisions/simple"
+      }
+    },
+    {
+      "branch": "mapscale",
+      "arm": "pair",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "MAP_RESULT",
+        "path": "study/results/mapscale/results.json",
+        "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+        "json_pointer": "/decisions/pair"
+      }
+    },
+    {
+      "branch": "mapscale",
+      "arm": "extra",
+      "recorded": false,
+      "computed": false,
+      "evidence": {
+        "source_id": "MAP_RESULT",
+        "path": "study/results/mapscale/results.json",
+        "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709",
+        "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+        "json_pointer": "/decisions/extra"
+      }
+    }
+  ]
+}

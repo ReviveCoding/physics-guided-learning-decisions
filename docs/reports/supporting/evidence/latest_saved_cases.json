@@ -1,0 +1,692 @@
+{
+  "schema_version": "1.0",
+  "evidence_commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "purpose": "Posthoc explanatory reaggregation of saved arrays; not new evidence or a random representative sample.",
+  "cases": [
+    {
+      "id": "PREPLAN_CONFIRM_R0_UNSAFE_553",
+      "branch": "preplan",
+      "kind": "failure",
+      "selection_rule": "The sole newly unsafe learned-policy root in replica0 confirmation; no most-extreme search.",
+      "role": "confirmation",
+      "replica": 0,
+      "row_index_zero_based": 553,
+      "stored_root_identifier": {
+        "root_source_seed": 2070776179,
+        "namespace": "WM16-PREPLAN-20261129-R0",
+        "manifest_role": "r0_confirmation",
+        "role_rng_seed": 6934957487813421873,
+        "scene_type_index": 3
+      },
+      "history_digest_for_entire_role": "26594117e3cfc8a8de6ff4b810c5415fdbb2441253ca0f1998ef3bc074227571",
+      "input_summary": {
+        "ordinary_action_index": 1,
+        "ordinary_adjacent_lower_margin_m": -0.445375535914031,
+        "learned_adjacent_margin_score_m": -0.4344172905423358,
+        "learned_cut_m": -0.47732388772426565,
+        "simple_cut_m": -0.05816143033535029
+      },
+      "input_limit": "Latest NPZ stores the actual policy-input score and actions, not full339features or raw observed tracks. Do not invent a scene description or claim original history reconstructed.",
+      "action_meanings": {
+        "0": {
+          "speed_m_per_s": 8,
+          "progress_m": 24
+        },
+        "1": {
+          "speed_m_per_s": 4,
+          "progress_m": 12
+        },
+        "2": {
+          "speed_m_per_s": 2,
+          "progress_m": 6
+        },
+        "3": {
+          "speed_m_per_s": 0,
+          "progress_m": 0
+        }
+      },
+      "saved_outputs": {
+        "ordinary": 1,
+        "boundary": 1,
+        "full": 1,
+        "simple": 1,
+        "learned": 0,
+        "adjacent": 0
+      },
+      "evaluation_only_truth_margin_m_by_action": [
+        -0.35674067132780585,
+        3.222117846026722,
+        9.221893174425924,
+        15.145795450863597
+      ],
+      "outcomes": {
+        "ordinary_true_margin_m": 3.222117846026722,
+        "learned_true_margin_m": -0.35674067132780585,
+        "ordinary_progress_m": 12.0,
+        "learned_progress_m": 24.0,
+        "progress_difference_m": 12.0,
+        "ordinary_unsafe": false,
+        "learned_newly_unsafe": true
+      },
+      "interpretation": "The learned negative cut permits a faster action despite a negative predicted margin score. The observed future margin is negative, so extra progress is counted in mean gain but is not a safe capture. Ordinary, boundary, full and simple all retain action1.",
+      "cohort_context": {
+        "roots": 1536,
+        "learned_changes": 11,
+        "safe_captures": 10,
+        "new_unsafe": 1,
+        "mean_gain_m": 0.0859375,
+        "gain_ci95_m": [
+          0.0390625,
+          0.140625
+        ],
+        "warning": "One case explains a failure mode; it is not an estimated population risk."
+      },
+      "evidence": [
+        {
+          "source_id": "PRE_CASE_NPZ",
+          "path": "study/results/preplan/confirmation_0.npz",
+          "sha256": "ab8444860d197a07ea8b1805c532fcfbda2f61db169fddfac1cccbd741fe74c3",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/confirmation_0.npz",
+          "array_locator": {
+            "row": 553,
+            "arrays": [
+              "truth",
+              "adjacent",
+              "ordinary",
+              "boundary",
+              "full",
+              "simple",
+              "simple_score",
+              "learned",
+              "learned_score"
+            ]
+          },
+          "saved_array_shapes": {
+            "truth": [
+              1536,
+              4
+            ],
+            "adjacent": [
+              1536
+            ],
+            "ordinary": [
+              1536
+            ],
+            "boundary": [
+              1536
+            ],
+            "full": [
+              1536
+            ],
+            "simple": [
+              1536
+            ],
+            "simple_score": [
+              1536
+            ],
+            "learned": [
+              1536
+            ],
+            "learned_score": [
+              1536
+            ]
+          }
+        },
+        {
+          "source_id": "PRE_MANIFEST_0",
+          "path": "study/results/preplan/manifest0.json",
+          "sha256": "1abc35ad9dd9a7de37205e04409a3a8c990c1b593056b8371bf070333e6d46b4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/manifest0.json",
+          "json_pointer": "/r0_confirmation/root_source_seeds/553"
+        },
+        {
+          "source_id": "PRE_MANIFEST_0",
+          "path": "study/results/preplan/manifest0.json",
+          "sha256": "1abc35ad9dd9a7de37205e04409a3a8c990c1b593056b8371bf070333e6d46b4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/manifest0.json",
+          "json_pointer": "/r0_confirmation/history_sha256"
+        },
+        {
+          "source_id": "PRE_RESULT_0",
+          "path": "study/results/preplan/rep0.json",
+          "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+          "json_pointer": "/confirmation/learned"
+        },
+        {
+          "source_id": "PRE_CODE",
+          "path": "study/code/preplan.py",
+          "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+          "code_functions": [
+            {
+              "function": "case.select",
+              "start_line": 38,
+              "end_line": 43
+            },
+            {
+              "function": "case.assess",
+              "start_line": 44,
+              "end_line": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TWIN_CONFIRM_MEDIAN_BENEFICIAL_ROOT_84",
+      "branch": "twin",
+      "kind": "conditional_success",
+      "selection_rule": "Among27confirmation roots with negative fixed-checkpoint-mean primary−on_cost cost, sort by cost difference and take index13, the median. Chosen after outcomes for explanation.",
+      "role": "confirmation",
+      "row_index_zero_based": 84,
+      "stored_root_identifier": {
+        "seed_entropy": [
+          202611291605,
+          3,
+          84
+        ],
+        "meaning": [
+          "v16 namespace",
+          "role index",
+          "root index"
+        ]
+      },
+      "fixed_checkpoints": [
+        17,
+        43,
+        97
+      ],
+      "input_summary": {
+        "prequery_features_used_by_primary": 20,
+        "saved_columns": 36,
+        "best_action_gap_mean_by_checkpoint": [
+          0.11248584954776245,
+          0.11721321206941551,
+          0.10068971653414882
+        ],
+        "electrical_log_residual_abs_max_by_checkpoint": [
+          0.5852212145915373,
+          0.5852212145915373,
+          0.5852212145915373
+        ],
+        "behavior_log_residual_spread_mean_by_checkpoint": [
+          0.37548749541031223,
+          0.37548749541031223,
+          0.37548749541031223
+        ],
+        "unconstrained_units_mean_by_checkpoint": [
+          1.125,
+          1.5,
+          1.5
+        ],
+        "stay_log_residual_mean": -0.2231427654184341,
+        "request_log_residual_mean": 0.05708945216439788,
+        "all_saved_feature_vectors_by_checkpoint": [
+          [
+            0.11248584954776245,
+            0.3260744689004682,
+            0.19459765249340255,
+            0.5852212145915373,
+            0.37548749541031223,
+            1.0,
+            0.04273916492550585,
+            0.08118493497712123,
+            0.14021463769134318,
+            0.10512111431765908,
+            0.14650295117799533,
+            0.09155594787665897,
+            1.125,
+            0.33071891388307384,
+            0.0,
+            -0.2231427654184341,
+            0.12581478796359954,
+            0.05708945216439788,
+            0.2001070761796274,
+            0.2343540903532633,
+            0.125,
+            0.010150553511977583,
+            0.125,
+            0.0,
+            0.018627012011158142,
+            0.010150553511977578,
+            0.045980625986073845,
+            0.13524418826097057,
+            0.09520685754751501,
+            0.05220122275518431,
+            0.13635239766601776,
+            0.09744692116334837,
+            0.0,
+            0.0,
+            0.08120442809582067,
+            -0.38404069901820614
+          ],
+          [
+            0.11721321206941551,
+            0.3661822904930102,
+            0.19698629794462577,
+            0.5852212145915373,
+            0.37548749541031223,
+            1.0,
+            0.04224466283618919,
+            0.06366681901593826,
+            0.13789790942284416,
+            0.10834017209842799,
+            0.2017896196934823,
+            0.12705191132858357,
+            1.5,
+            0.7071067811865476,
+            0.125,
+            -0.2231427654184341,
+            0.12581478796359954,
+            0.05708945216439788,
+            0.2001070761796274,
+            0.2343540903532633,
+            0.5,
+            0.018104321484636386,
+            0.375,
+            0.0,
+            0.008106589370572709,
+            0.005414062658435026,
+            0.0,
+            0.12806016739218523,
+            0.11286678455380707,
+            0.04863953622343621,
+            0.18368529820884588,
+            0.14130265902325176,
+            0.25,
+            0.25,
+            0.06248092306729491,
+            -0.3926103797926074
+          ],
+          [
+            0.10068971653414882,
+            0.23937756378189057,
+            0.1589042185359492,
+            0.5852212145915373,
+            0.37548749541031223,
+            1.0,
+            0.07438085920829002,
+            0.08092779142992833,
+            0.10556576096965432,
+            0.0645534328242308,
+            0.16064156603654897,
+            0.06165435262153964,
+            1.5,
+            0.5,
+            0.0,
+            -0.2231427654184341,
+            0.12581478796359954,
+            0.05708945216439788,
+            0.2001070761796274,
+            0.2343540903532633,
+            0.5,
+            0.01967562817138989,
+            0.375,
+            0.0,
+            0.009789565684946905,
+            0.009366003676092083,
+            0.0,
+            0.10040642238632456,
+            0.09341818746587417,
+            0.0,
+            0.14096593786515907,
+            0.07889152217134933,
+            0.375,
+            0.375,
+            0.07492802940873677,
+            -0.6912123974241563
+          ]
+        ]
+      },
+      "input_limit": "Raw seven-day vehicle histories and model-predicted routing costs are not retained in this NPZ. Only first20saved prequery columns are used by primary; geometry columns20:36 are not primary inputs.",
+      "selected_expert_indices": [
+        0,
+        0,
+        0
+      ],
+      "expert_order": [
+        "no_query",
+        "teacher",
+        "on_cost"
+      ],
+      "selected_experts": [
+        "no_query",
+        "no_query",
+        "no_query"
+      ],
+      "selected_views_and_actions_by_checkpoint": [
+        {
+          "views": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repair_action_indices": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "purchased_views_Q": 0
+        },
+        {
+          "views": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repair_action_indices": [
+            2,
+            3,
+            0,
+            4,
+            1,
+            1,
+            0,
+            3
+          ],
+          "purchased_views_Q": 0
+        },
+        {
+          "views": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repair_action_indices": [
+            0,
+            3,
+            0,
+            2,
+            3,
+            0,
+            1,
+            3
+          ],
+          "purchased_views_Q": 0
+        }
+      ],
+      "on_cost_views_and_actions_by_checkpoint": [
+        {
+          "views": [
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repair_action_indices": [
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "purchased_views_Q": 2
+        },
+        {
+          "views": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repair_action_indices": [
+            2,
+            4,
+            0,
+            3,
+            1,
+            1,
+            0,
+            3
+          ],
+          "purchased_views_Q": 1
+        },
+        {
+          "views": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repair_action_indices": [
+            1,
+            2,
+            0,
+            2,
+            3,
+            0,
+            1,
+            3
+          ],
+          "purchased_views_Q": 1
+        }
+      ],
+      "evaluation_only_mean_costs_by_checkpoint_and_expert": [
+        [
+          17.06533985547065,
+          17.06533985547065,
+          17.061544615075757
+        ],
+        [
+          17.080768238324545,
+          17.086756389834036,
+          17.086756389834036
+        ],
+        [
+          17.099909413400095,
+          17.11039240401222,
+          17.11039240401222
+        ]
+      ],
+      "outcomes": {
+        "primary_minus_on_cost_by_checkpoint": [
+          0.00379524039489354,
+          -0.005988151509491502,
+          -0.01048299061212532
+        ],
+        "primary_minus_on_cost_root_mean": -0.004225300575574427,
+        "improved_checkpoints": 2,
+        "primary_mean_cost": 17.082005835731763,
+        "on_cost_mean_cost": 17.086231136307337,
+        "futures_per_checkpoint": 32,
+        "selected_Q": [
+          0,
+          0,
+          0
+        ],
+        "on_cost_Q": [
+          2,
+          1,
+          1
+        ]
+      },
+      "interpretation": "Keeping the base-view plan is cheaper on the average of the three fixed checkpoints in this root, despite being more expensive at checkpoint17. Fewer acquisitions and a successful individual root do not imply aggregate policy superiority.",
+      "cohort_context": {
+        "independent_roots": 96,
+        "primary_minus_on_cost": 0.0011101801591055227,
+        "registered_upper": 0.0036404167566334174,
+        "promotion_pass": false,
+        "warning": "Single-root outcomes have no newly computed CI and are not independent checkpoint replicates."
+      },
+      "evidence": [
+        {
+          "source_id": "TWIN_CASE_BANK",
+          "path": "study/results/twin/confirmation_bank.npz",
+          "sha256": "15072dc72549591f06f74be9eba532a72e7c8920ad25d62e727188b2f04b6dc4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation_bank.npz",
+          "array_locator": {
+            "seeds": [
+              84,
+              ":"
+            ],
+            "x": [
+              ":",
+              84,
+              ":"
+            ],
+            "loss": [
+              ":",
+              84,
+              ":",
+              ":"
+            ],
+            "plans": [
+              84,
+              ":",
+              ":",
+              ":"
+            ]
+          },
+          "saved_array_shapes": {
+            "seeds": [
+              96,
+              3
+            ],
+            "x": [
+              3,
+              96,
+              36
+            ],
+            "loss": [
+              3,
+              96,
+              32,
+              3
+            ],
+            "plans": [
+              96,
+              3,
+              3,
+              17
+            ]
+          }
+        },
+        {
+          "source_id": "TWIN_CASE_CHOICES",
+          "path": "study/results/twin/confirmation_decisions.npz",
+          "sha256": "88ac740f58423ca432e6edfe301d4935c5cce602838b1ac4ec9bb3a546fdbcf7",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation_decisions.npz",
+          "array_locator": {
+            "adaptive_20": [
+              ":",
+              84
+            ]
+          },
+          "saved_array_shapes": {
+            "wide_20": [
+              3,
+              96
+            ],
+            "wide_36": [
+              3,
+              96
+            ],
+            "deep_20": [
+              3,
+              96
+            ],
+            "deep_36": [
+              3,
+              96
+            ],
+            "adaptive_20": [
+              3,
+              96
+            ],
+            "adaptive_36": [
+              3,
+              96
+            ],
+            "v15": [
+              3,
+              96
+            ],
+            "no_query": [
+              3,
+              96
+            ],
+            "teacher": [
+              3,
+              96
+            ],
+            "on_cost": [
+              3,
+              96
+            ]
+          }
+        },
+        {
+          "source_id": "TWIN_CONFIRM",
+          "path": "study/results/twin/confirmation.json",
+          "sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+          "json_pointer": "/points/adaptive_20/contrasts/on_cost"
+        },
+        {
+          "source_id": "TWIN_CODE",
+          "path": "study/code/twin.py",
+          "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4",
+          "immutable_url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+          "code_functions": [
+            {
+              "function": "bank",
+              "start_line": 31,
+              "end_line": 42
+            },
+            {
+              "function": "simulate",
+              "start_line": 14,
+              "end_line": 30
+            },
+            {
+              "function": "choose",
+              "start_line": 55,
+              "end_line": 57
+            },
+            {
+              "function": "metrics",
+              "start_line": 58,
+              "end_line": 65
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

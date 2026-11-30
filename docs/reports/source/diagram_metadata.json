@@ -1,0 +1,112 @@
+{
+  "figures": [
+    {
+      "id": "F01",
+      "kind": "conceptual_diagram_of_recorded_design",
+      "title": "Observation and evaluation information paths",
+      "caption": "Common research pattern across the five branches. Privileged labels and futures form targets and evaluate outcomes, while execution uses permitted observation features. The diagram is an explanatory abstraction, not a deployed jointly trained service. [S-CONTRACTS; S-PROTOCOL]",
+      "sources": [
+        "S-CONTRACTS",
+        "S-PROTOCOL"
+      ],
+      "files": {
+        "png": "figures/F01.png",
+        "pdf": "figures/F01.pdf"
+      },
+      "new_experiment": false,
+      "layout_check": {
+        "clipped_text": [],
+        "minimum_font_pt": 9.0,
+        "method": "programmatic text extents"
+      }
+    },
+    {
+      "id": "F02",
+      "kind": "conceptual_diagram_of_recorded_design",
+      "title": "Research lineage and newly fitted components",
+      "caption": "Four original lineages lead to inherited fixed components and 22 newly fitted v0.16 estimators. The physical work has separate Representation and Output branches. New confirmation cohorts do not turn these studies into one pooled dataset. [S-MODELS; S-PROVENANCE; S-CONTRACTS]",
+      "sources": [
+        "S-MODELS",
+        "S-PROVENANCE",
+        "S-CONTRACTS"
+      ],
+      "files": {
+        "png": "figures/F02.png",
+        "pdf": "figures/F02.pdf"
+      },
+      "new_experiment": false,
+      "layout_check": {
+        "clipped_text": [],
+        "minimum_font_pt": 9.0,
+        "method": "programmatic text extents"
+      }
+    },
+    {
+      "id": "F03",
+      "kind": "conceptual_diagram_of_recorded_design",
+      "title": "Internal and output intervention locations",
+      "caption": "The two physical branches differ in their input information and where a candidate intervention acts. Representation uses recipient, donor, and crossed-condition observations; Output uses local history features. Their performance should not be attributed to identical information access. [S-NATIVE-CODE; S-OUTPUT-CODE; S-CONTRACTS]",
+      "sources": [
+        "S-NATIVE-CODE",
+        "S-OUTPUT-CODE",
+        "S-CONTRACTS"
+      ],
+      "files": {
+        "png": "figures/F03.png",
+        "pdf": "figures/F03.pdf"
+      },
+      "new_experiment": false,
+      "layout_check": {
+        "clipped_text": [],
+        "minimum_font_pt": 9.5,
+        "method": "programmatic text extents"
+      }
+    },
+    {
+      "id": "F10",
+      "kind": "conceptual_diagram_of_recorded_design",
+      "title": "Verification operations and their limits",
+      "caption": "Identity checks, saved-data recomputation, recorded full replay, and restoration are distinct operations. The diagram does not imply that one operation establishes independent reproduction or field validity. [S-CI; S-AUDIT; S-REPLAY; S-RESTORE]",
+      "sources": [
+        "S-CI",
+        "S-AUDIT",
+        "S-REPLAY",
+        "S-RESTORE"
+      ],
+      "files": {
+        "png": "figures/F10.png",
+        "pdf": "figures/F10.pdf"
+      },
+      "new_experiment": false,
+      "layout_check": {
+        "clipped_text": [],
+        "minimum_font_pt": 9.5,
+        "method": "programmatic text extents"
+      }
+    },
+    {
+      "id": "F11",
+      "kind": "conceptual_diagram_of_recorded_design",
+      "title": "An observation-equivalent physical counterexample",
+      "caption": "The original constructed pair has identical permitted history but opposite intervention signs. Its effect separation is 1.447279 A, giving a pair-specific minimum worst-case absolute error of approximately 0.7236 A for an observation-only estimator. The diagram reproduces the reported example; it is not a new experiment or a frequency estimate. [S-PC, p. 11; S-DOS]",
+      "sources": [
+        "S-PC",
+        "S-DOS"
+      ],
+      "files": {
+        "png": "figures/F11.png",
+        "pdf": "figures/F11.pdf"
+      },
+      "new_experiment": false,
+      "layout_check": {
+        "clipped_text": [],
+        "minimum_font_pt": 10.0,
+        "method": "programmatic text extents"
+      }
+    }
+  ],
+  "retired_plan_item": {
+    "id": "F09",
+    "reason": "The cross-project comparison table and chronological Appendix B convey the intended information without a duplicate plot or a common performance axis."
+  }
+}

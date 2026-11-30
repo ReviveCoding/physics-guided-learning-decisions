@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0",
+  "checked_date": "2026-11-30",
+  "purpose": "Primary literature, implementation attribution, and actual versus prospective external data.",
+  "scope": {
+    "new_experiments": false,
+    "source_data_downloads": false
+  },
+  "classification_note": "Connections and borrowed/adapted/custom classifications are review inferences from retained project documents; external papers do not independently validate project performance.",
+  "local_evidence": {
+    "dossier": "WorldMechanics_Integrated_Knowledge_Dossier_KO_2026-11-30.md",
+    "study": "study/",
+    "OriginalPhysical": "Physical_Causal_Interpretability_Interim_Technical_Report_EN_Audited.txt",
+    "OriginalTwin": "TwinResolve_Final_Technical_Report_EN(1).txt",
+    "OriginalPrePlan": "PrePlan_RiskFM_Interim_Research_Report_2026-10-22_KO.md",
+    "OriginalMAP": "MAPSCALE_Interim_Technical_Report(5).txt"
+  },
+  "sources": [
+    {
+      "id": "R-IIT",
+      "kind": "paper",
+      "title": "Inducing Causal Structure for Interpretable Neural Networks",
+      "authors": [
+        "Atticus Geiger",
+        "Zhengxuan Wu",
+        "Hanson Lu",
+        "Josh Rozner",
+        "Elisa Kreiss",
+        "Thomas Icard",
+        "Noah Goodman",
+        "Christopher Potts"
+      ],
+      "year": 2022,
+      "publication": "ICML; PMLR 162:7324-7338",
+      "url": "https://proceedings.mlr.press/v162/geiger22a.html",
+      "other_urls": [
+        "https://arxiv.org/abs/2112.00826"
+      ],
+      "verified": "IIT aligns causal variables with neural representations and trains interchange counterfactual behavior; the abstract states a zero-loss causal-abstraction result.",
+      "classification": [
+        "borrowed_principle",
+        "adapted_implementation",
+        "custom_evaluation"
+      ],
+      "connection": "Physical donor/activation interventions, effect/identity objectives and v06 adapter 2x2.",
+      "project_evidence": [
+        "dossier:5.4.4",
+        "study/history/v06/physical_causal/RESULTS_KO.md"
+      ],
+      "limits": [
+        "Not a reproduction of original benchmark experiments.",
+        "No verified zero-loss causal abstraction for this project."
+      ],
+      "year_note": "arXiv first submitted 2021-12-01; formal publication 2022."
+    },
+    {
+      "id": "R-DAS",
+      "kind": "paper",
+      "title": "Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations",
+      "authors": [
+        "Atticus Geiger",
+        "Zhengxuan Wu",
+        "Christopher Potts",
+        "Thomas Icard",
+        "Noah Goodman"
+      ],
+      "year": 2024,
+      "publication": "CLeaR; PMLR 236:160-187",
+      "url": "https://proceedings.mlr.press/v236/geiger24a.html",
+      "other_urls": [
+        "https://arxiv.org/abs/2303.02536"
+      ],
+      "verified": "DAS uses gradient search and non-standard representation bases to discover distributed alignments.",
+      "classification": [
+        "borrowed_principle",
+        "adapted_implementation"
+      ],
+      "connection": "Physical rank1/2 orthonormal patches, bounded strength and conditional rotation with output controls.",
+      "project_evidence": [
+        "dossier:5.3.2",
+        "dossier:5.4.4",
+        "dossier:5.5.4-5.6"
+      ],
+      "limits": [
+        "Low-rank local implementation is not verified as an exact reproduction of DAS.",
+        "Patch effect does not by itself establish physical identifiability."
+      ],
+      "year_note": "arXiv first submitted 2023-03-05; formal publication 2024."
+    },
+    {
+      "id": "R-LTT",
+      "kind": "paper",
+      "title": "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates",
+        "Emmanuel J. Candes",
+        "Michael I. Jordan",
+        "Lihua Lei"
+      ],
+      "year": 2021,
+      "publication": "arXiv:2110.01052; v5 2022-09-29",
+      "url": "https://arxiv.org/abs/2110.01052",
+      "other_urls": [
+        "https://arxiv.org/html/2110.01052v5"
+      ],
+      "verified": "Risk control via valid p-values and FWER procedures, including Bonferroni; iid calibration is explicit in section 1.1.",
+      "classification": [
+        "borrowed_method",
+        "adapted_guard"
+      ],
+      "connection": "WM v04 PrePlan guard: 1024 scenes, four fixed policies, risk tolerance 1%, familywise delta 0.05, binomial p-values.",
+      "project_evidence": [
+        "study/history/v04/preplan/RESULTS_KO.md:7-8",
+        "dossier:7.4-7.6"
+      ],
+      "limits": [
+        "Do not attach LTT guarantees to all v16 empirical zero-new-unsafe thresholds.",
+        "No driving-safety or distribution-shift certification."
+      ],
+      "year_note": "Use arXiv submission/version history; do not use the dynamic HTML rendering date as publication year."
+    },
+    {
+      "id": "R-IDENT",
+      "kind": "paper",
+      "title": "On the Identifiability of Causal Abstractions",
+      "authors": [
+        "Xiusi Li",
+        "Sekou-Oumar Kaba",
+        "Siamak Ravanbakhsh"
+      ],
+      "year": 2025,
+      "publication": "AISTATS; PMLR 258:3241-3249",
+      "url": "https://proceedings.mlr.press/v258/li25g.html",
+      "other_urls": [],
+      "verified": "Theoretical identifiability granularity depends on available subsets of latent interventions in contrastive observations.",
+      "classification": [
+        "related_only"
+      ],
+      "connection": "Interpretation of Physical observation-equivalent latent states, charging-law witnesses and sensor ablations.",
+      "project_evidence": [
+        "dossier:5.1.3",
+        "dossier:5.2.6",
+        "dossier:5.8"
+      ],
+      "limits": [
+        "No proof mapping all paper assumptions to the charging system.",
+        "Project witnesses are model-specific, not a new general identifiability theorem."
+      ]
+    },
+    {
+      "id": "R-COMPUTE",
+      "kind": "paper",
+      "title": "Selecting Computations: Theory and Applications",
+      "authors": [
+        "Nicholas Hay",
+        "Stuart Russell",
+        "David Tolpin",
+        "Solomon Eyal Shimony"
+      ],
+      "year": 2012,
+      "publication": "UAI 2012; arXiv:1207.5879",
+      "url": "https://arxiv.org/abs/1207.5879",
+      "other_urls": [],
+      "verified": "Metalevel computation selection based on expected improvement in subsequent decisions; Bayesian selection analysis and sampling results.",
+      "classification": [
+        "related_principle",
+        "adapted_problem",
+        "custom_implementation"
+      ],
+      "connection": "TwinResolve acquisition costs, signed adaptation/reallocation and matched future budgets.",
+      "project_evidence": [
+        "dossier:8.2-8.4",
+        "dossier:8.6"
+      ],
+      "limits": [
+        "No verified implementation of the paper's optimal metalevel policy or bound.",
+        "Exact DP solves the specified predicted-utility allocation problem only."
+      ]
+    },
+    {
+      "id": "R-E2E",
+      "kind": "paper",
+      "title": "End-to-End Conformal Calibration for Optimization Under Uncertainty",
+      "authors": [
+        "Christopher Yeh",
+        "Nicolas Christianson",
+        "Alan Wu",
+        "Adam Wierman",
+        "Yisong Yue"
+      ],
+      "year": 2025,
+      "publication": "Transactions on Machine Learning Research, December 2025",
+      "url": "https://arxiv.org/abs/2409.20534",
+      "other_urls": [],
+      "verified": "Learns conformal uncertainty sets for downstream conditional robust optimization; partially input-convex networks; energy storage and portfolio examples.",
+      "classification": [
+        "related_only",
+        "objective_level_adaptation"
+      ],
+      "connection": "PrePlan v11-v14 own-q decision-aware objectives, bounded residual and hard-policy evaluation.",
+      "project_evidence": [
+        "study/history/v11/preplan/RESULTS_KO.md",
+        "study/history/v12/preplan/RESULTS_KO.md",
+        "dossier:7.6"
+      ],
+      "limits": [
+        "No exact reproduction of the paper's neural/convex uncertainty-set algorithm.",
+        "Paper guarantees and external results do not transfer automatically."
+      ],
+      "year_note": "arXiv first 2024-09-30; current v2 2026-02-01; journal metadata December 2025. Version used during original project development is not established here."
+    },
+    {
+      "id": "R-DEFER",
+      "kind": "paper",
+      "title": "Mastering Multiple-Expert Routing: Realizable H-Consistency and Strong Guarantees for Learning to Defer",
+      "authors": [
+        "Anqi Mao",
+        "Mehryar Mohri",
+        "Yutao Zhong"
+      ],
+      "year": 2025,
+      "publication": "ICML; PMLR 267:43035-43066",
+      "url": "https://proceedings.mlr.press/v267/mao25c.html",
+      "other_urls": [],
+      "verified": "Single/two-stage expert-deferral surrogates with consistency guarantees under stated settings and assumptions.",
+      "classification": [
+        "related_only"
+      ],
+      "connection": "Conceptual comparison for Twin fixed-expert routing and MAPSCALE fallback.",
+      "project_evidence": [
+        "dossier:6.11",
+        "dossier:8.3-8.4"
+      ],
+      "limits": [
+        "Current Ridge/HGB relative-loss regressors are not established as the paper's surrogates.",
+        "No project-level H-consistency or Bayes-consistency claim."
+      ]
+    },
+    {
+      "id": "D-ACN",
+      "kind": "dataset_documentation",
+      "title": "ACN-Data: Analysis and Applications of an Open EV Charging Dataset / official data portal",
+      "authors": [
+        "Zachary J. Lee",
+        "Tongxin Li",
+        "Steven H. Low"
+      ],
+      "year": 2019,
+      "url": "https://ev.caltech.edu/dataset",
+      "other_urls": [
+        "https://ev.caltech.edu/register"
+      ],
+      "verified": "Official session fields, sites, web/REST/Python access; API registration token; registration condition educational and research use.",
+      "usage_status": "used_in_original_Physical_and_Twin",
+      "project_evidence": [
+        "OriginalPhysical:3-15",
+        "OriginalTwin:3-5,13,17,25-26",
+        "dossier:5.2.1",
+        "dossier:8.1.1"
+      ],
+      "license_or_access": "Educational and research purpose restriction observed at registration; no blanket CC/BSD dataset license established.",
+      "limits": [
+        "ACN-Sim software license is not the dataset license.",
+        "Official pre-2019-10-10 Web Interface timezone advisory is a provenance check, not an established project error."
+      ]
+    },
+    {
+      "id": "D-ACN-REGISTER",
+      "kind": "access_terms",
+      "title": "Register for the ACN Portal",
+      "year": null,
+      "year_note": "Web page does not state a publication year.",
+      "url": "https://ev.caltech.edu/register",
+      "other_urls": [],
+      "verified": "Registration states education and research use only.",
+      "usage_status": "terms_reference_only",
+      "license_or_access": "Access/use condition; did not register or accept terms."
+    },
+    {
+      "id": "D-ACNSIM-PAPER",
+      "kind": "paper",
+      "title": "ACN-Sim: An Open-Source Simulator for Data-Driven Electric Vehicle Charging Research",
+      "authors": [
+        "Zachary J. Lee",
+        "Sunash Sharma",
+        "Daniel Johansson",
+        "Steven H. Low"
+      ],
+      "year": 2021,
+      "publication": "IEEE Transactions on Smart Grid 12(6):5113-5123; DOI 10.1109/TSG.2021.3103156",
+      "url": "https://authors.library.caltech.edu/records/s94ac-pr864",
+      "other_urls": [
+        "https://arxiv.org/abs/2012.02809",
+        "https://ev.caltech.edu/assets/pub/ACN_Sim_Open_Source_Simulator.pdf"
+      ],
+      "verified": "Modular battery/three-phase EV charging simulation and ACN-Data integration; Caltech repository records journal 2021 and article CC BY 4.0.",
+      "usage_status": "used_in_original_simulator_cross_checks_and_intervention_studies",
+      "project_evidence": [
+        "OriginalPhysical:ACN-Sim cross-check section",
+        "OriginalTwin:battery-state intervention section",
+        "dossier:5.2.3",
+        "dossier:8.1.2"
+      ],
+      "limits": [
+        "The older six-page official PDF is an earlier version with a different author list; prefer the 2021 journal record for bibliography.",
+        "Simulator comparison is not field deployment."
+      ],
+      "license_or_access": "Article license differs from software and data."
+    },
+    {
+      "id": "D-ACNSIM-CODE",
+      "kind": "software",
+      "title": "ACN Portal / ACN-Sim source repository and BSD-3-Clause license",
+      "year": 2019,
+      "year_note": "LICENSE copyright year 2019; repository is a current live source, not the project's pinned commit.",
+      "url": "https://github.com/zach401/acnportal",
+      "other_urls": [
+        "https://github.com/zach401/acnportal/blob/main/LICENSE.txt"
+      ],
+      "verified": "BSD-3-Clause text: source/binary notice retention, no endorsement without permission, disclaimer.",
+      "usage_status": "used_software_family_original_studies",
+      "project_evidence": [
+        "OriginalPhysical:ACNSIM bibliography",
+        "OriginalTwin:source catalogue"
+      ],
+      "license_or_access": "BSD-3-Clause for code, not ACN data.",
+      "limits": [
+        "Current default branch main; earlier attempted master license URLs returned DisabledError.",
+        "Exact original version remains governed by retained project manifest."
+      ]
+    },
+    {
+      "id": "D-UK",
+      "kind": "dataset",
+      "title": "Electric Nation",
+      "publisher": "National Grid Electricity Distribution",
+      "year": 2021,
+      "year_note": "Official record creation date 2021-04-23; last update shown 2026-01-16.",
+      "url": "https://connecteddata.nationalgrid.co.uk/dataset/electric-nation",
+      "other_urls": [
+        "https://commercial.nationalgrid.co.uk/electric-nation-data"
+      ],
+      "verified": "Official individual record identifies Electric Nation, CrowdCharge/GreenFlux resources, Data Classification Open and Rights NGED Open Data Licence.",
+      "usage_status": "used_in_original_Physical",
+      "project_evidence": [
+        "OriginalPhysical:6-11",
+        "dossier:5.2.1,5.2.4-5.2.6"
+      ],
+      "license_or_access": "NGED Open Data Licence linked from the specific dataset record.",
+      "limits": [
+        "Full public trial scale is not the project's evaluated subset N.",
+        "Project field periods are retrospective rather than prospective new deployments."
+      ]
+    },
+    {
+      "id": "D-UK-LICENSE",
+      "kind": "license",
+      "title": "NGED Open Data Licence",
+      "publisher": "National Grid Electricity Distribution",
+      "year": 2020,
+      "year_note": "Official page says latest version December 2020.",
+      "url": "https://commercial.nationalgrid.co.uk/open-data-licence",
+      "other_urls": [],
+      "verified": "OGL v3-based terms apply to datasets marked Open; reuse/adaptation permitted subject to conditions, including NGED acknowledgement and no endorsement.",
+      "usage_status": "license_reference",
+      "license_or_access": "Specific applicability established by D-UK record.",
+      "limits": [
+        "Do not infer blanket coverage of third-party rights or personal data."
+      ]
+    },
+    {
+      "id": "D-UK-FIELDS",
+      "kind": "data_dictionary",
+      "title": "Data Explanation – Meter Value and Allocation Data",
+      "publisher": "Electric Nation / National Grid Electricity Distribution",
+      "year": null,
+      "year_note": "Undated two-page provider document.",
+      "url": "https://commercial.nationalgrid.co.uk/downloads/81670",
+      "other_urls": [],
+      "verified": "MaxAmpsUsed current, charger-interpreted AmpsAllocated, back-office CC_Amps_Allocated; changed idle reporting frequency; UTC versus adjusted local timestamps.",
+      "usage_status": "field_definition_reference",
+      "project_evidence": [
+        "dossier:5.2.1,5.2.6"
+      ],
+      "limits": [
+        "Not a command issue/receive/apply timestamp ground truth.",
+        "GreenFlux allocation caveat differs from CrowdCharge definitions."
+      ]
+    },
+    {
+      "id": "D-KIT",
+      "kind": "dataset",
+      "title": "Open-source data set for characterizing the charging behavior of electric vehicles",
+      "authors": [
+        "Sebastian Beichter",
+        "Marius Dettki",
+        "Maximilian Beichter",
+        "Johannes Galenzowski",
+        "Jan Martin Reckel",
+        "Janik Pinter",
+        "Alexander Stein",
+        "David Abel",
+        "Richard Jumar",
+        "Friedrich Wiegel",
+        "Simon Waczowicz",
+        "Ralf Mikut",
+        "Veit Hagenmeyer"
+      ],
+      "year": 2026,
+      "version": "1.0.0",
+      "url": "https://zenodo.org/records/17866847",
+      "other_urls": [
+        "https://doi.org/10.5281/zenodo.17866847",
+        "https://publikationen.bibliothek.kit.edu/1000190660"
+      ],
+      "verified": "Published 2026-02-09, 18 records / 16 vehicles / 12 manufacturers, measured 2025-10-28 through 2025-12-02, LF/HF resources, CC BY 4.0.",
+      "usage_status": "used_in_original_Physical",
+      "project_evidence": [
+        "OriginalPhysical:10-11,15,26-27",
+        "dossier:5.2.1,5.2.6"
+      ],
+      "license_or_access": "Creative Commons Attribution 4.0 International, public files.",
+      "limits": [
+        "Project aggregations and observed seconds differ from all raw HF observations.",
+        "Seconds/measurements are not independent vehicles."
+      ]
+    },
+    {
+      "id": "D-ETH",
+      "kind": "dataset_documentation",
+      "title": "BIWI Walking Pedestrians dataset / ETH Computer Vision Lab datasets",
+      "publisher": "ETH Zurich Computer Vision Lab",
+      "year": 2009,
+      "year_note": "Official listing links the ICCV09 study; webpage publication date not supplied.",
+      "url": "https://vision.ee.ethz.ch/datsets.html",
+      "other_urls": [],
+      "verified": "Official annotation/video listing; page-wide research-only default unless stated otherwise, with author attribution.",
+      "usage_status": "original_source_of_PrePlan_ETH_data_via_mirror",
+      "project_evidence": [
+        "OriginalPrePlan:3,7-8,11-12",
+        "dossier:7.1"
+      ],
+      "license_or_access": "Research use default observed; no blanket MIT/CC0 assertion.",
+      "limits": [
+        "Dataset portal does not establish exact mirror bytes or project split."
+      ]
+    },
+    {
+      "id": "D-UCY",
+      "kind": "dataset_documentation",
+      "title": "Crowds Data / UCY Graphics portfolio",
+      "publisher": "University of Cyprus Graphics and Virtual Reality Research Laboratory",
+      "year": 2015,
+      "year_note": "Official search result displays Crowds Data 01 Jun 2015; underlying datasets may predate this entry.",
+      "url": "https://graphics.cs.ucy.ac.cy/portfolio",
+      "other_urls": [
+        "https://graphics.cs.ucy.ac.cy/research/downloads/crowd-data"
+      ],
+      "verified": "Official indexed portfolio describes publicly accessible crowd videos/vsp/csv.",
+      "verification_status": "partial_official_search_result_direct_open_timeout",
+      "usage_status": "original_source_of_PrePlan_UCY_data_via_mirror",
+      "project_evidence": [
+        "OriginalPrePlan:3,7-8,11-12",
+        "dossier:7.1"
+      ],
+      "license_or_access": "Explicit original data license not established in this inspection.",
+      "limits": [
+        "Direct legacy download URL and portfolio timed out.",
+        "Do not inherit a mirror repository's MIT or a third-party reupload's CC0 as original UCY license."
+      ]
+    },
+    {
+      "id": "D-ETHUCY-MIRROR",
+      "kind": "software_and_data_mirror",
+      "title": "Social-STGCNN: A Social Spatio-Temporal Graph Convolutional Neural Network for Human Trajectory Prediction",
+      "authors": [
+        "Abduallah Mohamed",
+        "Kun Qian",
+        "Mohamed Elhoseiny",
+        "Christian Claudel"
+      ],
+      "year": 2020,
+      "publication": "CVPR 2020 code repository",
+      "url": "https://github.com/abduallahmohamed/Social-STGCNN",
+      "other_urls": [
+        "https://openaccess.thecvf.com/content_CVPR_2020/html/Mohamed_Social-STGCNN_A_Social_Spatio-Temporal_Graph_Convolutional_Neural_Network_for_Human_CVPR_2020_paper.html"
+      ],
+      "verified": "Official research repository has datasets directory and MIT license designation.",
+      "usage_status": "actual_raw_text_access_path_recorded_in_OriginalPrePlan",
+      "project_evidence": [
+        "OriginalPrePlan:3,7,11",
+        "dossier:7.1"
+      ],
+      "license_or_access": "Repo MIT designation verified; original ETH/UCY data rights remain separately identified.",
+      "limits": [
+        "Project uses raw texts, not a confirmed Social-STGCNN model reproduction.",
+        "The paper's SOTA numbers are not this project's performance."
+      ]
+    },
+    {
+      "id": "D-WAYMO",
+      "kind": "dataset_documentation",
+      "title": "Waymo Open Dataset: About the dataset",
+      "publisher": "Waymo",
+      "year": null,
+      "year_note": "Living page; Perception section last updated March 2024 and Motion section October 2025.",
+      "url": "https://waymo.com/open/about/",
+      "other_urls": [],
+      "verified": "Separate Perception/Motion datasets; 2D semantic lane-marker class; temporal/camera-consistent instance IDs are specified for vehicles, pedestrians and cyclists.",
+      "usage_status": "original_MAP_Perception_and_historical_P77_Motion_not_v16_fresh_benchmark",
+      "project_evidence": [
+        "OriginalMAP:2-4,26-28",
+        "OriginalPrePlan:2-3,12",
+        "dossier:6.2,7.1"
+      ],
+      "limits": [
+        "A semantic lane region is not automatically an independently tracked object.",
+        "Official dataset page does not establish project benchmark compliance or source identity."
+      ]
+    },
+    {
+      "id": "D-WAYMO-TERMS",
+      "kind": "license_and_access",
+      "title": "Waymo Dataset License Agreement for Non-Commercial Use",
+      "publisher": "Waymo",
+      "year": 2025,
+      "year_note": "Official terms show March 2025.",
+      "url": "https://waymo.com/open/terms/",
+      "other_urls": [],
+      "verified": "Sign-in and license acceptance for access; non-commercial purpose, attribution, registered-community dataset sharing, derived model distribution conditions.",
+      "usage_status": "terms_reference_only",
+      "license_or_access": "Waymo non-commercial dataset/derivative terms; not the code repository license.",
+      "limits": [
+        "No new download or agreement acceptance performed.",
+        "Do not treat WOD-derived weights/data as unrestricted by an unrelated code license."
+      ]
+    },
+    {
+      "id": "P-WAYMAX",
+      "kind": "prospective_simulator",
+      "title": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research",
+      "publisher": "Waymo Research",
+      "year": 2023,
+      "publication": "NeurIPS 2023, Datasets and Benchmarks",
+      "url": "https://waymo.com/research/waymax/",
+      "other_urls": [],
+      "verified": "WOMD object/box-based simulation; state control or bicycle model; playback and IDM-based sim agents.",
+      "usage_status": "prospective_not_current_performance_evidence",
+      "project_evidence": [
+        "OriginalPrePlan:10,13",
+        "dossier:13,16.3"
+      ],
+      "limits": [
+        "Project toy planning is not a Waymax closed-loop result.",
+        "No fresh Waymax run or software/data license audit performed here."
+      ]
+    },
+    {
+      "id": "P-MOVI",
+      "kind": "prospective_dataset",
+      "title": "Multi-Object Video (MOVi) datasets",
+      "publisher": "Google Research / Kubric",
+      "year": null,
+      "year_note": "README inspected does not provide one publication date.",
+      "url": "https://github.com/google-research/kubric/blob/main/challenges/movi/README.md",
+      "other_urls": [],
+      "verified": "MOVi A-E complexity series of rigid-body object scenes with rich annotations.",
+      "usage_status": "prospective_not_used_in_current_results",
+      "project_evidence": [
+        "dossier:13.3,16.3"
+      ],
+      "license_or_access": "Not established in the inspected README; no license claim made.",
+      "limits": [
+        "Not the project's current synthetic lane sequence generator.",
+        "No downloads or evaluation performed."
+      ]
+    },
+    {
+      "id": "P-AV2",
+      "kind": "prospective_dataset",
+      "title": "Argoverse 2",
+      "publisher": "Argoverse",
+      "year": null,
+      "year_note": "Living official web page; publication year not assigned by this inspection.",
+      "url": "https://www.argoverse.org/av2.html",
+      "other_urls": [],
+      "verified": "Official AV2 page separates datasets and API/code; download section gives dataset CC BY-NC-SA 4.0 and code/API MIT.",
+      "usage_status": "adapter_fixture_and_prospective_only",
+      "project_evidence": [
+        "OriginalPrePlan:10,13",
+        "dossier:7.1,7.8"
+      ],
+      "license_or_access": "Dataset CC BY-NC-SA 4.0; code/API MIT per official page.",
+      "limits": [
+        "No project real AV2 benchmark completed according to retained report.",
+        "Fixture passing does not demonstrate dataset performance."
+      ]
+    }
+  ],
+  "unresolved": [
+    "Original UCY data license and direct page content unavailable in this inspection.",
+    "Exact paper versions read during the earlier research cannot be inferred from current pages.",
+    "Current official dataset descriptions do not replace retained original byte hashes/manifests.",
+    "No claim of systematic literature coverage, SOTA, theoretical novelty, or formal guarantee transfer."
+  ]
+}

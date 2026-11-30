@@ -1,0 +1,302 @@
+[
+  {
+    "version": "v0.01",
+    "stage": "Evaluation interfaces and source recovery",
+    "implemented": "Added NumPy evaluators for causal repair, budgeted charging decisions, temporal segmentation, and forecast-to-action evaluation. Preserved original checkpoints and previously reported results.",
+    "finding_and_decision": "Software validation and source contracts were implemented; no new model training or independent confirmation was completed in this stage.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v01/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/README_KO.md"
+      },
+      {
+        "path": "study/history/v01/DEVELOPMENT_PLAN_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md"
+      },
+      {
+        "path": "study/history/v01/DECISION_CHANGES_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DECISION_CHANGES_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.02",
+    "stage": "First learned extensions",
+    "implemented": "Replayed the native Transformer in NumPy; trained diagnostic acquisition and residual repair, budgeted Twin heads, temporal fusion, and history-only trajectory corrections.",
+    "finding_and_decision": "Synthetic PrePlan point ADE improved 3.53% against quadratic history. Its coverage and downstream planning did not meet the intended evidence standard. The other three candidates did not beat the relevant strong controls.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v02/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v02/README_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.03",
+    "stage": "Align diagnostics with the decision target",
+    "implemented": "Tested response-aligned internal ablation, query-effect decomposition, directional temporal-edit utility, and pairwise planning-margin contrasts.",
+    "finding_and_decision": "Internal features predicted some physical errors and learned observation selection showed exploratory signals. All four projects lacked convincing superiority over their decisive simple controls.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v03/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v03/README_KO.md"
+      },
+      {
+        "path": "study/history/v03/physical_causal/METHOD_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v03/physical_causal/METHOD_KO.md"
+      },
+      {
+        "path": "study/history/v03/twinresolve/METHOD_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v03/twinresolve/METHOD_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.04",
+    "stage": "Match information, capacity, and policy comparisons",
+    "implemented": "Added paired Physical objectives and alignment controls; separated temporal history and quality in MAPSCALE; tested cross-fitted query decisions; evaluated PSD covariance and policy guards.",
+    "finding_and_decision": "Paired response improved over the matched MLP but missed protection and strong HGB criteria. MAPSCALE, TwinResolve, and PrePlan did not establish a replacement policy.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v04/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v04/README_KO.md"
+      },
+      {
+        "path": "study/history/v04/DEVELOPMENT_REVIEW_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v04/DEVELOPMENT_REVIEW_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.05",
+    "stage": "Separate repair structure and available action headroom",
+    "implemented": "Added bounded shared shifts, nonlinear and equal-threshold segmentation controls, root-excluded two-step queries, and conditional-tail planning correction.",
+    "finding_and_decision": "Physical factual protection failed. MAPSCALE residual remained a bounded synthetic candidate; region work stopped at insufficient training headroom. Twin and PrePlan did not show the required distinctive benefit.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v05/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v05/README_KO.md"
+      },
+      {
+        "path": "study/history/v05/DEVELOPMENT_REVIEW_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v05/DEVELOPMENT_REVIEW_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.06",
+    "stage": "Implement exact physical constraints and model interventions",
+    "implemented": "Built exact source-law output projection and a 24-to-8-to-24 native adapter, direct/residual segmentation comparisons, full-root planning heads, and policy-aligned continuation targets.",
+    "finding_and_decision": "Internal adapter learning was executed, but discovered alignment was not better than the factual control. Shape repair missed a factual guard. MAPSCALE favored a direct model in this source; the planning and query policies were retained.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v06/DEVELOPMENT_REVIEW_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v06/DEVELOPMENT_REVIEW_KO.md"
+      },
+      {
+        "path": "study/history/v06/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v06/README_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.07",
+    "stage": "Isolate learning and protection effects",
+    "implemented": "Ran shape-by-dual and alignment-objective-by-initialization controls; bounded physical correction; controlled histogram bins and duplicate rows; assessed planning weights and selected-path query calibration.",
+    "finding_and_decision": "Joint correction improved mean errors but increased P99; no clear response advantage over simple radial correction. Direct segmentation beat residual by 0.043420 pp at locked thresholds, while temporal versus current-only benefit was 1.500931 pp. Region learners stopped for insufficient action headroom.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v07/DEVELOPMENT_REVIEW_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/DEVELOPMENT_REVIEW_KO.md"
+      },
+      {
+        "path": "study/history/v07/README_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v07/README_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.08",
+    "stage": "Add explicit tail and action-feasibility checks",
+    "implemented": "Confirmed frozen Physical corrections on fresh roots with a paired 7 A root-tail endpoint; tested action-coupled segmentation regions and alignment/appearance factorials; assessed planning calibration weighting and signed query returns.",
+    "finding_and_decision": "Physical mean gains survived but the combined tail gate failed. MAPSCALE learned selection lost to simple fallback. PrePlan did not advance. Twin comparisons used historical panels and were inconclusive.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v08/physical_causal/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/physical_causal/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v08/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/mapscale/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v08/preplan/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/preplan/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v08/twinresolve/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v08/twinresolve/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.09",
+    "stage": "Improve controlled selection mechanisms",
+    "implemented": "Profiled native intervention directions, combined invariant segmentation features with centered utility, made planning weights tie-aware with shrinkage, and learned a first-query gate.",
+    "finding_and_decision": "Factual native passed the specified pilot method comparison; IIT did not. MAPSCALE gained 0.156575 pp over simple fallback on 80 fresh test roots, conditional on the four-condition mixture. PrePlan and Twin retained their baselines.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v09/physical_causal/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v09/physical_causal/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v09/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v09/mapscale/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v09/preplan/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v09/preplan/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v09/twinresolve/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v09/twinresolve/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.10",
+    "stage": "Strengthen controls and restore fresh Twin simulation",
+    "implemented": "Matched native intervention strength more closely, formalized photometric-repair fallback, tested finite planning-group perturbations, and recovered the exact 512-row Twin calibration CSV and simulator source.",
+    "finding_and_decision": "Profiled direction superiority did not persist under stronger strength-only controls. Photometric fallback improved F1 0.464794 pp versus original fallback on the same test data. PrePlan development gains reversed in confirmation. Twin gained new simulation roots but no candidate passed its required policy gates.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v10/physical_causal/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/physical_causal/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v10/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v10/preplan/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/preplan/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v10/twinresolve/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/twinresolve/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.11",
+    "stage": "Freeze candidates before independent confirmation",
+    "implemented": "Used root-aware physical risk learning and a single selected native checkpoint; added raw/repair routing with 19 observable features; tested decision-focused planning heads and observable query-policy value.",
+    "finding_and_decision": "MAPSCALE passed its defined research gate with 22.589196 to 24.302772 pp stress recovery. Selected factual checkpoint97 passed six native research endpoints. Physical external failed its tail criterion; PrePlan and Twin did not advance.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v11/docs/Implementation_and_Results_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/docs/Implementation_and_Results_KO.md"
+      },
+      {
+        "path": "study/history/v11/mapscale/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md"
+      },
+      {
+        "path": "study/history/v11/physical_causal/RESULTS_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.12",
+    "stage": "Challenge previous gains with stronger comparators",
+    "implemented": "Crossed physical parameters/history/noise and matched output interpolation; used raw-centered constrained correction; tested brightness-invariant segmentation routing; matched planning parameterization and query targets.",
+    "finding_and_decision": "No new candidate satisfied every replacement condition. Native weighted intervention did not meet the required adjusted upper-bound superiority versus output interpolation. MAPSCALE brightness invariance did not guarantee preservation. Planning and Twin stopped after development failure.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.13",
+    "stage": "Learn conditional actions and diagnose solver failures",
+    "implemented": "Added 17/34-parameter native conditional heads and equal-input/output controls, raw/half/full correction choices, a 64-action repair union, final-ensemble planning heads, and query cost models.",
+    "finding_and_decision": "Conditional rotation had a strong 16/24 A diagnostic effect signal but failed earlier stages and null protection. Expanded action menus did not reliably beat simpler controls. A Twin inference adapter preserved decisions while removing redundant checkpoint-head computation. All scientific baseline replacements remained unadopted.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.14",
+    "stage": "Target specific protection and decision failures",
+    "implemented": "Added root-tail native penalties, local action-cost regression, deduplicated/raw-relative repair selection, matched boundary head training, and prequery geometry/bagging.",
+    "finding_and_decision": "Native null distortion was reduced at the cost of effect accuracy, exposing a 24 A-specific benefit. Output response improved over v13 binary but did not pass absolute tail criteria. MAPSCALE, PrePlan, and Twin lacked simultaneous replacement evidence.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v14/docs/WorldMechanics_v14_Implementation_and_Results_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v14/docs/WorldMechanics_v14_Implementation_and_Results_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.15",
+    "stage": "Use conservative conditional routing",
+    "implemented": "Compared hidden/output families with equal observable inputs and capacity; separated benefit and lower-tail margin; introduced conservative mask routing, boundary-enriched planning, and geometry-only query residuals.",
+    "finding_and_decision": "No default policy was replaced. Native routing lost its development advantage in 256-root diagnostic confirmation. MAPSCALE did not beat full19 reliably. PrePlan improved progress in all three replicas but introduced one unsafe change. Some scopes were reduced before outcomes because of runtime limits.",
+    "evidence_class": "historical_experiment_document",
+    "sources": [
+      {
+        "path": "study/history/v15/docs/WorldMechanics_v15_Experiments_and_Results_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v15/docs/WorldMechanics_v15_Experiments_and_Results_KO.md"
+      },
+      {
+        "path": "study/history/v15/docs/WorldMechanics_v15_QA_and_Corrections_KO.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v15/docs/WorldMechanics_v15_QA_and_Corrections_KO.md"
+      }
+    ]
+  },
+  {
+    "version": "v0.16",
+    "stage": "Test five branch hypotheses and a separate OOD follow-up",
+    "implemented": "Evaluated one-step action acceleration, sparse repair candidates, a 24 A hybrid plus 32 A guard, transition-aware output correction, and equal-budget query models. Added separately fixed MAPSCALE raw fallback.",
+    "finding_and_decision": "The workload was 44,368 new roots, including 13,376 confirmation roots across distinct experiments. No primary candidate or MAPSCALE follow-up met every replacement criterion. Specific gains and adverse results remain inspectable; current private release and CI are separate engineering milestones.",
+    "evidence_class": "current_release_result_document",
+    "sources": [
+      {
+        "path": "docs/RESULTS.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md"
+      },
+      {
+        "path": "study/PROTOCOL.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md"
+      },
+      {
+        "path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md"
+      },
+      {
+        "path": "docs/REPRODUCIBILITY.md",
+        "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md"
+      }
+    ]
+  }
+]

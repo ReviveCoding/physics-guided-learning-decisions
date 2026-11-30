@@ -1,0 +1,260 @@
+{
+  "chapters": 14,
+  "appendices": 8,
+  "tables": [
+    {
+      "number": 1,
+      "caption": "Notation and terminology"
+    },
+    {
+      "number": 2,
+      "caption": "Research branches and their decision targets"
+    },
+    {
+      "number": 3,
+      "caption": "Representative achievements and the conditions that qualify them"
+    },
+    {
+      "number": 4,
+      "caption": "Purpose of the latest acceptance requirements"
+    },
+    {
+      "number": 5,
+      "caption": "Relationship between established methods and project contributions"
+    },
+    {
+      "number": 6,
+      "caption": "Data sources and their role in the evidence"
+    },
+    {
+      "number": 7,
+      "caption": "Latest generated and reused scenario counts"
+    },
+    {
+      "number": 8,
+      "caption": "Selected original field and information-acquisition results. Intervals are reproduced as reported; a confidence level is not supplied where the checked passage does not establish it."
+    },
+    {
+      "number": 9,
+      "caption": "Canonical shared-state results, with distinct comparators retained."
+    },
+    {
+      "number": 10,
+      "caption": "Early Physical-Causal-Intervention development and the inference supported by each stage."
+    },
+    {
+      "number": 11,
+      "caption": "Representation confirmation on the same 512 roots. Differences are candidate minus output routing; all current composite criteria fail."
+    },
+    {
+      "number": 12,
+      "caption": "Output sample accounting. Each role contains equal numbers from A, B, ordinary, state-of-charge, and taper groups."
+    },
+    {
+      "number": 13,
+      "caption": "Output policies on the same confirmation data. Response MAE uses 3,200 A/B roots; MSE and tail use 8,000 roots. Harm and avoidance are relative to the original boosting predictor."
+    },
+    {
+      "number": 14,
+      "caption": "What the original performance supports"
+    },
+    {
+      "number": 15,
+      "caption": "Synthetic temporal correction and the evolution of strong comparators"
+    },
+    {
+      "number": 16,
+      "caption": "Fixed components and observed features"
+    },
+    {
+      "number": 17,
+      "caption": "Target, model, and decision rule"
+    },
+    {
+      "number": 18,
+      "caption": "Primary confirmation: a bounded gain and a decisive failure"
+    },
+    {
+      "number": 19,
+      "caption": "ETH/UCY: observable correction and scene shift"
+    },
+    {
+      "number": 20,
+      "caption": "Historical evolution: what improved and what did not"
+    },
+    {
+      "number": 21,
+      "caption": "Fitting, threshold selection, and confirmation requirements"
+    },
+    {
+      "number": 22,
+      "caption": "Confirmation, strong controls, and opportunity accounting"
+    },
+    {
+      "number": 23,
+      "caption": "Original data and measured forecasting results"
+    },
+    {
+      "number": 24,
+      "caption": "Original control results and strong scheduling comparisons"
+    },
+    {
+      "number": 25,
+      "caption": "Query-before-information architecture"
+    },
+    {
+      "number": 26,
+      "caption": "Current objective and allocation of conditional futures"
+    },
+    {
+      "number": 27,
+      "caption": "Latest results and the no-adoption decision"
+    },
+    {
+      "number": 28,
+      "caption": "Latest results and the no-adoption decision"
+    },
+    {
+      "number": 29,
+      "caption": "Latest results and the no-adoption decision"
+    },
+    {
+      "number": 30,
+      "caption": "Future noise and an explanatory saved case"
+    },
+    {
+      "number": 31,
+      "caption": "Future noise and an explanatory saved case"
+    },
+    {
+      "number": 32,
+      "caption": "Interpretation of the latest candidate comparisons"
+    },
+    {
+      "number": 33,
+      "caption": "Recorded execution environment"
+    },
+    {
+      "number": 34,
+      "caption": "Verification evidence and practical limits"
+    },
+    {
+      "number": 35,
+      "caption": "Objectives and demonstrated status"
+    },
+    {
+      "number": 36,
+      "caption": "Proposed work and the decision it would support"
+    },
+    {
+      "number": 37,
+      "caption": "Appendix A Implementation terminology"
+    },
+    {
+      "number": 38,
+      "caption": "PrePlan 339-column input blocks"
+    },
+    {
+      "number": 39,
+      "caption": "MAPSCALE 78-column input blocks"
+    },
+    {
+      "number": 40,
+      "caption": "Physical Representation local features"
+    },
+    {
+      "number": 41,
+      "caption": "Physical Output local features"
+    },
+    {
+      "number": 42,
+      "caption": "MAPSCALE inherited observation features"
+    },
+    {
+      "number": 43,
+      "caption": "TwinResolve pre-query features"
+    },
+    {
+      "number": 44,
+      "caption": "F6 Portable collection"
+    },
+    {
+      "number": 45,
+      "caption": "G5 Prioritized work register"
+    }
+  ],
+  "figures": [
+    {
+      "number": 1,
+      "id": "F02",
+      "title": "Research lineage and newly fitted components",
+      "caption": "Four original lineages lead to inherited fixed components and 22 newly fitted v0.16 estimators. The physical work has separate Representation and Output branches. New confirmation cohorts do not turn these studies into one pooled dataset. [S-MODELS; S-PROVENANCE; S-CONTRACTS]"
+    },
+    {
+      "number": 2,
+      "id": "F01",
+      "title": "Observation and evaluation information paths",
+      "caption": "Common research pattern across the five branches. Privileged labels and futures form targets and evaluate outcomes, while execution uses permitted observation features. The diagram is an explanatory abstraction, not a deployed jointly trained service. [S-CONTRACTS; S-PROTOCOL]"
+    },
+    {
+      "number": 3,
+      "id": "F11",
+      "title": "An observation-equivalent physical counterexample",
+      "caption": "The original constructed pair has identical permitted history but opposite intervention signs. Its effect separation is 1.447279 A, giving a pair-specific minimum worst-case absolute error of approximately 0.7236 A for an observation-only estimator. The diagram reproduces the reported example; it is not a new experiment or a frequency estimate. [S-PC, p. 11; S-DOS]"
+    },
+    {
+      "number": 4,
+      "id": "F03",
+      "title": "Internal and output intervention locations",
+      "caption": "The two physical branches differ in their input information and where a candidate intervention acts. Representation uses recipient, donor, and crossed-condition observations; Output uses local history features. Their performance should not be attributed to identical information access. [S-NATIVE-CODE; S-OUTPUT-CODE; S-CONTRACTS]"
+    },
+    {
+      "number": 5,
+      "id": "F04",
+      "title": "Native intervention effects and null protection",
+      "caption": "Native confirmation on 512 synthetic roots. Left: effect-MAE differences relative to the inherited output router. Right: maximum null-cell by command mean distortion. Circles are point estimates; lines terminate only at the saved one-sided 99% upper endpoint. The effect gate requires upper < -0.02 A, and the null gate requires upper <= 0.10 A. The null endpoint concerns the maximum of 16 cell-command means, not every individual root. No plotted policy passes both confirmation requirements. [S-NATIVE-RESULT]"
+    },
+    {
+      "number": 6,
+      "id": "F05",
+      "title": "Output correction: response and tail transitions",
+      "caption": "The selected natural-transition output policy improves confirmation response MAE relative to raw output but is worse than frozen v0.12. Left: primary-minus-comparator response differences with the saved two-sided 95% intervals, based on separate A/B resampling over 3,200 response roots. The source metadata n_roots=8,000 denotes the whole input array, not the response subset. Right: paired counts of newly created and avoided events whose scenario maximum absolute error exceeds 7 A, on all 800/2,000/8,000 stage roots. Counts are not rates. Calibration has two new events and one avoidance; confirmation has one new event and four avoidances. The confirmation raw-relative pass does not resolve the earlier calibration or strong-comparator failures. [S-OUTPUT-RESULT]"
+    },
+    {
+      "number": 7,
+      "id": "F06",
+      "title": "MAPSCALE: separate confirmation cohorts",
+      "caption": "Main sparse selection and the later raw-fallback follow-up are evaluated on different confirmation cohorts of 80 roots each. Every contrast uses its own cohort's comparator. Left: mean ID8 F1 differences from the frozen 19-feature selector, in percentage points; whiskers extend only to the saved one-sided 99% lower endpoint. Right: point differences for legacy conditions versus repair and clean OOD conditions versus raw. The protection threshold is -0.1 percentage point. Main selection passes legacy protection but loses 24.666/30.692 points on the two clean OOD conditions. The follow-up restores raw OOD behavior but loses legacy performance and its ID8 lower bound against the 19-feature selector is negative. No absolute means are subtracted across cohorts. [S-MAP-RESULT; S-GUARD-RESULT]"
+    },
+    {
+      "number": 8,
+      "id": "F07",
+      "title": "PrePlan confirmation by replica",
+      "caption": "Each replica has 1,536 independent synthetic confirmation roots and is reported separately. Left: roots with any safely faster action, roots whose adjacent faster action is safe, and safe opportunities captured by the learned one-step policy, all relative to the ordinary policy. The learned policy creates 1/0/1 new unsafe actions in replicas 0/1/2. Right: mean progress differences from ordinary for learned and matched simple-score policies, with saved two-sided 95% intervals. Progress includes distance gained by unsafe changes. Thus positive progress alone is not a safe-capture result. Replicas are not pooled into a single inferential sample. [S-CLAIMS; S-DIAGNOSTICS]"
+    },
+    {
+      "number": 9,
+      "id": "F12",
+      "title": "Two stored decisions with different outcomes",
+      "caption": "Left: PrePlan replica-0 root 553 (source seed 2070776179), the sole newly unsafe learned-policy case in that replica. The ordinary action has true margin +3.2221 m and 12 m progress; the selected faster action has margin -0.3567 m and 24 m progress. The learned score -0.4344 exceeds the frozen cut -0.4773 despite both being negative. Right: Twin confirmation root 84, seed tuple [202611291605,3,84]. The primary selects no-query at every checkpoint, with cost differences +0.003795,-0.005988,-0.010483 versus on_cost and mean -0.004225. Twin root 84 was selected after outcomes as the median of 27 beneficial roots; it does not overturn aggregate no-adoption. These are individual saved cases with no inferential intervals. No raw trajectory or seven-day history reconstruction is implied. [S-CASES]"
+    },
+    {
+      "number": 10,
+      "id": "F08",
+      "title": "TwinResolve: six confirmation routers",
+      "caption": "Confirmation objective differences from the fit-selected on_cost constant for all six routers, on 96 synthetic roots after averaging 32 common futures and three fixed checkpoints within root. Circles show candidate-minus-on_cost means; right caps show the saved adjusted one-sided upper endpoints at quantile 1-0.05/6. Adaptive20 is the development-selected primary. All point differences are unfavorable. The practical confirmation requirement is a primary mean below -0.001, together with the specified upper-bound and checkpoint-direction requirements against all constants and stages. Positive upper endpoints indicate failure to establish required superiority; they do not by themselves prove significant inferiority. The local adjustment does not establish a global simultaneous guarantee over the complete research history. [S-TWIN-CONF]"
+    },
+    {
+      "number": 11,
+      "id": "F13",
+      "title": "Execution measurements with separate scopes",
+      "caption": "Left: MAPSCALE v0.10 medians across the saved 120 timing cases per implementation, using 10 test roots, four conditions, and three rotated-order repeats. These are case medians, not medians after averaging within root. Observed feature preparation, matching, required model execution and selection are included; data generation, file I/O and external reference acquisition are excluded. Original lazy is faster than repair lazy, so comparison with original eager alone would overstate the repair's efficiency. Right: a separate Twin v0.13 reachable-leaf-bound audit, with 144 comparisons on four roots. Median runtime rises from 18.158 to 55.946 ms with zero early stops that save tree evaluation and zero mean saved tree rows. Fourteen certified stop outcomes do not mean fourteen early computational exits. Both panels are descriptive shared-host CPU measurements, with different workloads and no plotted uncertainty interval or cross-project speedup. [S-V10-MAP; S-V13-TWIN]"
+    },
+    {
+      "number": 12,
+      "id": "F10",
+      "title": "Verification operations and their limits",
+      "caption": "Identity checks, saved-data recomputation, recorded full replay, and restoration are distinct operations. The diagram does not imply that one operation establishes independent reproduction or field validity. [S-CI; S-AUDIT; S-REPLAY; S-RESTORE]"
+    }
+  ]
+}

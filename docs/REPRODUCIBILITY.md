@@ -2,12 +2,14 @@
 
 WorldMechanics v0.16 supports three distinct operations: verifying packaged files, recomputing results from saved evaluation data, and regenerating the experiments from inherited source archives. Completing one operation does not imply that the others have been completed.
 
+The commands below use Bash on Linux or WSL2, from the repository root. Use [PORTABILITY.md](PORTABILITY.md) for the separately supplied v0.16.0 offline backup, its archive checks and recovery commands, and the recorded restoration scope. The [CI guide](CI.md) defines the lightweight verification scope.
+
 ## 1. Verify the packaged study
 
 Run from the repository root with Python 3.11 or later. This command uses only the Python standard library.
 
 ```bash
-python study/code/verify_bundle.py
+python3 study/code/verify_bundle.py
 ```
 
 The verifier checks each member listed in [CONTENTS_SHA256.json](../study/CONTENTS_SHA256.json). The manifest describes the packaged study, including its documentation. A hash match confirms file identity against that manifest; it is not a test of the scientific conclusion.
@@ -17,7 +19,7 @@ The verifier checks each member listed in [CONTENTS_SHA256.json](../study/CONTEN
 The release verification command uses Python 3.12 and the lightweight dependency set. It verifies the manifest's complete coverage, parses JSON and NPZ evidence, checks Python syntax, and reruns the 223-check audit on a temporary copy:
 
 ```bash
-python -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-ci.txt
 python tools/verify_evidence.py --study-dir study --report build/verification.json
@@ -36,9 +38,9 @@ Use an unused copy destination for each direct audit. The audit dependencies are
 
 ## 3. Regenerate the complete experiment
 
-Full regeneration requires 15 original dependency archives containing inherited generators, source trees, models, and earlier experiment packages. The latest study alone does not provide the full dependency closure. The expected archive hashes are recorded in [INPUT_SHA256.json](../study/INPUT_SHA256.json); the restoration logic is in [restore.py](../study/code/restore.py).
+Full regeneration requires 15 original dependency archives containing inherited generators, source trees, models, and earlier experiment packages. These original archives are supplied separately from the GitHub repository. The expected archive hashes are recorded in [INPUT_SHA256.json](../study/INPUT_SHA256.json); the restoration logic is in [restore.py](../study/code/restore.py). The [portability guide](PORTABILITY.md) covers verifying the complete transfer before a new run.
 
-Keep the original archives below one parent directory. The v0.14 Core and PrePlan archives must be in the same subdirectory. Supply a new or empty output directory:
+Keep the original archives below one parent directory. The v0.14 Core and PrePlan archives must be in the same subdirectory. Use the Python 3.12 environment created above and supply a new or empty output directory outside `study/` so the frozen evidence remains intact:
 
 ```bash
 python -m pip install -r study/requirements.txt

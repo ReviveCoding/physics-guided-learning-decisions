@@ -3,3 +3,9 @@
 *.joblib binary
 *.so binary
 *.zip binary
+*.docx binary
+*.pdf binary
+*.png binary
+
+# Markdown uses trailing spaces for intentional line breaks.
+*.md whitespace=-blank-at-eol,-blank-at-eof

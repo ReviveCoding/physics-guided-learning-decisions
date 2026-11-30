@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   verify:
-    name: Verify WM16 evidence
+    name: Verify research evidence and publications
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
@@ -38,11 +38,15 @@ jobs:
         run: python -m pip install --disable-pip-version-check -r requirements-ci.txt
       - name: Recompute and verify evidence
         run: python tools/verify_evidence.py --study-dir study --report build/verification.json
+      - name: Verify report files and document links
+        run: python tools/verify_publication.py --repo-dir . --report build/publication.json
       - name: Preserve verification receipt
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: wm16-verification-${{ github.run_id }}-${{ github.run_attempt }}
-          path: build/verification.json
+          path: |
+            build/verification.json
+            build/publication.json
           if-no-files-found: ignore
           retention-days: 30

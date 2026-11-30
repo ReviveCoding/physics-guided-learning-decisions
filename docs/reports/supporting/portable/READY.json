@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "project": "WorldMechanics",
+  "version": "v0.16.0",
+  "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "status": "passed",
+  "verified_utc": "2026-11-30T18:08:33.893030+00:00",
+  "storage_filesystem": "exFAT",
+  "execution_platform": "Linux x86_64 / WSL2 on a native Linux filesystem",
+  "original_count": 16,
+  "dependency_count": 15,
+  "original_bytes": 3323622937,
+  "original_sha256_and_crc_passed": true,
+  "payload": {
+    "file_name": "WorldMechanics-v0.16.0-portable-payload.tar",
+    "size_bytes": 3922722816,
+    "sha256": "f3419e0970feffd52f7691deba81e2a0a7702c0292687cc02603915005f6f0dd"
+  },
+  "git_bundle_clean_clone_passed": true,
+  "restored_files_verified": 8103,
+  "restored_file_sha256_mismatches": 0,
+  "native_libraries_loaded": [
+    "frozen/project_methods_v10/twinresolve/runtime/dispatch.so",
+    "project_methods_v11/twinresolve/runtime/dispatch.so",
+    "project_methods_v12/twinresolve/runtime/dispatch.so",
+    "project_methods_v13/twinresolve/runtime/dispatch.so",
+    "project_methods_v14/twinresolve/runtime/dispatch.so",
+    "project_methods_v15/twinresolve/runtime/dispatch.so"
+  ],
+  "python": "3.12.14",
+  "pinned_primary_packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "Pillow": "13.0.0"
+  },
+  "offline_wheel_count": 17,
+  "runtime_relocation_passed": true,
+  "saved_data_checks_passed": 223,
+  "packaged_study_files_verified": 506,
+  "full_training_repeated": false,
+  "new_research_experiments_run": false,
+  "physical_second_computer_tested": false,
+  "required_host_tools": [
+    "Bash",
+    "GNU tar with xattr support",
+    "Git"
+  ],
+  "legacy_repository_preserved": true,
+  "guide": "PORTABLE_RESTORE_GUIDE_KO.md",
+  "restore_script": "restore_from_backup.sh",
+  "detailed_manifests": [
+    {
+      "path": "receipts/RESTORED_FILES_SHA256.json",
+      "bytes": 1928737,
+      "sha256": "26411ba1c4780f417bd7a69fde1e5d125a8a0c2b71a44add1fad2d37e549052d"
+    },
+    {
+      "path": "receipts/ARCHIVE_VERIFICATION_MEMBER_SHA256.json",
+      "bytes": 1271774,
+      "sha256": "8d320aa1359d6884182ea373b152f5b580ddfe33720ed3d0f29c725b0a412530"
+    },
+    {
+      "path": "receipts/RUNTIME_FILES_SHA256.json",
+      "bytes": 2695830,
+      "sha256": "57de9e7ee38c0c30128272c33cfd48f17567851b45ec4f2e25325355b0a8e4ad"
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "created_date": "2026-11-30",
+  "commit": "f0eaa04089cb1f30ee281dfe84165861cd914af7",
+  "original_dossier_sha256": "cab67bd8adac12f3d48430c6df2c1845fd6ee000f3baaeecfa0452618dc63a82",
+  "sources": [
+    {
+      "source_id": "DOSSIER",
+      "kind": "archived_document"
+    },
+    {
+      "source_id": "PACK",
+      "kind": "archived_document"
+    },
+    {
+      "source_id": "ORIG-PC",
+      "kind": "archived_document"
+    },
+    {
+      "source_id": "ORIG-TWIN",
+      "kind": "archived_document"
+    },
+    {
+      "source_id": "ORIG-MAP",
+      "kind": "archived_document"
+    },
+    {
+      "source_id": "ORIG-PRE",
+      "kind": "archived_document"
+    },
+    {
+      "source_id": "COMMIT",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/tree/f0eaa04089cb1f30ee281dfe84165861cd914af7",
+      "kind": "immutable_repository_tree"
+    },
+    {
+      "source_id": "RESULTS",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/RESULTS.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "docs/RESULTS.md",
+      "local_verified_path": "RESULTS.md",
+      "exists": true,
+      "bytes": 17423,
+      "sha256": "07ebb4331038eaa2d99551a53a9ae929d0e2df468c613eb86c2b4f8ec404eb26"
+    },
+    {
+      "source_id": "PROVENANCE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/PROVENANCE.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "docs/PROVENANCE.md",
+      "local_verified_path": "PROVENANCE.md",
+      "exists": true,
+      "bytes": 3747,
+      "sha256": "bd76c97ddfc41a5920af49b4f4bd378c6e3a1447a6cd01aa499d6ad0709d6858"
+    },
+    {
+      "source_id": "REPRO",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/REPRODUCIBILITY.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "docs/REPRODUCIBILITY.md",
+      "local_verified_path": "REPRODUCIBILITY.md",
+      "exists": true,
+      "bytes": 5886,
+      "sha256": "30cc3d0cef0f7a7376643386b21a82710b0a2eb7589eed0b78e69a78cf3b01b5"
+    },
+    {
+      "source_id": "CI",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/docs/CI.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "docs/CI.md",
+      "local_verified_path": "CI.md",
+      "exists": true,
+      "bytes": 2712,
+      "sha256": "e4ba34a1739651cd076c7323f27511f8434aefe66ef6e473b58739b88c3da5e4"
+    },
+    {
+      "source_id": "PROTOCOL",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/PROTOCOL.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/PROTOCOL.md",
+      "local_verified_path": "study/PROTOCOL.md",
+      "exists": true,
+      "bytes": 5110,
+      "sha256": "9c0e746536c996fcd9c3d5f55a0a93a206769cb8b038c2b5d46d6360102a26e8"
+    },
+    {
+      "source_id": "FOLLOWUP",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "local_verified_path": "study/MAPSCALE_FOLLOWUP_PROTOCOL.md",
+      "exists": true,
+      "bytes": 938,
+      "sha256": "a4df704644a0687ac7c12ca81e9afd1fe9d233e679f9a1bd9fe7ff2a4cfb1fa4"
+    },
+    {
+      "source_id": "INPUTS",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/INPUT_SHA256.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/INPUT_SHA256.json",
+      "local_verified_path": "study/INPUT_SHA256.json",
+      "exists": true,
+      "bytes": 1827,
+      "sha256": "d0918232e0f2f5a68255aed08f47b65078364ffb02f3facdc77f05224565c12d"
+    },
+    {
+      "source_id": "ARCHIVE-LINKS",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/ARCHIVE_LINKS.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/ARCHIVE_LINKS.md",
+      "local_verified_path": "study/ARCHIVE_LINKS.md",
+      "exists": true,
+      "bytes": 1004,
+      "sha256": "05966ab1e3959add50d477dc9edea49bdce053343e7ae70d786fd12ae85dfbd5"
+    },
+    {
+      "source_id": "RESTORE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/restore.py",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/code/restore.py",
+      "local_verified_path": "study/code/restore.py",
+      "exists": true,
+      "bytes": 1443,
+      "sha256": "9f959f778c2b55f48c9cdb70736110701d12cc714362e4ea99f324f355ba6dec"
+    },
+    {
+      "source_id": "AUDIT",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/v16_audit.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/v16_audit.json",
+      "local_verified_path": "study/results/v16_audit.json",
+      "exists": true,
+      "bytes": 11524,
+      "sha256": "9764feab9d2081e069a6e267044df390615baa764f64d770843e59d38247c459"
+    },
+    {
+      "source_id": "REPLAY",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/full_replay.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/full_replay.json",
+      "local_verified_path": "study/results/full_replay.json",
+      "exists": true,
+      "bytes": 103,
+      "sha256": "7c8ddbd84c7b770bdd5ff99f273fbcb14b644663eb70013763106b90322cde80"
+    },
+    {
+      "source_id": "BASELINE-QA",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/baseline_replay/INTEGRATED_QA.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/baseline_replay/INTEGRATED_QA.json",
+      "local_verified_path": "study/results/baseline_replay/INTEGRATED_QA.json",
+      "exists": true,
+      "bytes": 5569,
+      "sha256": "e8f832f57a54d2a5a05b8b21448ffd56d1adb09f6cbd32ab56854c99379344b8"
+    },
+    {
+      "source_id": "DIAGNOSTICS",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/diagnostics.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/diagnostics.json",
+      "local_verified_path": "study/results/diagnostics.json",
+      "exists": true,
+      "bytes": 3644,
+      "sha256": "ded88e24edb9addc9bafbd677616f69599ff9fabee6957bfac771d1924fc632e"
+    },
+    {
+      "source_id": "V01-PLAN",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/DEVELOPMENT_PLAN_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v01/DEVELOPMENT_PLAN_KO.md",
+      "local_verified_path": "study/history/v01/DEVELOPMENT_PLAN_KO.md",
+      "exists": true,
+      "bytes": 11412,
+      "sha256": "aec0296a93cf80996be6aac9c61126eaa1304e2db89d0f144757ace836f32cb8"
+    },
+    {
+      "source_id": "V01-SOURCES",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v01/SOURCES.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v01/SOURCES.md",
+      "local_verified_path": "study/history/v01/SOURCES.md",
+      "exists": true,
+      "bytes": 3484,
+      "sha256": "d808d28e14b27e88883a13bbd8603c9d1034474d0f5b35c3a5c50048ca23fbd2"
+    },
+    {
+      "source_id": "V02",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v02/README_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v02/README_KO.md",
+      "local_verified_path": "study/history/v02/README_KO.md",
+      "exists": true,
+      "bytes": 11429,
+      "sha256": "bccdff9ff2945347a8ed3afa2aa728aa2e644fd5c8c284ccfa0d676bca002a66"
+    },
+    {
+      "source_id": "V10-MAP",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v10/mapscale/RESULTS_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v10/mapscale/RESULTS_KO.md",
+      "local_verified_path": "study/history/v10/mapscale/RESULTS_KO.md",
+      "exists": true,
+      "bytes": 11218,
+      "sha256": "e9577e15f3db103c58089c4d733ef39d3fa84d73a0e8fa2b432aa932296f303f"
+    },
+    {
+      "source_id": "V11-INTEGRATED",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/docs/Implementation_and_Results_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v11/docs/Implementation_and_Results_KO.md",
+      "local_verified_path": "study/history/v11/docs/Implementation_and_Results_KO.md",
+      "exists": true,
+      "bytes": 49514,
+      "sha256": "5b29fc0e1f59a5c2f8900492c2e13e8ec6fdc57e25f915ddb2c24d5ab99e47c3"
+    },
+    {
+      "source_id": "V11-PC",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/physical_causal/RESULTS_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v11/physical_causal/RESULTS_KO.md",
+      "local_verified_path": "study/history/v11/physical_causal/RESULTS_KO.md",
+      "exists": true,
+      "bytes": 9728,
+      "sha256": "7ae1d45ebfaadbedb70f396be5488bc1f87e5d36fafdf2f4bf1ef00c5f9c84f1"
+    },
+    {
+      "source_id": "V11-MAP",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v11/mapscale/RESULTS_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v11/mapscale/RESULTS_KO.md",
+      "local_verified_path": "study/history/v11/mapscale/RESULTS_KO.md",
+      "exists": true,
+      "bytes": 9492,
+      "sha256": "2c6c7ea0ef27d91c03b48661475f23ae1b6e2e32aecdb89abbe6ec43596fcd9d"
+    },
+    {
+      "source_id": "V12",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md",
+      "local_verified_path": "study/history/v12/docs/WorldMechanics_v12_Implemented_and_Verified_KO.md",
+      "exists": true,
+      "bytes": 62709,
+      "sha256": "5843464b4c72e6759fd87d8c5f9fc6a635119edb4be5ee386d02727d72397ecd"
+    },
+    {
+      "source_id": "V13",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md",
+      "local_verified_path": "study/history/v13/docs/WorldMechanics_v13_Implementation_and_Results_KO.md",
+      "exists": true,
+      "bytes": 23505,
+      "sha256": "4ed6ed1e08f30cb7a3f13c0e215dd61af0ad472ddd89021016fe22448d2142df"
+    },
+    {
+      "source_id": "NATIVE-CODE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/native.py",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/code/native.py",
+      "local_verified_path": "study/code/native.py",
+      "exists": true,
+      "bytes": 3903,
+      "sha256": "2bc24887fcc0e9fb8271f3cc4147e932838bc4025f336245a7be6c6501a960d4"
+    },
+    {
+      "source_id": "NATIVE-RESULT",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/native/results.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/native/results.json",
+      "local_verified_path": "study/results/native/results.json",
+      "exists": true,
+      "bytes": 8627,
+      "sha256": "8ef1e1f1f87e491d07e083a3e2cd61eba8ba013e7c861b378e06e12756203855"
+    },
+    {
+      "source_id": "OUTPUT-CODE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/output.py",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/code/output.py",
+      "local_verified_path": "study/code/output.py",
+      "exists": true,
+      "bytes": 5921,
+      "sha256": "573fc1525a1adb0a4b16eda171248285dd075e4079e9adb5e6951c71cee5c838"
+    },
+    {
+      "source_id": "OUTPUT-CONF",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/confirmation.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/output/confirmation.json",
+      "local_verified_path": "study/results/output/confirmation.json",
+      "exists": true,
+      "bytes": 9142,
+      "sha256": "485a4c2d4d088e8ac4ea0f6663ce044da0a275c58902b0696bcf6883240d87f1"
+    },
+    {
+      "source_id": "OUTPUT-CAL",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/output/calibration.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/output/calibration.json",
+      "local_verified_path": "study/results/output/calibration.json",
+      "exists": true,
+      "bytes": 3326,
+      "sha256": "463cccddd936691284c954f3eb965370282f9ff26425e0c71755c2a57e0042f3"
+    },
+    {
+      "source_id": "MAP-CODE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/mapscale.py",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/code/mapscale.py",
+      "local_verified_path": "study/code/mapscale.py",
+      "exists": true,
+      "bytes": 6283,
+      "sha256": "116cf21fa342d22be27ba750725013819ed092c6bef7e21d5a2670b3ab949620"
+    },
+    {
+      "source_id": "MAP-RESULT",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/mapscale/results.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/mapscale/results.json",
+      "local_verified_path": "study/results/mapscale/results.json",
+      "exists": true,
+      "bytes": 24707,
+      "sha256": "a92beb99b4901c9ba1ff5763eac34c59d1b9d3361b3253b62dcc59596db0b709"
+    },
+    {
+      "source_id": "GUARD-RESULT",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/map_guard/results.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/map_guard/results.json",
+      "local_verified_path": "study/results/map_guard/results.json",
+      "exists": true,
+      "bytes": 24856,
+      "sha256": "3b4e8b830adb42c8ef5b75bf4c1c2aa55367755de277f610a90222ac5c5f19e3"
+    },
+    {
+      "source_id": "PRE-CODE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/preplan.py",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/code/preplan.py",
+      "local_verified_path": "study/code/preplan.py",
+      "exists": true,
+      "bytes": 3740,
+      "sha256": "07a2a318ab84765aa9237333e447f816e80d733b0e44c5b32343016bd342695e"
+    },
+    {
+      "source_id": "PRE0",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep0.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/preplan/rep0.json",
+      "local_verified_path": "study/results/preplan/rep0.json",
+      "exists": true,
+      "bytes": 7292,
+      "sha256": "4feb82b594cfc3d738781bbc0be51f8cf3df04195363cf2945272cbef3d5933b"
+    },
+    {
+      "source_id": "PRE1",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep1.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/preplan/rep1.json",
+      "local_verified_path": "study/results/preplan/rep1.json",
+      "exists": true,
+      "bytes": 7192,
+      "sha256": "193d12e463c9e3ae377a9a6f4a9d62de81b7ffd92fc076b6ffa6d8fc6d462478"
+    },
+    {
+      "source_id": "PRE2",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/preplan/rep2.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/preplan/rep2.json",
+      "local_verified_path": "study/results/preplan/rep2.json",
+      "exists": true,
+      "bytes": 7252,
+      "sha256": "8a4c103d766ae00ff2a21b45fe289155bd892e6bf7f2dd2f6f02cb5f7ed4095f"
+    },
+    {
+      "source_id": "TWIN-CODE",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/code/twin.py",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/code/twin.py",
+      "local_verified_path": "study/code/twin.py",
+      "exists": true,
+      "bytes": 5658,
+      "sha256": "dfb88891cb88c2f21c4b9dddf19083b9ecc439f2513fc2d9165239cb797dcbe4"
+    },
+    {
+      "source_id": "TWIN-ALLOCATION",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/allocation.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/twin/allocation.json",
+      "local_verified_path": "study/results/twin/allocation.json",
+      "exists": true,
+      "bytes": 3681,
+      "sha256": "9d994ccd0bd73291d60f6eb9b022b7d39ece6cc4de1c6505e222f366b45df72c"
+    },
+    {
+      "source_id": "TWIN-CONF",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/confirmation.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/twin/confirmation.json",
+      "local_verified_path": "study/results/twin/confirmation.json",
+      "exists": true,
+      "bytes": 11691,
+      "sha256": "1596bd569c5c0502bf6b83752b06cf0135c998b1503371d90f23bd2463972a45"
+    },
+    {
+      "source_id": "TWIN-RESULT",
+      "url": "https://github.com/ReviveCoding/WorldMechanics/blob/f0eaa04089cb1f30ee281dfe84165861cd914af7/study/results/twin/results.json",
+      "kind": "immutable_repository_file",
+      "repository_path": "study/results/twin/results.json",
+      "local_verified_path": "study/results/twin/results.json",
+      "exists": true,
+      "bytes": 40761,
+      "sha256": "8c6c58efd0d1183b250ab4b7d9ec73e065bbb68cac8e4996269ad5da263a07db"
+    }
+  ],
+  "explicit_additional_paths": [
+    {
+      "repository_path": "study/code",
+      "exists": true,
+      "kind": "directory"
+    },
+    {
+      "repository_path": "study/history",
+      "exists": true,
+      "kind": "directory"
+    },
+    {
+      "repository_path": "study/results",
+      "exists": true,
+      "kind": "directory"
+    },
+    {
+      "repository_path": "study/results/map_guard/confirmation_decisions.npz",
+      "exists": true,
+      "kind": "file"
+    },
+    {
+      "repository_path": "study/results/map_guard/confirmation_guard.npz",
+      "exists": true,
+      "kind": "file"
+    },
+    {
+      "repository_path": "study/results/mapscale/confirmation_decisions.npz",
+      "exists": true,
+      "kind": "file"
+    },
+    {
+      "repository_path": "study/results/native/confirmation.npz",
+      "exists": true,
+      "kind": "file"
+    },
+    {
+      "repository_path": "study/results/output/confirmation.npz",
+      "exists": true,
+      "kind": "file"
+    },
+    {
+      "repository_path": "study/results/twin/confirmation_bank.npz",
+      "exists": true,
+      "kind": "file"
+    }
+  ]
+}
