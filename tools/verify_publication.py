@@ -41,11 +41,8 @@ def require(condition: bool, message: str) -> None:
 
 
 def digest(path: Path) -> str:
-    value = hashlib.sha256()
     with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            value.update(chunk)
-    return value.hexdigest()
+        return hashlib.file_digest(handle, "sha256").hexdigest()
 
 
 def read_json(path: Path):
@@ -137,14 +134,14 @@ def verify_manifest(reports: Path) -> tuple[dict, list[Path]]:
 def verify_docx(path: Path) -> None:
     with zipfile.ZipFile(path) as archive:
         members = archive.infolist()
-        names = [member.filename for member in members]
-        require(len(names) == len(set(names)), f"Duplicate DOCX ZIP member: {path.name}")
+        names = {member.filename for member in members}
+        require(len(names) == len(members), f"Duplicate DOCX ZIP member: {path.name}")
         for member in members:
             name = member.filename.rstrip("/") if member.is_dir() else member.filename
             require(safe_relative_name(name), f"Unsafe DOCX ZIP member: {path.name}:{name}")
             require(not stat.S_ISLNK(member.external_attr >> 16), f"DOCX ZIP symlink: {path.name}:{name}")
         expected = {"[Content_Types].xml", "_rels/.rels", "word/document.xml"}
-        require(expected <= set(names), f"Missing DOCX content: {path.name}")
+        require(expected <= names, f"Missing DOCX content: {path.name}")
         require(archive.testzip() is None, f"DOCX ZIP CRC mismatch: {path.name}")
         types = ET.fromstring(archive.read("[Content_Types].xml"))
         main_type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"
