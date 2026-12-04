@@ -161,7 +161,14 @@ def recompute_audit(study: Path) -> dict:
     with tempfile.TemporaryDirectory(prefix="wm16-verification-") as temporary:
         root = Path(temporary)
         copied = root / "study"
-        shutil.copytree(study, copied)
+        outputs = {"v16_audit.json", "diagnostics.json"}
+
+        def omit_expected(directory, names):
+            return outputs.intersection(names) if Path(directory) == study / "results" else set()
+
+        shutil.copytree(study, copied, ignore=omit_expected)
+        for name in outputs:
+            require(not os.path.lexists(copied / "results" / name), f"Expected absent before audit: {name}")
         baseline = root / "baseline"
         baseline.mkdir()
         environment = os.environ.copy()
@@ -187,6 +194,9 @@ def recompute_audit(study: Path) -> dict:
             result.returncode == 0,
             f"Audit process failed ({result.returncode}): {result.stdout}\n{result.stderr}",
         )
+        for name in outputs:
+            path = copied / "results" / name
+            require(path.is_file() and not path.is_symlink(), f"Audit failed to generate {name}")
         audit = read_json(copied / "results/v16_audit.json")
         diagnostics = read_json(copied / "results/diagnostics.json")
         checks = audit.get("checks", {})

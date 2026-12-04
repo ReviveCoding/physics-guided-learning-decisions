@@ -39,7 +39,7 @@ jobs:
       - name: Check recovery shell syntax
         run: bash -n tools/restore_latest.sh
       - name: Test checkpoint recovery safety
-        run: python -m unittest discover -s tests -p 'test_restore_checkpoint.py'
+        run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Recompute and verify evidence
         run: python tools/verify_evidence.py --study-dir study --report build/verification.json
       - name: Verify report files and document links
