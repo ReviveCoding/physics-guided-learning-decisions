@@ -1,6 +1,8 @@
-# MAPSCALE v0.5 결과
+# MAPSCALE v0.5 results (Korean report)
 
-교정 안내: 실제 최초 문서는 correction/initial_reports에 보존했다. 진단 geometry label과 risk target의 authoritative 교정은 [CORRECTION_KO.md](correction/CORRECTION_KO.md)와 [CORRECTION_QA.json](correction/CORRECTION_QA.json)을 따른다. Main policy·test 성능·guard 수치는 변경하지 않았으며, guard 보장은 고정된 index/occlusion 조건 설계의 평균 위험으로 한정한다. 별도 [단일 region 보완 결과](region_supplement/RESULTS_KO.md)는 실제 oracle headroom 0.00019707이 최소 0.0005에 미달해 후속 학습을 중단했다.
+The following paths refer to the original v0.5 package. The first reports are in `correction/initial_reports`. For corrected diagnostic geometry labels and risk targets, consult `correction/CORRECTION_KO.md` and `correction/CORRECTION_QA.json` in that package. The main policy, test scores and guard values stayed the same. The guard covers mean risk under the fixed index and occlusion design only.
+
+The single-region study (`region_supplement/RESULTS_KO.md`) stopped before further training because its oracle headroom of 0.00019707 fell below the required 0.0005. The [current MAPSCALE results](../../../../docs/RESULTS.md#mapscale) describe the later evaluation separately.
 
 ## 결정
 
