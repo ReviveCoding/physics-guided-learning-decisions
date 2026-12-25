@@ -10,6 +10,12 @@ Release v0.16.3 adopts the current project title and subtitle across the reposit
 
 The v0.16.0 research checkpoint contains five primary experimental branches and a separate MAPSCALE follow-up. None of the five primary candidates met every criterion for replacing its baseline. The release preserves the improvements, failed criteria, fitted models, evaluation arrays, protocols, and reproducibility records needed to inspect that conclusion. The follow-up also did not qualify for replacement. See [results](docs/RESULTS.md) and the [release notes](RELEASE_NOTES.md).
 
+## Fitted study models
+
+The seven fitted bundles cover MAPSCALE, TwinResolve, two physical intervention experiments and three PrePlan replicas.
+
+[study-models.zip](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/download/weights-study-v0.16/study-models.zip) · [Inference and evaluation](WEIGHTS.md) · [Release notes and checksums](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/weights-study-v0.16)
+
 ## Research scope
 
 | Project | Question | v0.16 implementation |
