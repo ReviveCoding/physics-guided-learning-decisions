@@ -6,7 +6,7 @@ Physical Modeling, Counterfactual Prediction, and Risk-Aware Decision-Making
 
 Physics-Guided Learning and Decision Systems investigates how physical structure, causal interventions, and uncertainty estimates can improve predictions and decisions. It connects four research projects through explicit failure analysis, strong fixed controls, separate development and confirmation data, and executable checks of recorded evidence.
 
-Release v0.16.3 adopts the current project title and subtitle across the repository, reports and recovery package. It retains the offline continuation workflow introduced in [v0.16.2](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.2) and the report content introduced in [v0.16.1](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.1). The scientific code, fitted models and recorded results retain their [v0.16.0](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.0) identities. Earlier releases used the name WorldMechanics; original archive names and hashes remain unchanged as [provenance](docs/PROVENANCE.md).
+In the MAPSCALE follow-up, sparse selection raised ID8 F1 by 0.998 percentage points over the raw input and 0.219 points over full19. On two periodic out-of-distribution conditions, F1 fell 24.666 and 30.692 points below the raw baseline. [Comparison table](docs/RESULTS.md)
 
 The v0.16.0 research checkpoint contains five primary experimental branches and a separate MAPSCALE follow-up. None of the five primary candidates met every criterion for replacing its baseline. The release preserves the improvements, failed criteria, fitted models, evaluation arrays, protocols, and reproducibility records needed to inspect that conclusion. The follow-up also did not qualify for replacement. See [results](docs/RESULTS.md) and the [release notes](RELEASE_NOTES.md).
 
@@ -46,6 +46,10 @@ Lower error and cost are better. MAPSCALE differences above are percentage point
 |---|---|---|
 | Comprehensive technical report | [PDF](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.pdf), [Word](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.docx), [Markdown](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Comprehensive_Technical_Report_EN.md) | Problem definition, methods, implementation, experimental results, evidence scope and reproducibility. |
 | Resume brief | [PDF](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.pdf), [Word](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.docx), [Markdown](docs/reports/Physics_Guided_Learning_and_Decision_Systems_Resume_Brief_EN.md) | Representative contribution statements, alternative resume bullets, Keywords and applied technical skills. |
+
+### Version history for offline recovery
+
+Release v0.16.3 adopts the current project title and subtitle across the repository, reports and recovery package. It retains the offline continuation workflow introduced in [v0.16.2](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.2) and the report content introduced in [v0.16.1](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.1). The scientific code, fitted models and recorded results retain their [v0.16.0](https://github.com/ReviveCoding/physics-guided-learning-decisions/releases/tag/v0.16.0) identities. Earlier releases used the name WorldMechanics; original archive names and hashes remain unchanged as [provenance](docs/PROVENANCE.md).
 
 ## Continue offline on another computer
 
